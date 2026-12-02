@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0.0",
+  "brand_name": "Fórmula Contada",
+  "primary_language": "pt-BR",
+  "dub_ready_languages": ["en-US"],
+  "colors": {
+    "background_carbon": "#0B0D10",
+    "accent_f1_red": "#E10600",
+    "text_primary_white": "#F4F5F7",
+    "highlight_financial_gold": "#D4AF37",
+    "surface_elevated": "#14181F",
+    "text_muted": "#A8B0BC",
+    "border_subtle": "#262C36"
+  },
+  "palette_rules": {
+    "max_primary_colors": 3,
+    "primary_trio": [
+      "background_carbon",
+      "accent_f1_red",
+      "text_primary_white"
+    ],
+    "financial_highlight_color": "highlight_financial_gold",
+    "wcag_contrast_ratios": {
+      "text_primary_white_on_background_carbon": 17.84,
+      "highlight_financial_gold_on_background_carbon": 9.25,
+      "accent_f1_red_on_background_carbon": 3.92,
+      "text_primary_white_on_accent_f1_red": 4.55,
+      "background_carbon_on_highlight_financial_gold": 9.25
+    },
+    "red_usage_rule": "Use accent_f1_red (#E10600) only for large display text (>=32px bold), badges (with #F4F5F7 text), borders, progress bars, and telemetry highlights — never small body text on #0B0D10."
+  },
+  "typography": {
+    "display_font_family": "\"Barlow Condensed\", \"Liberation Sans\", \"DejaVu Sans\", sans-serif",
+    "body_font_family": "\"Inter\", \"Liberation Sans\", \"DejaVu Sans\", sans-serif",
+    "mono_font_family": "\"JetBrains Mono\", \"Liberation Mono\", \"DejaVu Sans Mono\", monospace",
+    "installed_linux_fallbacks": {
+      "display": "Liberation Sans",
+      "body": "Liberation Sans",
+      "mono": "Liberation Mono"
+    },
+    "min_font_px_1080p": 32,
+    "min_caption_px_shorts": 54,
+    "scale_1080p": {
+      "hero_number_px": 112,
+      "headline_px": 64,
+      "subheadline_px": 42,
+      "body_px": 34,
+      "lower_third_title_px": 38,
+      "lower_third_subtitle_px": 32,
+      "caption_shorts_px": 60
+    }
+  },
+  "safe_zones": {
+    "master_16x9": {
+      "width": 1920,
+      "height": 1080,
+      "margin_x": 96,
+      "margin_y": 54,
+      "safe_box": {
+        "x": 96,
+        "y": 54,
+        "width": 1728,
+        "height": 972
+      }
+    },
+    "shorts_9x16": {
+      "width": 1080,
+      "height": 1920,
+      "top": 220,
+      "bottom": 420,
+      "left": 80,
+      "right": 140,
+      "safe_box": {
+        "x": 80,
+        "y": 220,
+        "width": 860,
+        "height": 1280
+      }
+    }
+  },
+  "video_defaults": {
+    "fps": 30,
+    "chunk_min_sec": 10,
+    "chunk_max_sec": 20,
+    "min_font_px_1080p": 32,
+    "min_caption_px_shorts": 54,
+    "codec": "libx264",
+    "pixel_format": "yuv420p",
+    "crf": 18,
+    "preset": "fast",
+    "audio_codec": "aac",
+    "audio_bitrate_kbps": 192,
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "master_duration_min_sec": 480,
+    "master_duration_max_sec": 660,
+    "shorts_duration_min_sec": 30,
+    "shorts_duration_max_sec": 50
+  },
+  "audio_defaults": {
+    "target_lufs": -14.0,
+    "lufs_tolerance_lu": 1.0,
+    "true_peak_dbtp": -1.0,
+    "lra_target_lu": 11.0
+  },
+  "motion_defaults": {
+    "hyperframes_engine": "canvas_2d_priority",
+    "determinism_protocol": "hf-seek",
+    "transition_duration_ms": 350,
+    "ken_burns_zoom_range": [1.0, 1.08]
+  }
+}

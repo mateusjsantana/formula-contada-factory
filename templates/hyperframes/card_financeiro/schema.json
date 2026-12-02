@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HyperFrames Block: card_financeiro",
+  "description": "High-impact F1 financial reveal card with animated gold currency figure, verdict/delta badge, and animated comparison breakdown bars.",
+  "type": "object",
+  "properties": {
+    "kicker": {
+      "type": "string",
+      "default": "BALANÇO OFICIAL · COMPANIES HOUSE UK"
+    },
+    "right_tag": {
+      "type": "string",
+      "default": "AUDITORIA F1"
+    },
+    "title": {
+      "type": "string",
+      "default": "RESCISÃO DE CHRISTIAN HORNER"
+    },
+    "currency_prefix": {
+      "type": "string",
+      "default": "£"
+    },
+    "currency_suffix": {
+      "type": "string",
+      "default": "M"
+    },
+    "target_value": {
+      "type": "number",
+      "default": 76.03
+    },
+    "decimals": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "default": 2
+    },
+    "secondary_conversion": {
+      "type": "string",
+      "default": "≈ R$ 600 MILHÕES · US$ 100M+"
+    },
+    "delta_badge": {
+      "type": "string",
+      "default": "MAIOR RESCISÃO DA HISTÓRIA DA F1"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "amount_text": { "type": "string" },
+          "ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+          "color": { "type": "string" }
+        },
+        "required": ["label", "amount_text", "ratio"]
+      },
+      "default": [
+        { "label": "Indenização por saída (Red Bull Racing)", "amount_text": "£33,49M", "ratio": 0.44, "color": "#E10600" },
+        { "label": "Demais entidades do grupo Red Bull", "amount_text": "£29,07M", "ratio": 0.38, "color": "#D4AF37" },
+        { "label": "Remuneração & bônus acumulados", "amount_text": "£13,47M", "ratio": 0.18, "color": "#A8B0BC" }
+      ]
+    },
+    "source": {
+      "type": "string",
+      "default": "FONTE: CONTAS ANUAIS 2025 ARQUIVADAS EM OUT/2026"
+    }
+  },
+  "additionalProperties": true
+}

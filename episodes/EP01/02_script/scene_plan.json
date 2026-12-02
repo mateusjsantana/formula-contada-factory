@@ -1,0 +1,1968 @@
+{
+  "episode_id": "EP01",
+  "title": "A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo",
+  "title_en_ref": "The $120M Cost of Getting Fired in F1",
+  "language": "pt-BR",
+  "dub_ready_languages": [
+    "en-US"
+  ],
+  "fps": 30,
+  "resolution": "1920x1080",
+  "target_duration_sec": 554.0,
+  "scenes": [
+    {
+      "scene_id": "s01_hook_paradox",
+      "chunk_index": 1,
+      "chapter": "01_hook",
+      "target_start_sec": 0.0,
+      "target_end_sec": 15.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "76 milhões de libras",
+      "narration_text": "Você viu a Red Bull perder o título de construtores de 2024, mas quase ninguém viu o prejuízo de 285 pontos por trás de 76 milhões de libras em demissões — por quê? Esse não foi o custo de um carro campeão de Fórmula 1.",
+      "narration_en_ref": "You watched Red Bull lose the 2024 title, but almost nobody saw the 285-point cost behind £76M in exits—why? That wasn't the cost of a championship-winning Formula 1 car.",
+      "visual_summary": "Animated financial receipt card slamming £76.027M in gold over carbon grid with red stamp 'DEMISSÃO'.",
+      "template_props": {
+        "eyebrow": "UK COMPANIES HOUSE • BALANÇO 2025",
+        "headline": "O PREÇO DE UMA DEMISSÃO",
+        "amount": "£76,027M",
+        "currency": "GBP",
+        "subtext": "Pago pela Red Bull para encerrar um único vínculo executivo",
+        "badge": "ZERO PEÇAS NA PISTA",
+        "accent": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "riser_tension",
+          "offset_sec": 0.5,
+          "gain_db": -11,
+          "notes": "Cold open tension swell"
+        },
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 7.8,
+          "gain_db": -8,
+          "notes": "Impact on £76M reveal"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "graphic_ep01_thumbnail",
+          "license": "Original / CC BY-SA 4.0 Composite",
+          "fom_free": true,
+          "path": "episodes/EP01/01_package/EP01_thumbnail.png",
+          "source_url": "local://episodes/EP01/01_package/EP01_thumbnail.png",
+          "attribution": "Original Fórmula Contada composite incorporating CC-licensed Wikimedia Commons photos (Ben Sutherland CC BY 2.0, Marc Alvarado CC BY-SA 2.0, DaHuzyBru CC BY-SA 4.0, Steffen Prößdorf CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s02_three_exits_600m",
+      "chunk_index": 2,
+      "chapter": "01_hook",
+      "target_start_sec": 15.0,
+      "target_end_sec": 31.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "foto_paralaxe",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "seiscentos milhões de reais",
+      "narration_text": "Quando você soma as rescisões de Christian Horner, Sergio Pérez e Daniel Ricciardo, a conta ultrapassa 120 milhões de dólares — mais de seiscentos milhões de reais gastos sem colocar uma única peça nova na pista.",
+      "narration_en_ref": "When you add up the buyouts of Christian Horner, Sergio Pérez, and Daniel Ricciardo, the bill crosses 120 million dollars—spent without bolting a single new part onto the car.",
+      "visual_summary": "Layered editorial parallax of Christian Horner, Sergio Pérez, and Daniel Ricciardo with R$ 600M gold callout.",
+      "template_props": {
+        "title": "TRÊS DEMISSÕES. R$ 600 MILHÕES.",
+        "subtitle": "Horner (£76,027M) + Pérez (est. US$ 16–20M) + Ricciardo (est. US$ 18M)",
+        "image_path": "episodes/EP01/02_script/assets/horner_landscape.jpg",
+        "callout_value": "R$ 600M+",
+        "parallax_depth": 0.14
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "A CONTA DAS DEMISSÕES",
+        "subtitle": "Horner • Pérez • Ricciardo — US$ 120M+ combinados",
+        "start_offset_sec": 2.0,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 5.5,
+          "gain_db": -10,
+          "notes": "R$ 600M sting"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_embassy",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_landscape.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Christian_Horner_at_the_British_Embassy%2C_Japan.jpg",
+          "attribution": "UK in Japan - FCO, CC BY 2.0, via Wikimedia Commons (File:Christian Horner at the British Embassy, Japan.jpg)"
+        },
+        {
+          "asset_id": "photo_perez_portrait",
+          "license": "CC BY-SA 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2019_Formula_One_tests_Barcelona%2C_P%C3%A9rez_%2847200017422%29.jpg",
+          "attribution": "Marc Alvarado, CC BY-SA 2.0, via Wikimedia Commons (File:2019 Formula One tests Barcelona, Pérez (47200017422).jpg)"
+        },
+        {
+          "asset_id": "photo_ricciardo_portrait",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/ricciardo_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daniel_Ricciardo_January_2024.jpg",
+          "attribution": "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons (File:Daniel Ricciardo January 2024.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s03_cost_cap_paradox",
+      "chunk_index": 3,
+      "chapter": "01_hook",
+      "target_start_sec": 31.0,
+      "target_end_sec": 46.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "manchete",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "teto orçamentário",
+      "narration_text": "No papel, a Fórmula 1 moderna vive sob um teto orçamentário rígido de 135 milhões de dólares por ano. Engenheiros brigam por dois décimos no túnel de vento. Mas os documentos públicos mostram onde o dinheiro realmente evapora.",
+      "narration_en_ref": "On paper, modern Formula 1 operates under a strict 135-million-dollar annual cost cap. Engineers fight for two tenths in the wind tunnel. But public filings show where the money actually vanishes.",
+      "visual_summary": "Editorial newspaper headline clipping contrasting the $135M F1 Cost Cap against multi-million exit clauses.",
+      "template_props": {
+        "source": "REGULAMENTO FINANCEIRO FIA vs. BALANÇOS PÚBLICOS",
+        "headline": "TETO DE US$ 135M NA PISTA — CHEQUE EM BRANCO NAS RESCISÕES",
+        "highlight_words": [
+          "US$ 135M",
+          "RESCISÕES"
+        ],
+        "date_label": "INVESTIGAÇÃO FÓRMULA CONTADA"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "whoosh_transition",
+          "offset_sec": 0.3,
+          "gain_db": -12,
+          "notes": "Headline card slide"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "photo_rb20_car",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3937_by_Stepro.jpg",
+          "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Red Bull RB20 Dutch GP 2024)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s04_ch1_horner_chapter",
+      "chunk_index": 4,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 46.0,
+      "target_end_sec": 58.0,
+      "duration_sec": 12.0,
+      "engine": "hyperframes",
+      "template_id": "capitulo",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "Capítulo 1",
+      "narration_text": "Capítulo um: a demissão de 76 milhões de libras. Para entender o maior cheque de saída da história moderna da categoria, precisamos abrir os balanços britânicos da Red Bull.",
+      "narration_en_ref": "Chapter one: the 76-million-pound dismissal. To understand the largest exit check in modern Formula 1 history, we have to open Red Bull's British corporate filings.",
+      "visual_summary": "Chapter 01 title card with red racing stripe and gold figure £76.027M.",
+      "template_props": {
+        "chapter_number": "01",
+        "chapter_title": "O CHEQUE DE £76 MILHÕES",
+        "chapter_subtitle": "Christian Horner e os balanços da Companies House",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "team_radio_beep",
+          "offset_sec": 0.2,
+          "gain_db": -12,
+          "notes": "Chapter 1 opener"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_portrait",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Horner_at_F1_Live_in_London_02.jpg",
+          "attribution": "Ben Sutherland, CC BY 2.0, via Wikimedia Commons (File:Horner at F1 Live in London 02.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s05_horner_20_years",
+      "chunk_index": 5,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 58.0,
+      "target_end_sec": 74.0,
+      "duration_sec": 16.0,
+      "engine": "ffmpeg_kenburns",
+      "template_id": "kenburns",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "vinte anos",
+      "narration_text": "Durante vinte anos, Christian Horner foi o rosto operacional da Red Bull Racing. Sob seu comando, a equipe saiu de uma marca de energéticos desacreditada para conquistar seis títulos de construtores e oito campeonatos de pilotos.",
+      "narration_en_ref": "For twenty years, Christian Horner was the operational face of Red Bull Racing. Under his leadership, the team grew from a dismissed energy-drink outfit into six Constructors' titles and eight Drivers' championships.",
+      "visual_summary": "Slow Ken Burns zoom on Christian Horner editorial portrait with subtle carbon vignette.",
+      "template_props": {
+        "image_path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan": "center_up",
+        "caption": "Christian Horner — 20 anos, 6 WCC, 8 WDC"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "CHRISTIAN HORNER",
+        "subtitle": "Chefe de Equipe Red Bull Racing (2005–2025) • 14 Títulos",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "whoosh_transition",
+          "offset_sec": 0.2,
+          "gain_db": -13,
+          "notes": "Editorial cut"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_portrait",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Horner_at_F1_Live_in_London_02.jpg",
+          "attribution": "Ben Sutherland, CC BY 2.0, via Wikimedia Commons (File:Horner at F1 Live in London 02.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s06_horner_timeline_exit",
+      "chunk_index": 6,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 74.0,
+      "target_end_sec": 90.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "timeline",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "9 de julho de 2025",
+      "narration_text": "Mas em 9 de julho de 2025, a estrutura ruiu. Horner foi afastado do comando após duas décadas. Em 12 de agosto de 2025, formalizou a renúncia aos cargos estatutários. O silêncio durou até outubro de 2026.",
+      "narration_en_ref": "Then on July 9, 2025, the structure broke. Horner was dismissed after two decades in charge. On August 12, 2025, he formally resigned his directorships. The silence lasted until October 2026.",
+      "visual_summary": "Horizontal animated timeline marking 2005 Founding, July 9 2025 Dismissal, Aug 12 2025 Resignation, Oct 2026 Filing.",
+      "template_props": {
+        "title": "LINHA DO TEMPO — A SAÍDA DE HORNER",
+        "events": [
+          {
+            "date": "2005",
+            "label": "Assume a Red Bull Racing"
+          },
+          {
+            "date": "09 JUL 2025",
+            "label": "Demitido após 20 anos"
+          },
+          {
+            "date": "12 AGO 2025",
+            "label": "Renúncia formal aos cargos"
+          },
+          {
+            "date": "OUT 2026",
+            "label": "Balanço publicado na Companies House"
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 3.0,
+          "gain_db": -16,
+          "notes": "Timeline node 2"
+        },
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 11.5,
+          "gain_db": -9,
+          "notes": "Oct 2026 filing reveal"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_embassy",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_landscape.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Christian_Horner_at_the_British_Embassy%2C_Japan.jpg",
+          "attribution": "UK in Japan - FCO, CC BY 2.0, via Wikimedia Commons (File:Christian Horner at the British Embassy, Japan.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s07_companies_house_76m",
+      "chunk_index": 7,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 90.0,
+      "target_end_sec": 107.0,
+      "duration_sec": 17.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "76,027 milhões de libras",
+      "narration_text": "Nos registros oficiais da Companies House, no Reino Unido, os balanços de 2025 protocolados em outubro de 2026 revelaram o número exato: 76,027 milhões de libras em pagamentos ligados à saída de Horner nas empresas da Red Bull.",
+      "narration_en_ref": "In official UK Companies House records, the 2025 accounts filed in October 2026 revealed the exact figure: 76.027 million pounds in exit-related payments across Red Bull's UK entities.",
+      "visual_summary": "Forensic UK Companies House financial ledger card illuminating £76.027M in gold.",
+      "template_props": {
+        "eyebrow": "DOCUMENTO PÚBLICO • UK COMPANIES HOUSE",
+        "headline": "PAGAMENTO TOTAL DE SAÍDA",
+        "amount": "£76.027.000",
+        "currency": "GBP",
+        "subtext": "Balanços fiscais de 2025 protocolados em outubro de 2026",
+        "badge": "REGISTRO OFICIAL",
+        "accent": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "UK COMPANIES HOUSE",
+        "subtitle": "Contas de 2025 — Protocoladas em Outubro de 2026",
+        "start_offset_sec": 1.2,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 7.0,
+          "gain_db": -10,
+          "notes": "Exact £76.027M hit"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_portrait",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Horner_at_F1_Live_in_London_02.jpg",
+          "attribution": "Ben Sutherland, CC BY 2.0, via Wikimedia Commons (File:Horner at F1 Live in London 02.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s08_horner_breakdown_entities",
+      "chunk_index": 8,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 107.0,
+      "target_end_sec": 124.0,
+      "duration_sec": 17.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "33,49 milhões",
+      "narration_text": "Olhe para o detalhamento linha por linha. Só na Red Bull Racing Limited, foram 33,49 milhões de libras de indenização por perda de cargo, mais 4,44 milhões de remuneração e outros 9,029 milhões em remuneração adicional.",
+      "narration_en_ref": "Look at the line-by-line breakdown. At Red Bull Racing Limited alone, there were 33.49 million pounds in loss-of-office compensation, plus 4.44 million in remuneration and another 9.029 million in additional remuneration.",
+      "visual_summary": "Itemized ledger card breaking down £33.49M loss-of-office + £4.44M + £9.029M + sister entities = £76.027M.",
+      "template_props": {
+        "eyebrow": "RED BULL RACING LTD & ENTIDADES DO GRUPO",
+        "headline": "DETALHAMENTO DO BALANÇO",
+        "amount": "£33,49M",
+        "currency": "GBP",
+        "subtext": "Perda de cargo (£33,49M) + Remuneração (£4,44M) + Adicional (£9,029M) + Grupo",
+        "badge": "TOTAL: £76,027M",
+        "accent": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 4.2,
+          "gain_db": -16,
+          "notes": "Line item 1"
+        },
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 11.5,
+          "gain_db": -10,
+          "notes": "Line item sum"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_embassy",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_landscape.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Christian_Horner_at_the_British_Embassy%2C_Japan.jpg",
+          "attribution": "UK in Japan - FCO, CC BY 2.0, via Wikimedia Commons (File:Christian Horner at the British Embassy, Japan.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s09_horner_scale_math",
+      "chunk_index": 9,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 124.0,
+      "target_end_sec": 140.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "manchete",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "Faça as contas",
+      "narration_text": "Faça as contas. O restante veio das empresas irmãs de tecnologia e motores em Milton Keynes. Em dólares, esse único acordo passa de 96 milhões — mais de 70% de todo o teto orçamentário anual de uma equipe inteira.",
+      "narration_en_ref": "Do the math. The rest came from sister technology and powertrains companies in Milton Keynes. In dollars, that single settlement tops 96 million—over 70 percent of an entire team's annual cost cap.",
+      "visual_summary": "Editorial comparison headline showing £76.027M (>$96M) exceeds 70% of a full F1 team's $135M annual cap.",
+      "template_props": {
+        "source": "COMPARAÇÃO FINANCEIRA • MILTON KEYNES",
+        "headline": "UMA ÚNICA SAÍDA: +70% DO TETO ANUAL DE UMA EQUIPE",
+        "highlight_words": [
+          "+70%",
+          "TETO ANUAL"
+        ],
+        "date_label": "US$ 96M+ vs. US$ 135M"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 9.0,
+          "gain_db": -9,
+          "notes": "70% of cost cap impact"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_rb20_car",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3937_by_Stepro.jpg",
+          "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Red Bull RB20 Dutch GP 2024)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s10_milton_keynes_map",
+      "chunk_index": 10,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 140.0,
+      "target_end_sec": 155.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "mapa",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "Milton Keynes",
+      "narration_text": "Por que pagar tão caro? Porque executivos do primeiro escalão assinam cláusulas de permanência, bônus de longo prazo e períodos de quarentena. Tirar um diretor do campus de Milton Keynes custa como comprar uma escuderia menor.",
+      "narration_en_ref": "Why pay that much? Because top-tier executives sign retention clauses, long-term bonuses, and gardening-leave lockouts. Removing a director from the Milton Keynes campus costs as much as buying a smaller team.",
+      "visual_summary": "Stylized dark-carbon map highlighting Milton Keynes (Red Bull) and Woking (McLaren) in the UK Motorsport Valley.",
+      "template_props": {
+        "title": "MOTORSPORT VALLEY • REINO UNIDO",
+        "subtitle": "Milton Keynes (Red Bull Campus) • Woking (McLaren HQ)",
+        "locations": [
+          {
+            "name": "Milton Keynes",
+            "lat": 52.0406,
+            "lon": -0.7594,
+            "tag": "RED BULL • £76,027M"
+          },
+          {
+            "name": "Woking",
+            "lat": 51.3168,
+            "lon": -0.56,
+            "tag": "MCLAREN • EST. US$ 18M"
+          }
+        ],
+        "accent": "#E10600"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "MILTON KEYNES, REINO UNIDO",
+        "subtitle": "Sede da Red Bull Racing, Technology e Powertrains",
+        "start_offset_sec": 1.5,
+        "duration_sec": 4.5
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "engine_bed_subtle",
+          "offset_sec": 0.5,
+          "gain_db": -24,
+          "notes": "Subtle motorsport bed under map"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_embassy",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_landscape.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Christian_Horner_at_the_British_Embassy%2C_Japan.jpg",
+          "attribution": "UK in Japan - FCO, CC BY 2.0, via Wikimedia Commons (File:Christian Horner at the British Embassy, Japan.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s10b_horner_per_year_math",
+      "chunk_index": 11,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 155.0,
+      "target_end_sec": 171.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "3,8 milhões de libras",
+      "narration_text": "Faça a conta por temporada. Dividir 76,027 milhões de libras por vinte anos de casa dá 3,8 milhões de libras por ano trabalhado — ou 3,17 milhões de libras por cada um dos 24 Grandes Prêmios de um calendário completo. Tudo isso apenas na saída, somado aos salários já pagos ao longo de duas décadas.",
+      "narration_en_ref": "Do the math per season. Dividing 76.027 million pounds across twenty years equals 3.8 million pounds for every year served—or 3.17 million pounds for each of the 24 Grands Prix on a full calendar. All of that strictly on exit, on top of two decades of salaries already paid.",
+      "visual_summary": "Financial breakdown card calculating £3.80M per year of tenure and £3.17M per GP across a 24-race calendar.",
+      "template_props": {
+        "eyebrow": "MATEMÁTICA DA RESCISÃO • HORNER",
+        "headline": "POR ANO E POR CORRIDA",
+        "amount": "£3,17M",
+        "currency": "GBP / GP",
+        "subtext": "£76,027M ÷ 24 etapas = £3,17M por Grande Prêmio (£3,80M por ano de casa)",
+        "badge": "APENAS NA SAÍDA",
+        "accent": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 6.0,
+          "gain_db": -10,
+          "notes": "Per-year math sting"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_portrait",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Horner_at_F1_Live_in_London_02.jpg",
+          "attribution": "Ben Sutherland, CC BY 2.0, via Wikimedia Commons (File:Horner at F1 Live in London 02.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s11_horner_context_crisis",
+      "chunk_index": 12,
+      "chapter": "02_horner_76m",
+      "target_start_sec": 171.0,
+      "target_end_sec": 186.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "foto_paralaxe",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "não começou em 2025",
+      "narration_text": "Mas o terremoto financeiro da Red Bull não começou em 2025. O primeiro grande rombo apareceu sete meses antes, dentro do segundo carro da garagem. E a fatura dele também foi paga em milhões.",
+      "narration_en_ref": "But Red Bull's financial earthquake didn't start in 2025. The first major crack appeared seven months earlier, inside the second car in the garage. And its invoice was also paid in millions.",
+      "visual_summary": "Parallax transition from RB20 car to Sergio Pérez Red Bull editorial shot.",
+      "template_props": {
+        "title": "SETE MESES ANTES: O PRIMEIRO ROMBO",
+        "subtitle": "Dezembro de 2024 — O dilema do segundo carro da Red Bull",
+        "image_path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+        "callout_value": "DEZ 2024",
+        "parallax_depth": 0.12
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "riser_tension",
+          "offset_sec": 11.0,
+          "gain_db": -11,
+          "notes": "Bridge into Chapter 2"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_rb20_car",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3937_by_Stepro.jpg",
+          "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Red Bull RB20 Dutch GP 2024)"
+        },
+        {
+          "asset_id": "photo_perez_redbull",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_redbull.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/FIA_F1_Austria_2023_Sergio_P%C3%A9rez.jpg",
+          "attribution": "Lukas Raich, CC BY-SA 4.0, via Wikimedia Commons (File:FIA F1 Austria 2023 Sergio Pérez.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s12_ch2_perez_chapter",
+      "chunk_index": 13,
+      "chapter": "03_perez_collapse",
+      "target_start_sec": 186.0,
+      "target_end_sec": 198.0,
+      "duration_sec": 12.0,
+      "engine": "hyperframes",
+      "template_id": "capitulo",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "Capítulo 2",
+      "narration_text": "Capítulo dois: a conta de Sergio Pérez. Em junho de 2024, a Red Bull renovou o contrato do mexicano. Seis meses depois, pagou para encerrá-lo.",
+      "narration_en_ref": "Chapter two: the Sergio Pérez bill. In June 2024, Red Bull renewed the Mexican driver's contract. Six months later, they paid to terminate it.",
+      "visual_summary": "Chapter 02 title card introducing Sergio Pérez's December 2024 Red Bull exit.",
+      "template_props": {
+        "chapter_number": "02",
+        "chapter_title": "A CONTA DE SERGIO PÉREZ",
+        "chapter_subtitle": "Renovado em junho, demitido em dezembro de 2024",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "team_radio_beep",
+          "offset_sec": 0.2,
+          "gain_db": -12,
+          "notes": "Chapter 2 opener"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "photo_perez_redbull",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_redbull.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/FIA_F1_Austria_2023_Sergio_P%C3%A9rez.jpg",
+          "attribution": "Lukas Raich, CC BY-SA 4.0, via Wikimedia Commons (File:FIA F1 Austria 2023 Sergio Pérez.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s13_perez_buyout_estimate",
+      "chunk_index": 14,
+      "chapter": "03_perez_collapse",
+      "target_start_sec": 198.0,
+      "target_end_sec": 214.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "16 a 20 milhões de dólares",
+      "narration_text": "Ao contrário de Horner, o acordo de Pérez não aparece detalhado num balanço individual. O valor da rescisão de dezembro de 2024 foi estimado pela imprensa especializada em 16 a 20 milhões de dólares.",
+      "narration_en_ref": "Unlike Horner, Pérez's settlement doesn't appear itemized in an individual filing. The December 2024 severance was reportedly estimated by motorsport press at 16 to 20 million dollars.",
+      "visual_summary": "Financial card clearly tagged 'ESTIMATIVA DA IMPRENSA' showing US$ 16M–20M severance for Sergio Pérez.",
+      "template_props": {
+        "eyebrow": "ESTIMADO PELA IMPRENSA ESPECIALIZADA",
+        "headline": "RESCISÃO DE SERGIO PÉREZ",
+        "amount": "US$ 16–20M",
+        "currency": "USD",
+        "subtext": "Saída antecipada em dezembro de 2024 após renovação no meio do ano",
+        "badge": "ESTIMATIVA DE MERCADO",
+        "accent": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "SERGIO PÉREZ",
+        "subtitle": "Saída da Red Bull — Dezembro de 2024 (Est. US$ 16–20M)",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 9.0,
+          "gain_db": -10,
+          "notes": "US$ 16-20M reveal"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "photo_perez_portrait",
+          "license": "CC BY-SA 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2019_Formula_One_tests_Barcelona%2C_P%C3%A9rez_%2847200017422%29.jpg",
+          "attribution": "Marc Alvarado, CC BY-SA 2.0, via Wikimedia Commons (File:2019 Formula One tests Barcelona, Pérez (47200017422).jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s14_perez_ver_285_gap",
+      "chunk_index": 15,
+      "chapter": "03_perez_collapse",
+      "target_start_sec": 214.0,
+      "target_end_sec": 231.0,
+      "duration_sec": 17.0,
+      "engine": "hyperframes",
+      "template_id": "foto_paralaxe",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "285 pontos",
+      "narration_text": "Por que uma equipe assina uma renovação em junho e rasga o contrato em dezembro? A resposta está na tabela oficial de 2024. Max Verstappen fechou o ano campeão com 437 pontos e nove vitórias. Sergio Pérez somou 152 pontos e zero vitórias.",
+      "narration_en_ref": "Why does a team sign a renewal in June and tear it up in December? The answer sits in the official 2024 standings. Max Verstappen finished champion with 437 points and nine wins. Sergio Pérez scored 152 points and zero wins.",
+      "visual_summary": "Split editorial comparison of Verstappen (437 pts / 9 wins) vs Pérez (152 pts / 0 wins) — 285-point gap.",
+      "template_props": {
+        "title": "VERSTAPPEN 437 vs. PÉREZ 152",
+        "subtitle": "285 pontos de diferença no mesmo carro (Temporada 2024)",
+        "image_path": "episodes/EP01/02_script/assets/verstappen_portrait.jpg",
+        "callout_value": "-285 PTS",
+        "parallax_depth": 0.1
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "CLASSIFICAÇÃO OFICIAL 2024",
+        "subtitle": "Fonte: Jolpica-F1 • VER 437 pts (P1) vs. PER 152 pts (P8)",
+        "start_offset_sec": 2.0,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 12.0,
+          "gain_db": -9,
+          "notes": "Zero wins impact"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "photo_verstappen_portrait",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/verstappen_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg",
+          "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Dutch GP 2024)"
+        },
+        {
+          "asset_id": "photo_perez_portrait",
+          "license": "CC BY-SA 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2019_Formula_One_tests_Barcelona%2C_P%C3%A9rez_%2847200017422%29.jpg",
+          "attribution": "Marc Alvarado, CC BY-SA 2.0, via Wikimedia Commons (File:2019 Formula One tests Barcelona, Pérez (47200017422).jpg)"
+        },
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s15_perez_share_pct",
+      "chunk_index": 16,
+      "chapter": "03_perez_collapse",
+      "target_start_sec": 231.0,
+      "target_end_sec": 246.0,
+      "duration_sec": 15.0,
+      "engine": "ffmpeg_kenburns",
+      "template_id": "kenburns",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "25,8 por cento",
+      "narration_text": "Na prática, isso significa uma distância de 285 pontos entre dois pilotos no mesmo carro. Pérez entregou apenas 34,8 por cento dos pontos do companheiro — e só 25,8 por cento de toda a pontuação da Red Bull no campeonato.",
+      "narration_en_ref": "In practice, that means a 285-point chasm between two drivers in the same car. Pérez delivered just 34.8 percent of his teammate's points—and only 25.8 percent of Red Bull's total championship score.",
+      "visual_summary": "Ken Burns tracking shot across Sergio Pérez in the Red Bull F1 car.",
+      "template_props": {
+        "image_path": "episodes/EP01/02_script/assets/perez_redbull.jpg",
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan": "left_to_right",
+        "caption": "25,8% dos pontos da equipe na temporada 2024"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "whoosh_transition",
+          "offset_sec": 0.3,
+          "gain_db": -13,
+          "notes": "Cut to car shot"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "photo_perez_redbull",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_redbull.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/FIA_F1_Austria_2023_Sergio_P%C3%A9rez.jpg",
+          "attribution": "Lukas Raich, CC BY-SA 4.0, via Wikimedia Commons (File:FIA F1 Austria 2023 Sergio Pérez.jpg)"
+        },
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s16_wcc_prize_money_loss",
+      "chunk_index": 17,
+      "chapter": "03_perez_collapse",
+      "target_start_sec": 246.0,
+      "target_end_sec": 262.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "terceiro lugar",
+      "narration_text": "E na Fórmula 1, o título de pilotos traz prestígio, mas quem paga as contas é o Mundial de Construtores. Cair do primeiro para o terceiro lugar custou à Red Bull cerca de 18 a 20 milhões de dólares em premiação, segundo estimativas da imprensa.",
+      "narration_en_ref": "And in Formula 1, the Drivers' title brings prestige, but the Constructors' Championship pays the bills. Dropping from first to third cost Red Bull roughly 18 to 20 million dollars in prize money, according to press estimates.",
+      "visual_summary": "Financial card illustrating the double hit: P1->P3 prize money loss ($18–20M) + Pérez buyout ($16–20M).",
+      "template_props": {
+        "eyebrow": "IMPACTO NO MUNDIAL DE CONSTRUTORES",
+        "headline": "CAIR DE 1º PARA 3º NO WCC",
+        "amount": "-US$ 20M",
+        "currency": "USD",
+        "subtext": "Perda estimada em premiação F1 + rescisão do segundo carro",
+        "badge": "DUPLO PREJUÍZO",
+        "accent": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 9.5,
+          "gain_db": -10,
+          "notes": "Prize money drop"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s17_perez_double_math",
+      "chunk_index": 18,
+      "chapter": "03_perez_collapse",
+      "target_start_sec": 262.0,
+      "target_end_sec": 277.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "manchete",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "paradoxo brutal",
+      "narration_text": "Veja o paradoxo brutal: manter Pérez no carro já estava custando dezenas de milhões em prêmios perdidos. Demiti-lo custava outros 16 a 20 milhões. A Red Bull perdeu dinheiro para ficar — e pagou dinheiro para sair.",
+      "narration_en_ref": "Look at the brutal paradox: keeping Pérez in the car was already costing tens of millions in lost prize money. Firing him cost another 16 to 20 million. Red Bull lost money to stay—and paid money to leave.",
+      "visual_summary": "Bold editorial headline summarizing the lose-lose contract trap.",
+      "template_props": {
+        "source": "ANÁLISE ECONÔMICA • RED BULL 2024",
+        "headline": "PERDEU US$ 20M NA PISTA. PAGOU ATÉ US$ 20M PARA DEMITIR.",
+        "highlight_words": [
+          "US$ 20M",
+          "DEMITIR"
+        ],
+        "date_label": "ARMADILHA CONTRATUAL"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 10.5,
+          "gain_db": -9,
+          "notes": "Paradox punchline"
+        }
+      ],
+      "bgm_track": "bgm_investigation_dark",
+      "asset_refs": [
+        {
+          "asset_id": "photo_perez_portrait",
+          "license": "CC BY-SA 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2019_Formula_One_tests_Barcelona%2C_P%C3%A9rez_%2847200017422%29.jpg",
+          "attribution": "Marc Alvarado, CC BY-SA 2.0, via Wikimedia Commons (File:2019 Formula One tests Barcelona, Pérez (47200017422).jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s18_ch3_telemetry_chapter",
+      "chunk_index": 19,
+      "chapter": "04_telemetry_proof",
+      "target_start_sec": 277.0,
+      "target_end_sec": 289.0,
+      "duration_sec": 12.0,
+      "engine": "hyperframes",
+      "template_id": "capitulo",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "Capítulo 3",
+      "narration_text": "Capítulo três: a prova na telemetria. O detalhe que quase ninguém percebeu sobre essa demissão não está nas entrevistas — está nos dados reais da classificação do México de 2024.",
+      "narration_en_ref": "Chapter three: the proof in the telemetry. The detail almost everyone missed about this firing isn't in press interviews—it's sitting inside real 2024 Mexico City qualifying data.",
+      "visual_summary": "Chapter 03 title card transitioning into high-energy telemetry mode.",
+      "template_props": {
+        "chapter_number": "03",
+        "chapter_title": "A PROVA NA TELEMETRIA",
+        "chapter_subtitle": "GP do México 2024 • Dados reais OpenF1 & Jolpica-F1",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "team_radio_beep",
+          "offset_sec": 0.2,
+          "gain_db": -12,
+          "notes": "Chapter 3 telemetry switch"
+        }
+      ],
+      "bgm_track": "bgm_telemetry_drive",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s19_wcc_chart_race_2024",
+      "chunk_index": 20,
+      "chapter": "04_telemetry_proof",
+      "target_start_sec": 289.0,
+      "target_end_sec": 307.0,
+      "duration_sec": 18.0,
+      "engine": "remotion",
+      "template_id": "ChartRace",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "rodada 17",
+      "narration_text": "Primeiro, veja a queda da Red Bull ao longo de 2024. Na rodada 6, ela liderava com 239 pontos contra 124 da McLaren. Mas na rodada 17, a McLaren assumiu a ponta. Na rodada 20, até a Ferrari passou. Placar final: McLaren 666, Ferrari 652, Red Bull 589.",
+      "narration_en_ref": "First, watch Red Bull's collapse across 2024. At Round 6, they led with 239 points against McLaren's 124. By Round 17, McLaren took the lead. By Round 20, even Ferrari passed them. Final score: McLaren 666, Ferrari 652, Red Bull 589.",
+      "visual_summary": "Remotion ChartRace animating real Jolpica-F1 2024 WCC progression from Round 1 to Round 24.",
+      "template_props": {
+        "title": "MUNDIAL DE CONSTRUTORES 2024 — A VIRADA",
+        "subtitle": "Progressão real por etapa (Fonte: Jolpica-F1)",
+        "telemetry_file": "episodes/EP01/02_script/telemetry_data.json",
+        "dataset_key": "jolpica_standings.season_2024.wcc_round_progression",
+        "highlight_rounds": [
+          6,
+          17,
+          20,
+          24
+        ]
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "MUNDIAL DE CONSTRUTORES 2024",
+        "subtitle": "McLaren 666 • Ferrari 652 • Red Bull 589 (Jolpica-F1)",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.5
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 5.5,
+          "gain_db": -15,
+          "notes": "Round 17 overtake"
+        },
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 10.5,
+          "gain_db": -15,
+          "notes": "Round 20 Ferrari overtake"
+        }
+      ],
+      "bgm_track": "bgm_telemetry_drive",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s20_mexico_circuit_map",
+      "chunk_index": 21,
+      "chapter": "04_telemetry_proof",
+      "target_start_sec": 307.0,
+      "target_end_sec": 322.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "mapa",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "Hermanos Rodríguez",
+      "narration_text": "Agora viaje para 26 de outubro de 2024, no Autódromo Hermanos Rodríguez, na Cidade do México — a corrida em casa de Sergio Pérez. Enquanto Verstappen cravou 1 minuto, 16 segundos e 171 milésimos, Pérez parou em 1 minuto, 17 segundos e 611 milésimos.",
+      "narration_en_ref": "Now travel to October 26, 2024, at Autódromo Hermanos Rodríguez in Mexico City—Sergio Pérez's home race. While Verstappen clocked 1 minute 16.171 seconds, Pérez stopped at 1 minute 17.611 seconds.",
+      "visual_summary": "Circuit map of Autódromo Hermanos Rodríguez rendered from real OpenF1 XY coordinates with sector highlights.",
+      "template_props": {
+        "title": "AUTÓDROMO HERMANOS RODRÍGUEZ",
+        "subtitle": "Classificação GP do México • 26 Out 2024 (4.304 m)",
+        "telemetry_file": "episodes/EP01/02_script/telemetry_data.json",
+        "circuit_key": "openf1_mexico_2024_qualifying.circuit_outline",
+        "ver_lap": "1:16.171",
+        "per_lap": "1:17.611",
+        "delta": "+1.440s"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "GP DO MÉXICO 2024 — CLASSIFICAÇÃO",
+        "subtitle": "VER 1:16.171 (Volta 17) vs. PER 1:17.611 (Volta 8)",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "engine_bed_subtle",
+          "offset_sec": 0.4,
+          "gain_db": -24,
+          "notes": "Circuit map motorsport bed"
+        }
+      ],
+      "bgm_track": "bgm_telemetry_drive",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s21_telemetry_speed_348",
+      "chunk_index": 22,
+      "chapter": "04_telemetry_proof",
+      "target_start_sec": 322.0,
+      "target_end_sec": 340.0,
+      "duration_sec": 18.0,
+      "engine": "remotion",
+      "template_id": "TelemetriaFastF1",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "348 quilômetros por hora",
+      "narration_text": "Olhe para a curva de telemetria real da OpenF1. Os dois carros atingiram exatamente 348 quilômetros por hora na reta principal. O motor era idêntico. A potência era a mesma. O problema não estava na reta — estava em cada curva do traçado.",
+      "narration_en_ref": "Look at the real OpenF1 telemetry trace. Both cars hit the exact same 348 kilometers per hour on the main straight. The engine was identical. The power was the same. The problem wasn't on the straight—it was in every corner of the lap.",
+      "visual_summary": "Remotion TelemetriaFastF1 plotting real OpenF1 VER vs PER speed and throttle curves highlighting identical 348 km/h peak.",
+      "template_props": {
+        "title": "TELEMETRIA REAL: VER #1 vs. PER #11",
+        "subtitle": "GP do México 2024 (OpenF1 session_key=9621) • Velocidade Máxima: 348 km/h ambos",
+        "telemetry_file": "episodes/EP01/02_script/telemetry_data.json",
+        "series_key": "openf1_mexico_2024_qualifying.comparison_series",
+        "mode": "speed_and_throttle",
+        "focus_metric": "348 km/h IDENTICAL TOP SPEED"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "TELEMETRIA OPENF1 (SK 9621)",
+        "subtitle": "Velocidade Máx: VER 348 km/h • PER 348 km/h",
+        "start_offset_sec": 2.0,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 4.5,
+          "gain_db": -16,
+          "notes": "348 km/h callout"
+        },
+        {
+          "sfx_type": "whoosh_transition",
+          "offset_sec": 12.0,
+          "gain_db": -12,
+          "notes": "Cornering delta focus"
+        }
+      ],
+      "bgm_track": "bgm_telemetry_drive",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s22_telemetry_sectors_delta",
+      "chunk_index": 23,
+      "chapter": "04_telemetry_proof",
+      "target_start_sec": 340.0,
+      "target_end_sec": 357.0,
+      "duration_sec": 17.0,
+      "engine": "remotion",
+      "template_id": "TelemetriaFastF1",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "1,440 segundo",
+      "narration_text": "No Setor 1, Pérez perdeu 333 milésimos. Nos esses de alta velocidade do Setor 2, perdeu 541 milésimos. E nas curvas lentas do estádio Foro Sol, no Setor 3, perdeu outros 566 milésimos. Total: 1,440 segundo — eliminado no Q1 em 18º lugar, diante da própria torcida.",
+      "narration_en_ref": "In Sector 1, Pérez lost 333 thousandths. Through the high-speed esses of Sector 2, he lost 541 thousandths. And in the slow Foro Sol stadium corners of Sector 3, he lost another 566 thousandths. Total: 1.440 seconds—knocked out in Q1 in 18th place, in front of his home crowd.",
+      "visual_summary": "Remotion TelemetriaFastF1 cumulative time-delta trace climbing S1 +0.333s, S2 +0.541s, S3 +0.566s = +1.440s.",
+      "template_props": {
+        "title": "ONDE OS 1,440s EVAPORARAM",
+        "subtitle": "S1: +0.333s • S2: +0.541s • S3: +0.566s (Foro Sol) • P18 no Q1",
+        "telemetry_file": "episodes/EP01/02_script/telemetry_data.json",
+        "series_key": "openf1_mexico_2024_qualifying.comparison_series",
+        "mode": "time_delta_sectors",
+        "sectors": {
+          "S1": "+0.333s",
+          "S2": "+0.541s",
+          "S3": "+0.566s",
+          "TOTAL": "+1.440s"
+        }
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 2.5,
+          "gain_db": -16,
+          "notes": "S1 tick"
+        },
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 12.5,
+          "gain_db": -8,
+          "notes": "+1.440s Q1 exit"
+        }
+      ],
+      "bgm_track": "bgm_telemetry_drive",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s22b_monaco_repeat_pattern",
+      "chunk_index": 24,
+      "chapter": "04_telemetry_proof",
+      "target_start_sec": 357.0,
+      "target_end_sec": 374.0,
+      "duration_sec": 17.0,
+      "engine": "hyperframes",
+      "template_id": "manchete",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "não foi um acidente isolado",
+      "narration_text": "E o México não foi um acidente isolado. Meses antes, na classificação de Mônaco de 2024, os dados da OpenF1 já registravam exatamente o mesmo padrão: Verstappen em 1 minuto, 10 segundos e 567 milésimos, contra 1 minuto, 12 segundos e 60 milésimos de Pérez — 1,493 segundo atrás e outra eliminação no Q1.",
+      "narration_en_ref": "And Mexico wasn't an isolated accident. Months earlier, in 2024 Monaco qualifying, OpenF1 data already recorded the exact same pattern: Verstappen at 1 minute 10.567 seconds against Pérez's 1 minute 12.060 seconds—1.493 seconds behind and another Q1 exit.",
+      "visual_summary": "Editorial headline comparing Monaco 2024 (+1.493s Q1 exit) and Mexico 2024 (+1.440s Q1 exit) OpenF1 records.",
+      "template_props": {
+        "source": "PADRÃO ESTRUTURAL • DADOS OPENF1 2024",
+        "headline": "MÔNACO (+1,493s) E MÉXICO (+1,440s): DOIS COLAPSOS NO Q1",
+        "highlight_words": [
+          "+1,493s",
+          "+1,440s",
+          "Q1"
+        ],
+        "date_label": "VERSTAPPEN vs. PÉREZ"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "GP DE MÔNACO 2024 (OPENF1 SK 9519)",
+        "subtitle": "VER 1:10.567 vs. PER 1:12.060 (+1.493s • Q1)",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 7.5,
+          "gain_db": -16,
+          "notes": "Monaco lap comparison"
+        },
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 13.0,
+          "gain_db": -9,
+          "notes": "+1.493s Q1 exit"
+        }
+      ],
+      "bgm_track": "bgm_telemetry_drive",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        },
+        {
+          "asset_id": "photo_perez_redbull",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_redbull.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/FIA_F1_Austria_2023_Sergio_P%C3%A9rez.jpg",
+          "attribution": "Lukas Raich, CC BY-SA 4.0, via Wikimedia Commons (File:FIA F1 Austria 2023 Sergio Pérez.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s23_telemetry_to_boardroom",
+      "chunk_index": 25,
+      "chapter": "04_telemetry_proof",
+      "target_start_sec": 374.0,
+      "target_end_sec": 389.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "foto_paralaxe",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "dinheiro na mesa",
+      "narration_text": "Quando um piloto perde mais de meio segundo por setor no mesmo carro, nenhuma engenharia compensa. E dois anos antes da Red Bull viver esse pesadelo, a McLaren já tinha encarado exatamente a mesma decisão milionária.",
+      "narration_en_ref": "When a driver loses over half a second per sector in the same car, no engineering upgrade can compensate. And two years before Red Bull lived that nightmare, McLaren had already faced the exact same multi-million-dollar decision.",
+      "visual_summary": "Editorial parallax transitioning from RB20 telemetry era to McLaren papaya car.",
+      "template_props": {
+        "title": "DOIS ANOS ANTES: O PRECEDENTE MCLAREN",
+        "subtitle": "Agosto de 2022 — A aposta que mudou o grid",
+        "image_path": "episodes/EP01/02_script/assets/ricciardo_mclaren.jpg",
+        "callout_value": "2022",
+        "parallax_depth": 0.12
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "whoosh_transition",
+          "offset_sec": 11.5,
+          "gain_db": -12,
+          "notes": "Bridge to Ricciardo chapter"
+        }
+      ],
+      "bgm_track": "bgm_telemetry_drive",
+      "asset_refs": [
+        {
+          "asset_id": "photo_ricciardo_mclaren",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/ricciardo_mclaren.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Daniel_Ricciardo%2C_Mclaren_F1_Team%2C_British_GP%2C_Silverstone_2021_%2851350323865%29.jpg",
+          "attribution": "Jen Ross, CC BY 2.0, via Wikimedia Commons (File:Daniel Ricciardo, Mclaren F1 Team, British GP, Silverstone 2021 (51350323865).jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s24_ch4_ricciardo_chapter",
+      "chunk_index": 26,
+      "chapter": "05_ricciardo_mclaren",
+      "target_start_sec": 389.0,
+      "target_end_sec": 401.0,
+      "duration_sec": 12.0,
+      "engine": "hyperframes",
+      "template_id": "capitulo",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "Capítulo 4",
+      "narration_text": "Capítulo quatro: o cheque de 18 milhões da McLaren. Em agosto de 2022, a equipe de Woking pagou uma fortuna para Daniel Ricciardo não pilotar seu carro em 2023.",
+      "narration_en_ref": "Chapter four: McLaren's 18-million-dollar check. In August 2022, the Woking team paid a fortune for Daniel Ricciardo not to drive their car in 2023.",
+      "visual_summary": "Chapter 04 title card introducing Daniel Ricciardo's August 2022 McLaren buyout.",
+      "template_props": {
+        "chapter_number": "04",
+        "chapter_title": "PAGO PARA NÃO CORRER",
+        "chapter_subtitle": "Daniel Ricciardo e a aposta de US$ 18M da McLaren",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "team_radio_beep",
+          "offset_sec": 0.2,
+          "gain_db": -12,
+          "notes": "Chapter 4 opener"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_ricciardo_portrait",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/ricciardo_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daniel_Ricciardo_January_2024.jpg",
+          "attribution": "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons (File:Daniel Ricciardo January 2024.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s25_ricciardo_buyout_card",
+      "chunk_index": 27,
+      "chapter": "05_ricciardo_mclaren",
+      "target_start_sec": 401.0,
+      "target_end_sec": 417.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "18 milhões de dólares",
+      "narration_text": "Ricciardo tinha contrato garantido até o fim de 2023. Para romper o vínculo um ano antes, a McLaren aceitou uma rescisão estimada pela imprensa especializada em 18 milhões de dólares — com ajustes de compensação discutidos entre 10 e 18 milhões.",
+      "narration_en_ref": "Ricciardo held a guaranteed contract through the end of 2023. To break the deal a year early, McLaren agreed to a buyout reportedly estimated by specialist press at 18 million dollars—with 2023 offset discussions ranging between 10 and 18 million.",
+      "visual_summary": "Financial card displaying McLaren's estimated US$ 18M early termination payout for Daniel Ricciardo.",
+      "template_props": {
+        "eyebrow": "ESTIMADO PELA IMPRENSA ESPECIALIZADA",
+        "headline": "RESCISÃO DE DANIEL RICCIARDO",
+        "amount": "US$ 18M",
+        "currency": "USD",
+        "subtext": "Rescisão antecipada em agosto de 2022 (offset 2023 discutido em US$ 10–18M)",
+        "badge": "MCLAREN F1 • 2022",
+        "accent": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "DANIEL RICCIARDO",
+        "subtitle": "Rescisão Antecipada McLaren — Agosto de 2022 (Est. US$ 18M)",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 8.0,
+          "gain_db": -10,
+          "notes": "US$ 18M reveal"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_ricciardo_portrait",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/ricciardo_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daniel_Ricciardo_January_2024.jpg",
+          "attribution": "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons (File:Daniel Ricciardo January 2024.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s26_ricciardo_vs_norris_2022",
+      "chunk_index": 28,
+      "chapter": "05_ricciardo_mclaren",
+      "target_start_sec": 417.0,
+      "target_end_sec": 433.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "foto_paralaxe",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "3,3 vezes",
+      "narration_text": "Os números oficiais de 2022 explicam a pressa. Lando Norris terminou a temporada com 122 pontos. Daniel Ricciardo marcou apenas 37. Uma diferença de 85 pontos — Norris entregou 3,3 vezes mais pontos no mesmo equipamento.",
+      "narration_en_ref": "The official 2022 numbers explain the urgency. Lando Norris finished the season with 122 points. Daniel Ricciardo scored just 37. An 85-point gap—Norris delivered 3.3 times more points in the same machinery.",
+      "visual_summary": "Editorial comparison of Lando Norris (122 pts) vs Daniel Ricciardo (37 pts) in 2022.",
+      "template_props": {
+        "title": "NORRIS 122 vs. RICCIARDO 37",
+        "subtitle": "Diferença de 85 pontos na temporada 2022 (Fonte: Jolpica-F1)",
+        "image_path": "episodes/EP01/02_script/assets/norris_portrait.jpg",
+        "callout_value": "3,3x",
+        "parallax_depth": 0.11
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "MCLAREN 2022 — JOLPICA-F1",
+        "subtitle": "Lando Norris 122 pts (P7) vs. Daniel Ricciardo 37 pts (P11)",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 10.0,
+          "gain_db": -9,
+          "notes": "85-point gap"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_norris_portrait",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/norris_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
+          "attribution": "Steffen Prößdorf / Mb2437, CC BY-SA 4.0, via Wikimedia Commons (Dutch GP 2024)"
+        },
+        {
+          "asset_id": "photo_ricciardo_portrait",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/ricciardo_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daniel_Ricciardo_January_2024.jpg",
+          "attribution": "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons (File:Daniel Ricciardo January 2024.jpg)"
+        },
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s27_mclaren_14pts_alpine",
+      "chunk_index": 29,
+      "chapter": "05_ricciardo_mclaren",
+      "target_start_sec": 433.0,
+      "target_end_sec": 448.0,
+      "duration_sec": 15.0,
+      "engine": "hyperframes",
+      "template_id": "manchete",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "14 pontos",
+      "narration_text": "No Mundial de Construtores de 2022, a Alpine ficou em quarto lugar com 173 pontos. A McLaren terminou em quinto com 159. Apenas 14 pontos separaram as duas equipes — e custaram milhões em distribuição comercial.",
+      "narration_en_ref": "In the 2022 Constructors' Championship, Alpine took fourth with 173 points. McLaren finished fifth with 159. Just 14 points separated the two teams—and cost millions in commercial prize distribution.",
+      "visual_summary": "Editorial headline card highlighting Alpine 173 vs McLaren 159 (14-point P4 loss).",
+      "template_props": {
+        "source": "CLASSIFICAÇÃO FINAL WCC 2022 • JOLPICA-F1",
+        "headline": "ALPINE 173 vs. MCLAREN 159: P4 PERDIDO POR 14 PONTOS",
+        "highlight_words": [
+          "14 PONTOS",
+          "MCLAREN 159"
+        ],
+        "date_label": "O GATILHO DA DEMISSÃO"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 6.5,
+          "gain_db": -16,
+          "notes": "14 points highlight"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s28_ricciardo_kenburns_exit",
+      "chunk_index": 30,
+      "chapter": "05_ricciardo_mclaren",
+      "target_start_sec": 448.0,
+      "target_end_sec": 463.0,
+      "duration_sec": 15.0,
+      "engine": "ffmpeg_kenburns",
+      "template_id": "kenburns",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "Oscar Piastri",
+      "narration_text": "Na época, muita gente chamou o cheque de 18 milhões de desperdício. Afinal, a McLaren estava pagando um vencedor de oito corridas para sair pela porta dos fundos e abrir vaga para o estreante Oscar Piastri.",
+      "narration_en_ref": "At the time, plenty of people called the 18-million-dollar check a waste. After all, McLaren was paying an eight-time Grand Prix winner to walk out the back door and make room for rookie Oscar Piastri.",
+      "visual_summary": "Ken Burns slow pan across Daniel Ricciardo in the McLaren at Silverstone.",
+      "template_props": {
+        "image_path": "episodes/EP01/02_script/assets/ricciardo_mclaren.jpg",
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan": "right_to_left",
+        "caption": "Daniel Ricciardo — McLaren F1 Team"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "whoosh_transition",
+          "offset_sec": 0.3,
+          "gain_db": -13,
+          "notes": "Editorial B-roll cut"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_ricciardo_mclaren",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/ricciardo_mclaren.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Daniel_Ricciardo%2C_Mclaren_F1_Team%2C_British_GP%2C_Silverstone_2021_%2851350323865%29.jpg",
+          "attribution": "Jen Ross, CC BY 2.0, via Wikimedia Commons (File:Daniel Ricciardo, Mclaren F1 Team, British GP, Silverstone 2021 (51350323865).jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s29_three_bills_timeline",
+      "chunk_index": 31,
+      "chapter": "05_ricciardo_mclaren",
+      "target_start_sec": 463.0,
+      "target_end_sec": 479.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "timeline",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "três anos",
+      "narration_text": "Coloque os três episódios na mesma régua de três anos. Agosto de 2022: Ricciardo, estimado em 18 milhões de dólares. Dezembro de 2024: Pérez, estimado em 16 a 20 milhões. Julho de 2025: Horner, 76,027 milhões de libras registrados em balanço.",
+      "narration_en_ref": "Put all three episodes on the same three-year ruler. August 2022: Ricciardo, estimated at 18 million dollars. December 2024: Pérez, estimated at 16 to 20 million. July 2025: Horner, 76.027 million pounds recorded in filings.",
+      "visual_summary": "Master 3-year timeline stacking all three multi-million exits totaling $120M+ / R$ 600M+.",
+      "template_props": {
+        "title": "3 ANOS • 3 DEMISSÕES • R$ 600 MILHÕES",
+        "events": [
+          {
+            "date": "AGO 2022",
+            "label": "Daniel Ricciardo (McLaren) — est. US$ 18M"
+          },
+          {
+            "date": "DEZ 2024",
+            "label": "Sergio Pérez (Red Bull) — est. US$ 16–20M"
+          },
+          {
+            "date": "JUL 2025",
+            "label": "Christian Horner (Red Bull) — £76,027M (Oficial)"
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "telemetry_tick",
+          "offset_sec": 4.0,
+          "gain_db": -16,
+          "notes": "Timeline node 1"
+        },
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 12.0,
+          "gain_db": -10,
+          "notes": "Horner £76.027M peak"
+        }
+      ],
+      "bgm_track": "bgm_financial_tension",
+      "asset_refs": [
+        {
+          "asset_id": "photo_ricciardo_portrait",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/ricciardo_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daniel_Ricciardo_January_2024.jpg",
+          "attribution": "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons (File:Daniel Ricciardo January 2024.jpg)"
+        },
+        {
+          "asset_id": "photo_perez_portrait",
+          "license": "CC BY-SA 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/perez_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2019_Formula_One_tests_Barcelona%2C_P%C3%A9rez_%2847200017422%29.jpg",
+          "attribution": "Marc Alvarado, CC BY-SA 2.0, via Wikimedia Commons (File:2019 Formula One tests Barcelona, Pérez (47200017422).jpg)"
+        },
+        {
+          "asset_id": "photo_horner_portrait",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Horner_at_F1_Live_in_London_02.jpg",
+          "attribution": "Ben Sutherland, CC BY 2.0, via Wikimedia Commons (File:Horner at F1 Live in London 02.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s30_ch5_irony_chapter",
+      "chunk_index": 32,
+      "chapter": "06_irony_climax",
+      "target_start_sec": 479.0,
+      "target_end_sec": 491.0,
+      "duration_sec": 12.0,
+      "engine": "hyperframes",
+      "template_id": "capitulo",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "E aqui entra a ironia",
+      "narration_text": "E aqui entra a ironia que explica toda a economia moderna da Fórmula 1. Por que as equipes conseguem pagar 600 milhões de reais em demissões sem estourar o teto orçamentário?",
+      "narration_en_ref": "And here is the irony that explains the entire modern economics of Formula 1. Why can teams pay over 120 million dollars in severance without breaching the cost cap?",
+      "visual_summary": "Chapter 05 title card introducing the Cost-Cap Loophole & Ironic Climax.",
+      "template_props": {
+        "chapter_number": "05",
+        "chapter_title": "A IRONIA DO TETO ORÇAMENTÁRIO",
+        "chapter_subtitle": "Por que demitir caro pode sair barato na F1",
+        "accent_color": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "riser_tension",
+          "offset_sec": 0.4,
+          "gain_db": -12,
+          "notes": "Act 4 irony shift"
+        }
+      ],
+      "bgm_track": "bgm_irony_climax",
+      "asset_refs": [
+        {
+          "asset_id": "photo_mclaren_mcl38",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/mclaren_mcl38.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/2024_McLaren_MCL38_Lando_Norris_F1.jpg",
+          "attribution": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons (File:2024 McLaren MCL38 Lando Norris F1.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s31_cost_cap_exemption_card",
+      "chunk_index": 33,
+      "chapter": "06_irony_climax",
+      "target_start_sec": 491.0,
+      "target_end_sec": 508.0,
+      "duration_sec": 17.0,
+      "engine": "hyperframes",
+      "template_id": "card_financeiro",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "fora do teto",
+      "narration_text": "Porque o regulamento financeiro da FIA exclui do limite de 135 milhões justamente os salários dos pilotos e dos três executivos mais bem pagos da equipe. Você não pode gastar um milhão extra numa asa dianteira — mas pode pagar 76 milhões de libras para trocar o chefe.",
+      "narration_en_ref": "Because FIA financial regulations exempt driver salaries and the team's three highest-paid executives from the 135-million-dollar cap. You cannot spend an extra million on a front wing—but you can pay 76 million pounds to replace the boss.",
+      "visual_summary": "Financial rule breakdown contrasting CAPPED ($135M car/engineers) vs EXEMPT (drivers + top 3 executives).",
+      "template_props": {
+        "eyebrow": "REGULAMENTO FINANCEIRO FIA",
+        "headline": "FORA DO TETO ORÇAMENTÁRIO",
+        "amount": "ISENTO",
+        "currency": "FIA",
+        "subtext": "Pilotos + 3 executivos mais bem pagos não contam no limite de US$ 135M",
+        "badge": "BRECHA LEGAL",
+        "accent": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "ISENÇÃO DO TETO ORÇAMENTÁRIO",
+        "subtitle": "Pilotos + Top 3 Executivos ficam fora do limite FIA",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 11.0,
+          "gain_db": -9,
+          "notes": "Exempt rule stamp"
+        }
+      ],
+      "bgm_track": "bgm_irony_climax",
+      "asset_refs": [
+        {
+          "asset_id": "photo_horner_portrait",
+          "license": "CC BY 2.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Horner_at_F1_Live_in_London_02.jpg",
+          "attribution": "Ben Sutherland, CC BY 2.0, via Wikimedia Commons (File:Horner at F1 Live in London 02.jpg)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s32_mclaren_2024_payoff",
+      "chunk_index": 34,
+      "chapter": "06_irony_climax",
+      "target_start_sec": 508.0,
+      "target_end_sec": 524.0,
+      "duration_sec": 16.0,
+      "engine": "ffmpeg_kenburns",
+      "template_id": "kenburns",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "666 pontos",
+      "narration_text": "E olhe o resultado daquela decisão da McLaren que parecia cara demais em 2022. Com Lando Norris e Oscar Piastri juntos, a equipe saltou do quinto lugar para campeã mundial de construtores em 2024, com 666 pontos.",
+      "narration_en_ref": "And look at the payoff of that McLaren decision that looked too expensive in 2022. With Lando Norris and Oscar Piastri together, the team vaulted from fifth place to 2024 Constructors' World Champions with 666 points.",
+      "visual_summary": "Ken Burns editorial push-in on the 2024 championship-winning McLaren MCL38.",
+      "template_props": {
+        "image_path": "episodes/EP01/02_script/assets/mclaren_mcl38.jpg",
+        "zoom_start": 1.0,
+        "zoom_end": 1.08,
+        "pan": "center_in",
+        "caption": "McLaren MCL38 — Campeã de Construtores 2024 (666 pts)"
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "MCLAREN F1 TEAM — 2024",
+        "subtitle": "Campeã Mundial de Construtores • 666 Pontos (Jolpica-F1)",
+        "start_offset_sec": 1.5,
+        "duration_sec": 5.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "cash_document_sting",
+          "offset_sec": 11.0,
+          "gain_db": -10,
+          "notes": "666 points title payoff"
+        }
+      ],
+      "bgm_track": "bgm_irony_climax",
+      "asset_refs": [
+        {
+          "asset_id": "photo_mclaren_mcl38",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/mclaren_mcl38.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/2024_McLaren_MCL38_Lando_Norris_F1.jpg",
+          "attribution": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons (File:2024 McLaren MCL38 Lando Norris F1.jpg)"
+        },
+        {
+          "asset_id": "telemetry_ep01_data",
+          "license": "Open Public API Data (Non-FOM Broadcast)",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/telemetry_data.json",
+          "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+          "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s33_irony_cheap_to_fire",
+      "chunk_index": 35,
+      "chapter": "06_irony_climax",
+      "target_start_sec": 524.0,
+      "target_end_sec": 540.0,
+      "duration_sec": 16.0,
+      "engine": "hyperframes",
+      "template_id": "manchete",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "sai mais barato",
+      "narration_text": "O cheque estimado em 18 milhões para demitir Ricciardo se pagou com sobras em premiação, patrocinadores e um título mundial. Já a demora da Red Bull custou dois lugares no campeonato — e precedeu uma rescisão histórica de 76 milhões de libras.",
+      "narration_en_ref": "The estimated 18-million-dollar check to release Ricciardo paid for itself many times over in prize money, sponsors, and a world title. Red Bull's delay, meanwhile, cost two championship spots—and preceded a historic 76-million-pound exit.",
+      "visual_summary": "Editorial verdict headline contrasting McLaren's profitable buyout against Red Bull's delayed cost.",
+      "template_props": {
+        "source": "VEREDITO FINANCEIRO • FÓRMULA 1",
+        "headline": "NA F1, DEMITIR CARO PODE SAIR MAIS BARATO DO QUE ESPERAR",
+        "highlight_words": [
+          "DEMITIR CARO",
+          "MAIS BARATO"
+        ],
+        "date_label": "666 PTS vs. £76,027M"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0.0,
+        "duration_sec": 0.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "stamp_impact",
+          "offset_sec": 12.0,
+          "gain_db": -9,
+          "notes": "Final thesis impact"
+        }
+      ],
+      "bgm_track": "bgm_irony_climax",
+      "asset_refs": [
+        {
+          "asset_id": "photo_mclaren_mcl38",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/mclaren_mcl38.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/2024_McLaren_MCL38_Lando_Norris_F1.jpg",
+          "attribution": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons (File:2024 McLaren MCL38 Lando Norris F1.jpg)"
+        },
+        {
+          "asset_id": "photo_rb20_car",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3937_by_Stepro.jpg",
+          "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Red Bull RB20 Dutch GP 2024)"
+        }
+      ]
+    },
+    {
+      "scene_id": "s34_final_binary_cta",
+      "chunk_index": 36,
+      "chapter": "06_irony_climax",
+      "target_start_sec": 540.0,
+      "target_end_sec": 554.0,
+      "duration_sec": 14.0,
+      "engine": "hyperframes",
+      "template_id": "foto_paralaxe",
+      "a_b_roll": "A-roll",
+      "cut_keyword": "responda nos comentários",
+      "narration_text": "Agora eu quero saber a sua leitura: no comando de uma equipe de Fórmula 1, você pagaria essa fortuna para romper o contrato na hora ou seguraria o prejuízo até o fim do acordo? Responda nos comentários.",
+      "narration_en_ref": "Now I want your take: running a Formula 1 team, would you pay that fortune to break the contract immediately, or absorb the loss until the deal runs out? Answer in the comments.",
+      "visual_summary": "Clean dark-carbon closing card with binary A vs B debate prompt over subtle editorial photo.",
+      "template_props": {
+        "title": "QUAL SERIA A SUA DECISÃO?",
+        "subtitle": "A) Pagar a multa e demitir na hora  •  B) Segurar o contrato até o fim",
+        "image_path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+        "callout_value": "A vs. B",
+        "parallax_depth": 0.08
+      },
+      "lower_third": {
+        "enabled": true,
+        "title": "DEBATE FÓRMULA CONTADA",
+        "subtitle": "A) Romper o contrato na hora  |  B) Segurar até o fim",
+        "start_offset_sec": 1.5,
+        "duration_sec": 6.0
+      },
+      "sfx_cues": [
+        {
+          "sfx_type": "team_radio_beep",
+          "offset_sec": 12.5,
+          "gain_db": -12,
+          "notes": "Crisp documentary outro sign-off"
+        }
+      ],
+      "bgm_track": "bgm_irony_climax",
+      "asset_refs": [
+        {
+          "asset_id": "photo_rb20_car",
+          "license": "CC BY-SA 4.0",
+          "fom_free": true,
+          "path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3937_by_Stepro.jpg",
+          "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Red Bull RB20 Dutch GP 2024)"
+        }
+      ]
+    }
+  ]
+}

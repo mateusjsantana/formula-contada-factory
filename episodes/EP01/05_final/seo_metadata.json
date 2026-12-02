@@ -1,0 +1,430 @@
+{
+  "episode_id": "EP01",
+  "channel_name": "Fórmula Contada",
+  "primary_language": "pt-BR",
+  "dub_ready_languages": [
+    "en-US"
+  ],
+  "titles": {
+    "pt_br": "A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo",
+    "en_dub": "The $120M Cost of Getting Fired in F1: Horner, Pérez & Ricciardo",
+    "selected_title_score": 88.0,
+    "candidates": [
+      {
+        "id": "C1_WINNER",
+        "pt_title": "A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo",
+        "pt_thumb": "£76M FORA",
+        "en_title": "The $120M Cost of Getting Fired in F1",
+        "en_thumb": "£76M EXIT",
+        "angle": "Concrete total cost + 3 high-profile F1 firings; mobile-safe <= 40 chars EN, zero duplicate words.",
+        "pt_eval": {
+          "title": "A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo",
+          "chars": 54,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"A Demissão de R$ 600M na F1: Horner,...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "54 characters, inside the 60-character desktop cut",
+            "2 all-caps word for emphasis",
+            "carries a concrete figure (600, 1)",
+            "thumbnail and title carry different words"
+          ]
+        },
+        "en_eval": {
+          "title": "The $120M Cost of Getting Fired in F1",
+          "chars": 37,
+          "score": 100,
+          "issues": [],
+          "good": [
+            "37 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (120, 1)",
+            "thumbnail and title carry different words"
+          ]
+        }
+      },
+      {
+        "id": "C2",
+        "pt_title": "Por Que a F1 Gastou R$ 600M Para Demitir 3 Nomes?",
+        "pt_thumb": "SEM CORRER",
+        "en_title": "Why Did F1 Pay $120M to Fire 3 Stars?",
+        "en_thumb": "ZERO LAPS",
+        "angle": "Question formula (top swipe.py outlier trigger) + concrete total + 3 people.",
+        "pt_eval": {
+          "title": "Por Que a F1 Gastou R$ 600M Para Demitir 3 Nomes?",
+          "chars": 49,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"Por Que a F1 Gastou R$ 600M Para...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "49 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (1, 600, 3)",
+            "open question in the title",
+            "thumbnail and title carry different words"
+          ]
+        },
+        "en_eval": {
+          "title": "Why Did F1 Pay $120M to Fire 3 Stars?",
+          "chars": 37,
+          "score": 100,
+          "issues": [],
+          "good": [
+            "37 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (1, 120, 3)",
+            "open question in the title",
+            "thumbnail and title carry different words"
+          ]
+        }
+      },
+      {
+        "id": "C3",
+        "pt_title": "O Preço Real de Demitir Horner, Pérez e Ricciardo (R$ 600M)",
+        "pt_thumb": "CONTA REAL",
+        "en_title": "The Real Price of Firing Horner, Pérez & Ricciardo ($120M)",
+        "en_thumb": "PAID TO GO",
+        "angle": "Explicitly names all 3 figures + dollar figure (58 chars EN, desktop-safe).",
+        "pt_eval": {
+          "title": "O Preço Real de Demitir Horner, Pérez e Ricciardo (R$ 600M)",
+          "chars": 59,
+          "score": 84,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"O Preço Real de Demitir Horner, Pérez e...\" - check the subject survives"
+            ],
+            [
+              "duplicate",
+              "thumbnail repeats the title on real - the thumbnail should say what the title does not"
+            ]
+          ],
+          "good": [
+            "59 characters, inside the 60-character desktop cut",
+            "2 all-caps word for emphasis",
+            "carries a concrete figure (600)"
+          ]
+        },
+        "en_eval": {
+          "title": "The Real Price of Firing Horner, Pérez & Ricciardo ($120M)",
+          "chars": 58,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"The Real Price of Firing Horner, Pérez...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "58 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (120)",
+            "thumbnail and title carry different words"
+          ]
+        }
+      },
+      {
+        "id": "C4",
+        "pt_title": "£76M Para Sair: A Demissão Mais Cara da F1",
+        "pt_thumb": "HORNER FORA",
+        "en_title": "£76M to Leave: Inside F1's Costliest Exit",
+        "en_thumb": "ZERO RACES",
+        "angle": "Leads with UK Companies House exact £76M filing figure.",
+        "pt_eval": {
+          "title": "£76M Para Sair: A Demissão Mais Cara da F1",
+          "chars": 42,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"£76M Para Sair: A Demissão Mais Cara da...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "42 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (76, 1)",
+            "thumbnail and title carry different words"
+          ]
+        },
+        "en_eval": {
+          "title": "£76M to Leave: Inside F1's Costliest Exit",
+          "chars": 41,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"£76M to Leave: Inside F1's Costliest...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "41 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (76, 1)",
+            "thumbnail and title carry different words"
+          ]
+        }
+      },
+      {
+        "id": "C5",
+        "pt_title": "Quanto Custa Demitir um Piloto na F1? (Conta de R$ 600M)",
+        "pt_thumb": "MULTA REAL",
+        "en_title": "What Does Firing an F1 Driver Cost? ($120M)",
+        "en_thumb": "NO SEAT",
+        "angle": "Direct 'How much / What does it cost' question mirroring Otto Historias 2.22x outlier.",
+        "pt_eval": {
+          "title": "Quanto Custa Demitir um Piloto na F1? (Conta de R$ 600M)",
+          "chars": 56,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"Quanto Custa Demitir um Piloto na F1?...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "56 characters, inside the 60-character desktop cut",
+            "2 all-caps word for emphasis",
+            "carries a concrete figure (1, 600)",
+            "thumbnail and title carry different words"
+          ]
+        },
+        "en_eval": {
+          "title": "What Does Firing an F1 Driver Cost? ($120M)",
+          "chars": 43,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"What Does Firing an F1 Driver Cost?...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "43 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (1, 120)",
+            "thumbnail and title carry different words"
+          ]
+        }
+      },
+      {
+        "id": "C6",
+        "pt_title": "3 Demissões, R$ 600 Milhões: O Lado Oculto da F1",
+        "pt_thumb": "FORA DO GRID",
+        "en_title": "3 Firings, $120M: F1's Hidden Exit Bills",
+        "en_thumb": "PAID OUT",
+        "angle": "Short numerical contrast + hidden financial angle.",
+        "pt_eval": {
+          "title": "3 Demissões, R$ 600 Milhões: O Lado Oculto da F1",
+          "chars": 48,
+          "score": 98,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"3 Demissões, R$ 600 Milhões: O Lado...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "48 characters, inside the 60-character desktop cut",
+            "carries a concrete figure (3, 600, 1)",
+            "thumbnail and title carry different words"
+          ]
+        },
+        "en_eval": {
+          "title": "3 Firings, $120M: F1's Hidden Exit Bills",
+          "chars": 40,
+          "score": 100,
+          "issues": [],
+          "good": [
+            "40 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (3, 120, 1)",
+            "thumbnail and title carry different words"
+          ]
+        }
+      },
+      {
+        "id": "C7",
+        "pt_title": "Red Bull Pagou £76M Para Demitir Horner — E Mais 2 Contas",
+        "pt_thumb": "R$ 600M",
+        "en_title": "Red Bull Paid £76M to Fire Horner — Plus 2 More",
+        "en_thumb": "$120M BILL",
+        "angle": "Brand-name front-load (Red Bull + Horner) with primary filing number.",
+        "pt_eval": {
+          "title": "Red Bull Pagou £76M Para Demitir Horner — E Mais 2 Contas",
+          "chars": 57,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"Red Bull Pagou £76M Para Demitir Horner...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "57 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (76, 2)",
+            "thumbnail and title carry different words"
+          ]
+        },
+        "en_eval": {
+          "title": "Red Bull Paid £76M to Fire Horner — Plus 2 More",
+          "chars": 47,
+          "score": 100,
+          "issues": [
+            [
+              "mobile",
+              "a mobile feed shows about \"Red Bull Paid £76M to Fire Horner —...\" - check the subject survives"
+            ]
+          ],
+          "good": [
+            "47 characters, inside the 60-character desktop cut",
+            "1 all-caps word for emphasis",
+            "carries a concrete figure (76, 2)",
+            "thumbnail and title carry different words"
+          ]
+        }
+      }
+    ]
+  },
+  "description": {
+    "pt_br": "Quanto custa demitir na Fórmula 1? Somando as rescisões de Christian Horner (£76,027M no UK Companies House), Sergio Pérez e Daniel Ricciardo, a conta ultrapassa R$ 600 milhões — sem colocar uma única peça nova na pista.\n\nNeste documentário do Fórmula Contada, cruzamos balanços financeiros oficiais, a classificação real do Mundial de Construtores 2024 (Jolpica-F1) e a telemetria do GP do México 2024 (OpenF1) para revelar o custo oculto das demissões na F1.\n\nCapítulos:\n00:00 A Conta de R$ 600 Milhões\n00:44 02_horner_76m\n03:06 03_perez_collapse\n04:36 04_telemetry_proof\n06:54 05_ricciardo_mclaren\n08:33 06_irony_climax\n\nFontes: UK Companies House, OpenF1 API, Jolpica-F1 API, Wikimedia Commons (CC).\n#Formula1 #F1 #BastidoresF1 #FormulaContada #RedBullRacing",
+    "en_dub": "How much does getting fired in Formula 1 actually cost? Adding the buyouts of Christian Horner (£76.027M in UK Companies House), Sergio Pérez, and Daniel Ricciardo, the bill tops $120 million without bolting a single new part onto a car.\n\nChapters:\n00:00 The $120M Firing Bill\n00:44 02_horner_76m\n03:06 03_perez_collapse\n04:36 04_telemetry_proof\n06:54 05_ricciardo_mclaren\n08:33 06_irony_climax\n\nSources: UK Companies House, OpenF1 API, Jolpica-F1 API, Wikimedia Commons (CC).\n#Formula1 #F1 #RedBullRacing #McLaren"
+  },
+  "tags": {
+    "pt_br": [
+      "formula 1",
+      "f1",
+      "formula contada",
+      "bastidores f1",
+      "christian horner",
+      "sergio perez",
+      "daniel ricciardo",
+      "red bull racing",
+      "mclaren f1",
+      "telemetria f1",
+      "dinheiro na f1",
+      "demissoes f1",
+      "documentario f1"
+    ],
+    "en_dub": [
+      "formula 1",
+      "f1 documentary",
+      "christian horner",
+      "sergio perez",
+      "daniel ricciardo",
+      "red bull racing",
+      "mclaren f1",
+      "f1 telemetry",
+      "f1 contracts",
+      "f1 business"
+    ]
+  },
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "start_sec": 0.0,
+      "title_pt_br": "A Conta de R$ 600 Milhões",
+      "title_en_dub": "The $120M Firing Bill"
+    },
+    {
+      "timestamp": "00:44",
+      "start_sec": 43.583,
+      "title_pt_br": "02_horner_76m",
+      "title_en_dub": "02_horner_76m"
+    },
+    {
+      "timestamp": "03:06",
+      "start_sec": 185.774,
+      "title_pt_br": "03_perez_collapse",
+      "title_en_dub": "03_perez_collapse"
+    },
+    {
+      "timestamp": "04:36",
+      "start_sec": 276.221,
+      "title_pt_br": "04_telemetry_proof",
+      "title_en_dub": "04_telemetry_proof"
+    },
+    {
+      "timestamp": "06:54",
+      "start_sec": 414.035,
+      "title_pt_br": "05_ricciardo_mclaren",
+      "title_en_dub": "05_ricciardo_mclaren"
+    },
+    {
+      "timestamp": "08:33",
+      "start_sec": 513.27,
+      "title_pt_br": "06_irony_climax",
+      "title_en_dub": "06_irony_climax"
+    }
+  ],
+  "thumbnail": {
+    "concept": "Alto contraste editorial com Christian Horner, Sergio Pérez e Daniel Ricciardo sobre fundo carbono #0B0D10, selo vermelho #E10600 e destaque financeiro R$ 600M em dourado #D4AF37.",
+    "text_overlay_pt_br": "R$ 600M",
+    "text_overlay_en_dub": "$120M FIRED",
+    "file_path": "episodes/EP01/01_package/EP01_thumbnail.png",
+    "width": 1280,
+    "height": 720
+  },
+  "shorts": [
+    {
+      "short_id": "EP01_S01",
+      "title_pt_br": "A Demissão de R$ 600 Milhões na F1 #f1 #shorts",
+      "title_en_dub": "The $120M Cost of Getting Fired in F1 #f1 #shorts",
+      "source_start_sec": 0.0,
+      "source_end_sec": 43.583,
+      "duration_sec": 43.583,
+      "hook_line": "76 milhões de libras por UMA única demissão na Fórmula 1.",
+      "hashtags": [
+        "#f1",
+        "#formula1",
+        "#redbullracing",
+        "#bastidoresf1",
+        "#shorts"
+      ],
+      "file_path": "episodes/EP01/05_final/EP01_short_01_horner_600m.mp4"
+    },
+    {
+      "short_id": "EP01_S02",
+      "title_pt_br": "348 km/h Igual ao Verstappen... Mas 1,44s Mais Lento #f1",
+      "title_en_dub": "Same 348 km/h Top Speed as Verstappen... 1.44s Slower #f1",
+      "source_start_sec": 314.679,
+      "source_end_sec": 352.292,
+      "duration_sec": 37.613,
+      "hook_line": "Mesma velocidade máxima na reta, mas 1,440s perdidos nas curvas.",
+      "hashtags": [
+        "#f1",
+        "#telemetria",
+        "#verstappen",
+        "#sergioperez",
+        "#shorts"
+      ],
+      "file_path": "episodes/EP01/05_final/EP01_short_02_perez_telemetria.mp4"
+    },
+    {
+      "short_id": "EP01_S03",
+      "title_pt_br": "US$ 18 Milhões Para NÃO Correr na F1 #f1 #mclaren",
+      "title_en_dub": "Paid $18 Million NOT to Drive in F1 #f1 #mclaren",
+      "source_start_sec": 426.267,
+      "source_end_sec": 472.267,
+      "duration_sec": 46.0,
+      "hook_line": "A McLaren pagou US$ 18 milhões para Ricciardo sair — e foi campeã.",
+      "hashtags": [
+        "#f1",
+        "#mclaren",
+        "#ricciardo",
+        "#piastri",
+        "#shorts"
+      ],
+      "file_path": "episodes/EP01/05_final/EP01_short_03_ricciardo_mclaren.mp4"
+    }
+  ]
+}

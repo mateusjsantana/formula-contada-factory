@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <title>Fórmula Contada — Mapa</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+      font-family: "Inter", "Liberation Sans", sans-serif;
+    }
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+    }
+    #stage {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"
+       data-composition-id="mapa"
+       data-width="1920"
+       data-height="1080"
+       data-fps="30"
+       data-duration="12">
+    <canvas id="stage" width="1920" height="1080"></canvas>
+  </div>
+  <!-- __PROPS_INJECT__ -->
+  <script type="module">
+    import { BRAND } from "./shared/style.js";
+    import {
+      clamp,
+      lerp,
+      segmentProgress,
+      easeOutCubic,
+      easeInOutCubic,
+      fontSpec,
+      drawRoundedRect,
+      drawBadge,
+      wrapText,
+      drawCarbonBackground,
+      drawEditorialHeader,
+      drawEditorialFooter,
+      registerSeekRuntime,
+    } from "./shared/canvas-utils.js";
+
+    const DEFAULT_PROPS = {
+      kicker: "LOCALIZAÇÃO · MOTORSPORT VALLEY UK",
+      right_tag: "52.04°N · 0.76°W",
+      title: "CORREDOR MILTON KEYNES → SILVERSTONE",
+      subtitle: "O epicentro financeiro onde se concentram as sedes da Fórmula 1 moderna.",
+      mode: "route",
+      points: [
+        { label: "MILTON KEYNES", sublabel: "Red Bull Racing Campus", x: 0.22, y: 0.30, metric: "£76,03M", highlight: true },
+        { label: "BRACKLEY", sublabel: "Mercedes-AMG F1 HQ", x: 0.44, y: 0.56, metric: "38 km" },
+        { label: "SILVERSTONE", sublabel: "Aston Martin & Circuito", x: 0.64, y: 0.28, metric: "5,89 km" },
+        { label: "WOKING", sublabel: "McLaren Technology Centre", x: 0.80, y: 0.76, metric: "$18M" },
+      ],
+      callout_metric: {
+        label: "CAPITAL NO CORREDOR",
+        value: "£450M+",
+        subvalue: "4 SEDES EM 110 KM",
+      },
+      source: "FONTE: COMPANIES HOUSE UK · TELEMETRIA GEOGRÁFICA",
+    };
+
+    const props = Object.assign({}, DEFAULT_PROPS, window.__BLOCK_PROPS__ || {});
+    const rootEl = document.getElementById("root");
+    const canvas = document.getElementById("stage");
+    const ctx = canvas.getContext("2d");
+    const W = BRAND.width;
+    const H = BRAND.height;
+    const SZ = BRAND.safeZone;
+    const DURATION = Number(rootEl.getAttribute("data-duration")) || 12;
+
+    function buildPolyline(rawPts, box, closed) {
+      const pts = rawPts.map((p) => ({
+        ...p,
+        px: box.x + 70 + clamp(Number(p.x) || 0.5, 0.05, 0.95) * (box.w - 140),
+        py: box.y + 70 + clamp(Number(p.y) || 0.5, 0.05, 0.95) * (box.h - 140),
+      }));
+      const seq = closed && pts.length > 2 ? [...pts, pts[0]] : pts;
+      const segs = [];
+      let totalLen = 0;
+      for (let i = 0; i < seq.length - 1; i++) {
+        const dx = seq[i + 1].px - seq[i].px;
+        const dy = seq[i + 1].py - seq[i].py;
+        const len = Math.hypot(dx, dy);
+        segs.push({ a: seq[i], b: seq[i + 1], len, startDist: totalLen });
+        totalLen += len;
+      }
+      return { pts, seq, segs, totalLen };
+    }
+
+    function sampleAlong(poly, frac) {
+      if (poly.segs.length === 0) return { x: 0, y: 0 };
+      const target = clamp(frac, 0, 1) * poly.totalLen;
+      for (const seg of poly.segs) {
+        if (target <= seg.startDist + seg.len || seg === poly.segs[poly.segs.length - 1]) {
+          const local = seg.len > 0 ? clamp((target - seg.startDist) / seg.len, 0, 1) : 0;
+          return {
+            x: lerp(seg.a.px, seg.b.px, local),
+            y: lerp(seg.a.py, seg.b.py, local),
+          };
+        }
+      }
+      const last = poly.seq[poly.seq.length - 1];
+      return { x: last.px, y: last.py };
+    }
+
+    function renderAt(t) {
+      const time = clamp(Number(t) || 0, 0, DURATION);
+      const norm = DURATION > 0 ? time / DURATION : 0;
+
+      drawCarbonBackground(ctx, W, H, time, { seed: 202 });
+      const contentTop = drawEditorialHeader(ctx, props.kicker, props.right_tag, time);
+
+      // Headline block
+      ctx.save();
+      ctx.font = fontSpec(700, 56, "display");
+      ctx.fillStyle = BRAND.colors.textPrimaryWhite;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.fillText(String(props.title || "").toUpperCase(), SZ.x, contentTop + 6);
+
+      ctx.font = fontSpec(400, 32, "body");
+      ctx.fillStyle = BRAND.colors.textMuted;
+      ctx.fillText(String(props.subtitle || ""), SZ.x, contentTop + 72);
+      ctx.restore();
+
+      const bodyY = contentTop + 124;
+      const bodyH = SZ.bottom - 76 - bodyY;
+      const mapW = 1140;
+      const sideGap = 28;
+      const sideX = SZ.x + mapW + sideGap;
+      const sideW = SZ.width - mapW - sideGap;
+      const mapBox = { x: SZ.x, y: bodyY, w: mapW, h: bodyH };
+
+      // Map container
+      ctx.save();
+      drawRoundedRect(ctx, mapBox.x, mapBox.y, mapBox.w, mapBox.h, 16);
+      ctx.fillStyle = BRAND.colors.surfaceElevated;
+      ctx.fill();
+      ctx.strokeStyle = BRAND.colors.borderSubtle;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Clip interior for map graphics
+      ctx.save();
+      drawRoundedRect(ctx, mapBox.x + 2, mapBox.y + 2, mapBox.w - 4, mapBox.h - 4, 14);
+      ctx.clip();
+
+      // Coordinate grid inside map
+      ctx.strokeStyle = "rgba(168, 176, 188, 0.10)";
+      ctx.lineWidth = 1;
+      for (let gx = mapBox.x + 90; gx < mapBox.x + mapBox.w; gx += 120) {
+        ctx.beginPath();
+        ctx.moveTo(gx, mapBox.y);
+        ctx.lineTo(gx, mapBox.y + mapBox.h);
+        ctx.stroke();
+      }
+      for (let gy = mapBox.y + 80; gy < mapBox.y + mapBox.h; gy += 100) {
+        ctx.beginPath();
+        ctx.moveTo(mapBox.x, gy);
+        ctx.lineTo(mapBox.x + mapBox.w, gy);
+        ctx.stroke();
+      }
+
+      // Subtle radar sweep ring centered on map
+      const cx = mapBox.x + mapBox.w * 0.5;
+      const cy = mapBox.y + mapBox.h * 0.5;
+      const radarR = 140 + ((time * 90) % 420);
+      ctx.strokeStyle = "rgba(225, 6, 0, 0.16)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(cx, cy, radarR, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // Topographic contour rings (deterministic)
+      ctx.strokeStyle = "rgba(38, 44, 54, 0.65)";
+      ctx.lineWidth = 1.5;
+      for (let r = 1; r <= 3; r++) {
+        ctx.beginPath();
+        ctx.ellipse(
+          mapBox.x + mapBox.w * 0.42,
+          mapBox.y + mapBox.h * 0.46,
+          160 * r,
+          95 * r,
+          -0.22,
+          0,
+          Math.PI * 2
+        );
+        ctx.stroke();
+      }
+
+      const rawPoints = Array.isArray(props.points) && props.points.length > 0 ? props.points : DEFAULT_PROPS.points;
+      const closed = props.mode === "circuit";
+      const poly = buildPolyline(rawPoints, mapBox, closed);
+
+      // Base dashed guide route
+      if (poly.seq.length >= 2) {
+        ctx.save();
+        ctx.strokeStyle = "rgba(168, 176, 188, 0.28)";
+        ctx.lineWidth = 5;
+        ctx.setLineDash([12, 10]);
+        ctx.beginPath();
+        ctx.moveTo(poly.seq[0].px, poly.seq[0].py);
+        for (let i = 1; i < poly.seq.length; i++) {
+          ctx.lineTo(poly.seq[i].px, poly.seq[i].py);
+        }
+        ctx.stroke();
+        ctx.restore();
+
+        // Animated progressive F1-red route line (draws from 15% at t=0 to 100% by 65% of duration)
+        const drawFrac = lerp(0.18, 1.0, easeInOutCubic(segmentProgress(time, 0, DURATION * 0.65)));
+        const targetDist = drawFrac * poly.totalLen;
+
+        // Glow under-stroke
+        ctx.save();
+        ctx.strokeStyle = "rgba(225, 6, 0, 0.35)";
+        ctx.lineWidth = 14;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.beginPath();
+        ctx.moveTo(poly.seq[0].px, poly.seq[0].py);
+        for (const seg of poly.segs) {
+          if (targetDist >= seg.startDist + seg.len) {
+            ctx.lineTo(seg.b.px, seg.b.py);
+          } else if (targetDist > seg.startDist) {
+            const local = (targetDist - seg.startDist) / seg.len;
+            ctx.lineTo(lerp(seg.a.px, seg.b.px, local), lerp(seg.a.py, seg.b.py, local));
+            break;
+          }
+        }
+        ctx.stroke();
+
+        // Crisp foreground F1-red track line
+        ctx.strokeStyle = BRAND.colors.accentF1Red;
+        ctx.lineWidth = 6;
+        ctx.stroke();
+        ctx.restore();
+
+        // Moving racing dot along route (continuous motion across full [0, DURATION])
+        const racerFrac = closed ? (norm * 1.5) % 1.0 : lerp(0.12, 1.0, norm);
+        const racer = sampleAlong(poly, racerFrac);
+        const haloR = 18 + 6 * Math.sin(time * 5.0);
+        ctx.fillStyle = "rgba(225, 6, 0, 0.32)";
+        ctx.beginPath();
+        ctx.arc(racer.x, racer.y, haloR, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = BRAND.colors.textPrimaryWhite;
+        ctx.beginPath();
+        ctx.arc(racer.x, racer.y, 8, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = BRAND.colors.accentF1Red;
+        ctx.lineWidth = 3;
+        ctx.stroke();
+      }
+
+      // Draw waypoint pins & labels
+      poly.pts.forEach((pt, idx) => {
+        const revealAt = (idx / Math.max(1, poly.pts.length)) * (DURATION * 0.45);
+        const pEase = idx === 0 ? 1 : easeOutCubic(segmentProgress(time, revealAt, revealAt + 0.6));
+        const isGold = Boolean(pt.highlight);
+        const pinColor = isGold ? BRAND.colors.highlightFinancialGold : BRAND.colors.accentF1Red;
+
+        ctx.save();
+        ctx.globalAlpha = lerp(0.35, 1.0, pEase);
+
+        // Pulsing ring on highlighted node
+        const pulseR = 16 + 10 * Math.abs(Math.sin(time * 2.8 + idx));
+        ctx.strokeStyle = pinColor;
+        ctx.lineWidth = 2;
+        ctx.globalAlpha *= 0.65;
+        ctx.beginPath();
+        ctx.arc(pt.px, pt.py, pulseR, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.globalAlpha = lerp(0.45, 1.0, pEase);
+        ctx.fillStyle = pinColor;
+        ctx.beginPath();
+        ctx.arc(pt.px, pt.py, 11, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = BRAND.colors.backgroundCarbon;
+        ctx.beginPath();
+        ctx.arc(pt.px, pt.py, 4.5, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Callout label pill positioned safely inside mapBox
+        ctx.font = fontSpec(700, 32, "mono");
+        const labelStr = String(pt.label || "").toUpperCase();
+        const lw = ctx.measureText(labelStr).width + 28;
+        const lh = 46;
+        let lx = pt.px + 18;
+        if (lx + lw > mapBox.x + mapBox.w - 16) lx = pt.px - lw - 18;
+        let ly = pt.py - lh / 2;
+        ly = clamp(ly, mapBox.y + 16, mapBox.y + mapBox.h - lh - 16);
+
+        drawRoundedRect(ctx, lx, ly, lw, lh, 8);
+        ctx.fillStyle = "rgba(11, 13, 16, 0.92)";
+        ctx.fill();
+        ctx.strokeStyle = isGold ? BRAND.colors.highlightFinancialGold : BRAND.colors.borderSubtle;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = isGold ? BRAND.colors.highlightFinancialGold : BRAND.colors.textPrimaryWhite;
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+        ctx.fillText(labelStr, lx + 14, ly + lh / 2 + 1);
+        ctx.restore();
+      });
+
+      ctx.restore(); // end map clip
+      ctx.restore(); // end map card
+
+      // Right-hand telemetry & callout panel
+      ctx.save();
+      drawRoundedRect(ctx, sideX, bodyY, sideW, bodyH, 16);
+      ctx.fillStyle = BRAND.colors.surfaceElevated;
+      ctx.fill();
+      ctx.strokeStyle = BRAND.colors.borderSubtle;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Callout metric box at top of side panel
+      const metric = props.callout_metric || DEFAULT_PROPS.callout_metric;
+      const mPad = 28;
+      drawBadge(ctx, String(metric.label || "DESTAQUE").toUpperCase(), sideX + mPad, bodyY + mPad, {
+        bg: BRAND.colors.accentF1Red,
+        fg: BRAND.colors.textPrimaryWhite,
+        fontPx: 32,
+        padX: 18,
+        padY: 8,
+      });
+
+      ctx.font = fontSpec(700, 74, "display");
+      ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.fillText(String(metric.value || ""), sideX + mPad, bodyY + 104);
+
+      if (metric.subvalue) {
+        ctx.font = fontSpec(600, 32, "mono");
+        ctx.fillStyle = BRAND.colors.textMuted;
+        ctx.fillText(String(metric.subvalue).toUpperCase(), sideX + mPad, bodyY + 190);
+      }
+
+      // Divider
+      ctx.fillStyle = BRAND.colors.borderSubtle;
+      ctx.fillRect(sideX + mPad, bodyY + 244, sideW - mPad * 2, 2);
+
+      // Waypoint list with active highlight cycling over time
+      const activeIdx = Math.min(
+        rawPoints.length - 1,
+        Math.floor(norm * rawPoints.length)
+      );
+      const rowStartY = bodyY + 268;
+      const rowH = Math.min(112, Math.floor((bodyH - 290) / Math.max(1, rawPoints.length)));
+
+      rawPoints.slice(0, 4).forEach((pt, idx) => {
+        const ry = rowStartY + idx * rowH;
+        const isActive = idx === activeIdx;
+
+        drawRoundedRect(ctx, sideX + mPad, ry, sideW - mPad * 2, rowH - 12, 10);
+        ctx.fillStyle = isActive ? "rgba(225, 6, 0, 0.16)" : "rgba(11, 13, 16, 0.55)";
+        ctx.fill();
+        ctx.strokeStyle = isActive ? BRAND.colors.accentF1Red : BRAND.colors.borderSubtle;
+        ctx.lineWidth = isActive ? 2.5 : 1.5;
+        ctx.stroke();
+
+        ctx.font = fontSpec(700, 32, "display");
+        ctx.fillStyle = pt.highlight ? BRAND.colors.highlightFinancialGold : BRAND.colors.textPrimaryWhite;
+        ctx.textAlign = "left";
+        ctx.textBaseline = "top";
+        ctx.fillText(String(pt.label || "").toUpperCase(), sideX + mPad + 16, ry + 12);
+
+        if (pt.metric) {
+          ctx.font = fontSpec(700, 32, "mono");
+          ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+          ctx.textAlign = "right";
+          ctx.fillText(String(pt.metric), sideX + sideW - mPad - 16, ry + 12);
+        }
+
+        if (pt.sublabel) {
+          ctx.font = fontSpec(400, 32, "body");
+          ctx.fillStyle = BRAND.colors.textMuted;
+          ctx.textAlign = "left";
+          const subLines = wrapText(ctx, pt.sublabel, sideW - mPad * 2 - 32, 1);
+          ctx.fillText(subLines[0] || "", sideX + mPad + 16, ry + 54);
+        }
+      });
+
+      ctx.restore();
+
+      drawEditorialFooter(ctx, props.source, time, DURATION);
+    }
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["mapa"] = {
+      seek(t) { renderAt(t); },
+      pause() {},
+      duration() { return DURATION; },
+    };
+    registerSeekRuntime(renderAt);
+  </script>
+</body>
+</html>

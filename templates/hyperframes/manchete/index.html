@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <title>Fórmula Contada — Manchete</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+      font-family: "Inter", "Liberation Sans", sans-serif;
+    }
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+    }
+    #stage {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"
+       data-composition-id="manchete"
+       data-width="1920"
+       data-height="1080"
+       data-fps="30"
+       data-duration="12">
+    <canvas id="stage" width="1920" height="1080"></canvas>
+  </div>
+  <!-- __PROPS_INJECT__ -->
+  <script type="module">
+    import { BRAND } from "./shared/style.js";
+    import {
+      clamp,
+      lerp,
+      segmentProgress,
+      easeOutCubic,
+      easeOutExpo,
+      fontSpec,
+      drawRoundedRect,
+      drawBadge,
+      wrapText,
+      drawCarbonBackground,
+      drawEditorialHeader,
+      drawEditorialFooter,
+      registerSeekRuntime,
+    } from "./shared/canvas-utils.js";
+
+    const DEFAULT_PROPS = {
+      kicker: "DOCUMENTO OFICIAL · REGISTRO PÚBLICO",
+      right_tag: "EVIDÊNCIA #01",
+      publication: "COMPANIES HOUSE · REINO UNIDO",
+      date_label: "OUTUBRO 2026",
+      headline: "RED BULL REGISTRA PAGAMENTO DE £76,027 MILHÕES APÓS SAÍDA DE CHRISTIAN HORNER",
+      highlight_phrase: "£76,027 MILHÕES",
+      subtext: "Demonstrações financeiras de 2025 detalham £33,49M apenas em compensação direta por perda de cargo na Red Bull Racing.",
+      stamp: "DOCUMENTO VERIFICADO",
+      doc_code: "REF: UK-CH-03120645 · CONTAS 2025",
+      source: "FONTE: RED BULL RACING LTD · COMPANIES HOUSE UK",
+    };
+
+    const props = Object.assign({}, DEFAULT_PROPS, window.__BLOCK_PROPS__ || {});
+    const rootEl = document.getElementById("root");
+    const canvas = document.getElementById("stage");
+    const ctx = canvas.getContext("2d");
+    const W = BRAND.width;
+    const H = BRAND.height;
+    const SZ = BRAND.safeZone;
+    const DURATION = Number(rootEl.getAttribute("data-duration")) || 12;
+
+    function renderAt(t) {
+      const time = clamp(Number(t) || 0, 0, DURATION);
+      const norm = DURATION > 0 ? time / DURATION : 0;
+
+      drawCarbonBackground(ctx, W, H, time, { seed: 606 });
+      const contentTop = drawEditorialHeader(ctx, props.kicker, props.right_tag, time);
+
+      // Document card geometry with subtle settle + slow float
+      const settleEase = easeOutCubic(segmentProgress(time, 0, 1.0));
+      const tiltRad = lerp(-0.018, 0.0, settleEase) + Math.sin(time * 0.7) * 0.0025;
+      const floatY = Math.sin(time * 0.9) * 4;
+
+      const docW = SZ.width - 64;
+      const docH = SZ.bottom - 88 - (contentTop + 26);
+      const docX = SZ.x + 32;
+      const docY = contentTop + 26 + floatY;
+
+      ctx.save();
+      ctx.translate(docX + docW / 2, docY + docH / 2);
+      ctx.rotate(tiltRad);
+      ctx.translate(-(docX + docW / 2), -(docY + docH / 2));
+
+      // Elevated dark dossier sheet
+      drawRoundedRect(ctx, docX, docY, docW, docH, 16);
+      ctx.fillStyle = BRAND.colors.surfaceElevated;
+      ctx.fill();
+      ctx.strokeStyle = BRAND.colors.borderSubtle;
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      // Top red dossier header strip
+      ctx.fillStyle = BRAND.colors.accentF1Red;
+      ctx.fillRect(docX + 2, docY + 2, docW - 4, 10);
+
+      const padX = 56;
+      const mastY = docY + 42;
+
+      // Publication masthead + Date badge
+      ctx.font = fontSpec(700, 34, "mono");
+      ctx.fillStyle = BRAND.colors.textPrimaryWhite;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText(String(props.publication || "").toUpperCase(), docX + padX, mastY + 24);
+
+      const dateStr = String(props.date_label || "").toUpperCase();
+      ctx.font = fontSpec(700, 32, "mono");
+      const dateW = ctx.measureText(dateStr).width + 44;
+      drawBadge(ctx, dateStr, docX + docW - padX - dateW, mastY, {
+        bg: BRAND.colors.backgroundCarbon,
+        fg: BRAND.colors.highlightFinancialGold,
+        border: BRAND.colors.highlightFinancialGold,
+        fontPx: 32,
+        padX: 22,
+        padY: 8,
+      });
+
+      // Masthead rule
+      const ruleY = mastY + 66;
+      ctx.fillStyle = BRAND.colors.borderSubtle;
+      ctx.fillRect(docX + padX, ruleY, docW - padX * 2, 2);
+
+      // Headline with animated red/gold highlight marker sweep on highlight_phrase
+      const headlineStr = String(props.headline || "").toUpperCase();
+      const highlightStr = String(props.highlight_phrase || "").toUpperCase().trim();
+      const headlineMaxW = docW - padX * 2;
+      ctx.font = fontSpec(700, 68, "display");
+      const hLines = wrapText(ctx, headlineStr, headlineMaxW, 3);
+      const hStartY = ruleY + 34;
+      const lineStep = 86;
+
+      // Highlight sweep progress (starts visibly at 25% at t=0, sweeps to 100% by 2.4s)
+      const sweepFrac = lerp(0.25, 1.0, easeOutExpo(segmentProgress(time, 0, 2.4)));
+      const hlTokens = highlightStr ? highlightStr.split(/\s+/).filter(Boolean) : [];
+
+      hLines.forEach((line, idx) => {
+        const ly = hStartY + idx * lineStep;
+
+        if (highlightStr) {
+          let targetSeg = null;
+          if (line.includes(highlightStr)) {
+            targetSeg = highlightStr;
+          } else {
+            // If highlight_phrase wraps across lines, highlight the longest matching contiguous token run on this line
+            for (let len = hlTokens.length; len >= 1 && !targetSeg; len--) {
+              for (let s = 0; s <= hlTokens.length - len; s++) {
+                const cand = hlTokens.slice(s, s + len).join(" ");
+                if (line.includes(cand)) {
+                  targetSeg = cand;
+                  break;
+                }
+              }
+            }
+          }
+
+          if (targetSeg) {
+            const matchStart = line.indexOf(targetSeg);
+            const beforeText = line.slice(0, matchStart);
+            const beforeW = ctx.measureText(beforeText).width;
+            const matchW = ctx.measureText(targetSeg).width;
+            const hlX = docX + padX + beforeW - 10;
+            const hlW = (matchW + 20) * sweepFrac;
+
+            // Gold highlight marker bar behind phrase segment
+            drawRoundedRect(ctx, hlX, ly - 4, Math.max(12, hlW), 76, 8);
+            ctx.fillStyle = "rgba(212, 175, 55, 0.28)";
+            ctx.fill();
+            ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+            ctx.fillRect(hlX, ly + 68, Math.max(12, hlW), 6);
+          }
+        }
+
+        ctx.fillStyle = BRAND.colors.textPrimaryWhite;
+        ctx.textAlign = "left";
+        ctx.textBaseline = "top";
+        ctx.fillText(line, docX + padX, ly);
+      });
+
+      // Animated red investigative accent bar below headline
+      const subRuleY = hStartY + hLines.length * lineStep + 18;
+      const barW = lerp(180, docW - padX * 2, easeOutExpo(segmentProgress(time, 0.1, 1.8)));
+      ctx.fillStyle = BRAND.colors.accentF1Red;
+      ctx.fillRect(docX + padX, subRuleY, barW, 4);
+
+      // Subtext pull-quote
+      ctx.font = fontSpec(400, 36, "body");
+      ctx.fillStyle = BRAND.colors.textMuted;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      const subLines = wrapText(ctx, props.subtext || "", docW - padX * 2 - 420, 3);
+      subLines.forEach((line, idx) => {
+        ctx.fillText(line, docX + padX, subRuleY + 26 + idx * 48);
+      });
+
+      // Verification stamp + document code at bottom of card
+      const metaY = docY + docH - 84;
+      ctx.font = fontSpec(600, 32, "mono");
+      ctx.fillStyle = BRAND.colors.textMuted;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText(String(props.doc_code || "").toUpperCase(), docX + padX, metaY + 26);
+
+      // Verification stamp badge on right
+      const stampText = String(props.stamp || "DOCUMENTO VERIFICADO").toUpperCase();
+      ctx.font = fontSpec(700, 32, "mono");
+      const stampW = ctx.measureText(stampText).width + 44;
+      drawBadge(ctx, stampText, docX + docW - padX - stampW, metaY, {
+        bg: BRAND.colors.accentF1Red,
+        fg: BRAND.colors.textPrimaryWhite,
+        fontPx: 32,
+        padX: 22,
+        padY: 8,
+      });
+
+      // Subtle scanning verification line across document for continuous motion
+      const scanY = docY + 14 + (docH - 28) * norm;
+      ctx.fillStyle = "rgba(212, 175, 55, 0.22)";
+      ctx.fillRect(docX + 2, scanY, docW - 4, 2);
+
+      ctx.restore();
+
+      drawEditorialFooter(ctx, props.source, time, DURATION);
+    }
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["manchete"] = {
+      seek(t) { renderAt(t); },
+      pause() {},
+      duration() { return DURATION; },
+    };
+    registerSeekRuntime(renderAt);
+  </script>
+</body>
+</html>

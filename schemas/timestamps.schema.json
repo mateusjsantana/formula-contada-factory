@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://formula-contada.local/schemas/timestamps.schema.json",
+  "title": "Post-Trim Word & Scene Timestamps",
+  "description": "Strict post-deadair.py-trim word-level and scene-level timing contract (M4 -> M5, M6).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode_id",
+    "duration_sec",
+    "language",
+    "post_trim",
+    "words",
+    "scene_timings"
+  ],
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "pattern": "^EP[0-9]{2,}$"
+    },
+    "duration_sec": {
+      "type": "number",
+      "minimum": 480,
+      "maximum": 660
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2
+    },
+    "post_trim": {
+      "type": "boolean",
+      "const": true
+    },
+    "words": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["word", "start", "end", "scene_id"],
+        "properties": {
+          "word": { "type": "string", "minLength": 1 },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "scene_id": { "type": "string", "pattern": "^[a-z0-9_-]+$" }
+        }
+      }
+    },
+    "scene_timings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scene_id", "chunk_index", "start_sec", "end_sec", "duration_sec"],
+        "properties": {
+          "scene_id": { "type": "string", "pattern": "^[a-z0-9_-]+$" },
+          "chunk_index": { "type": "integer", "minimum": 1 },
+          "start_sec": { "type": "number", "minimum": 0 },
+          "end_sec": { "type": "number", "exclusiveMinimum": 0 },
+          "duration_sec": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    }
+  }
+}

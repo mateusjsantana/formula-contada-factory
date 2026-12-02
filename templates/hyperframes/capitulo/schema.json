@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HyperFrames Block: capitulo",
+  "description": "Bold F1 documentary chapter title card with animated red accent bar, giant chapter numeral, display headline, subtitle, and chapter progress track.",
+  "type": "object",
+  "properties": {
+    "kicker": {
+      "type": "string",
+      "default": "FÓRMULA CONTADA · INVESTIGAÇÃO F1"
+    },
+    "right_tag": {
+      "type": "string",
+      "default": "DOSSIÊ FINANCEIRO"
+    },
+    "chapter_number": {
+      "type": "string",
+      "default": "01"
+    },
+    "chapter_label": {
+      "type": "string",
+      "default": "CAPÍTULO 01"
+    },
+    "title": {
+      "type": "string",
+      "default": "A DEMISSÃO DE R$ 600 MILHÕES"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "Como o fim da era Christian Horner custou mais que o orçamento anual de uma equipe inteira da Fórmula 1."
+    },
+    "chapter_index": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+    },
+    "total_chapters": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 5
+    },
+    "accent_color": {
+      "type": "string",
+      "default": "#E10600"
+    },
+    "source": {
+      "type": "string",
+      "default": "COMPANIES HOUSE UK · CONTAS 2025/2026"
+    }
+  },
+  "additionalProperties": true
+}

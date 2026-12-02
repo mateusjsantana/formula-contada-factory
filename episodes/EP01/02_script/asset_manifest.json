@@ -1,0 +1,245 @@
+{
+  "episode_id": "EP01",
+  "assets": [
+    {
+      "id": "photo_horner_portrait",
+      "filename": "horner_portrait.jpg",
+      "path": "episodes/EP01/02_script/assets/horner_portrait.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Horner_at_F1_Live_in_London_02.jpg",
+      "author": "Ben Sutherland",
+      "attribution": "Ben Sutherland, CC BY 2.0, via Wikimedia Commons (File:Horner at F1 Live in London 02.jpg)",
+      "license": "CC BY 2.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 1484,
+        "height": 2123
+      },
+      "metadata": {
+        "subject": "Christian Horner portrait at F1 Live London",
+        "format": "JPEG",
+        "size_bytes": 841236
+      }
+    },
+    {
+      "id": "photo_horner_embassy",
+      "filename": "horner_landscape.jpg",
+      "path": "episodes/EP01/02_script/assets/horner_landscape.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Christian_Horner_at_the_British_Embassy%2C_Japan.jpg",
+      "author": "UK in Japan - FCO",
+      "attribution": "UK in Japan - FCO, CC BY 2.0, via Wikimedia Commons (File:Christian Horner at the British Embassy, Japan.jpg)",
+      "license": "CC BY 2.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 4000,
+        "height": 2188
+      },
+      "metadata": {
+        "subject": "Christian Horner landscape editorial photo",
+        "format": "JPEG",
+        "size_bytes": 1111685
+      }
+    },
+    {
+      "id": "photo_perez_redbull",
+      "filename": "perez_redbull.jpg",
+      "path": "episodes/EP01/02_script/assets/perez_redbull.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/FIA_F1_Austria_2023_Sergio_P%C3%A9rez.jpg",
+      "author": "Lukas Raich",
+      "attribution": "Lukas Raich, CC BY-SA 4.0, via Wikimedia Commons (File:FIA F1 Austria 2023 Sergio Pérez.jpg)",
+      "license": "CC BY-SA 4.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 4246,
+        "height": 2388
+      },
+      "metadata": {
+        "subject": "Sergio Pérez in Red Bull Racing car at Austria 2023",
+        "format": "JPEG",
+        "size_bytes": 7356316
+      }
+    },
+    {
+      "id": "photo_perez_portrait",
+      "filename": "perez_portrait.jpg",
+      "path": "episodes/EP01/02_script/assets/perez_portrait.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2019_Formula_One_tests_Barcelona%2C_P%C3%A9rez_%2847200017422%29.jpg",
+      "author": "Marc Alvarado",
+      "attribution": "Marc Alvarado, CC BY-SA 2.0, via Wikimedia Commons (File:2019 Formula One tests Barcelona, Pérez (47200017422).jpg)",
+      "license": "CC BY-SA 2.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 1491,
+        "height": 1988
+      },
+      "metadata": {
+        "subject": "Sergio Pérez editorial portrait",
+        "format": "JPEG",
+        "size_bytes": 584745
+      }
+    },
+    {
+      "id": "photo_ricciardo_portrait",
+      "filename": "ricciardo_portrait.jpg",
+      "path": "episodes/EP01/02_script/assets/ricciardo_portrait.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daniel_Ricciardo_January_2024.jpg",
+      "author": "DaHuzyBru",
+      "attribution": "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons (File:Daniel Ricciardo January 2024.jpg)",
+      "license": "CC BY-SA 4.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 1396,
+        "height": 1861
+      },
+      "metadata": {
+        "subject": "Daniel Ricciardo editorial portrait January 2024",
+        "format": "MPO",
+        "size_bytes": 422180
+      }
+    },
+    {
+      "id": "photo_ricciardo_mclaren",
+      "filename": "ricciardo_mclaren.jpg",
+      "path": "episodes/EP01/02_script/assets/ricciardo_mclaren.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Daniel_Ricciardo%2C_Mclaren_F1_Team%2C_British_GP%2C_Silverstone_2021_%2851350323865%29.jpg",
+      "author": "Jen Ross",
+      "attribution": "Jen Ross, CC BY 2.0, via Wikimedia Commons (File:Daniel Ricciardo, Mclaren F1 Team, British GP, Silverstone 2021 (51350323865).jpg)",
+      "license": "CC BY 2.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 5339,
+        "height": 3032
+      },
+      "metadata": {
+        "subject": "Daniel Ricciardo driving McLaren F1 car at Silverstone",
+        "format": "JPEG",
+        "size_bytes": 8969567
+      }
+    },
+    {
+      "id": "photo_verstappen_portrait",
+      "filename": "verstappen_portrait.jpg",
+      "path": "episodes/EP01/02_script/assets/verstappen_portrait.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg",
+      "author": "Steffen Prößdorf",
+      "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Dutch GP 2024)",
+      "license": "CC BY-SA 4.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 1728,
+        "height": 2282
+      },
+      "metadata": {
+        "subject": "Max Verstappen editorial portrait 2024",
+        "format": "JPEG",
+        "size_bytes": 3233168
+      }
+    },
+    {
+      "id": "photo_norris_portrait",
+      "filename": "norris_portrait.jpg",
+      "path": "episodes/EP01/02_script/assets/norris_portrait.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
+      "author": "Steffen Prößdorf / Mb2437",
+      "attribution": "Steffen Prößdorf / Mb2437, CC BY-SA 4.0, via Wikimedia Commons (Dutch GP 2024)",
+      "license": "CC BY-SA 4.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 1234,
+        "height": 1521
+      },
+      "metadata": {
+        "subject": "Lando Norris editorial portrait 2024",
+        "format": "JPEG",
+        "size_bytes": 1815197
+      }
+    },
+    {
+      "id": "photo_rb20_car",
+      "filename": "rb20_car.jpg",
+      "path": "episodes/EP01/02_script/assets/rb20_car.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3937_by_Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "attribution": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons (Red Bull RB20 Dutch GP 2024)",
+      "license": "CC BY-SA 4.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 3528,
+        "height": 1984
+      },
+      "metadata": {
+        "subject": "Red Bull RB20 Formula 1 car 2024",
+        "format": "JPEG",
+        "size_bytes": 4593390
+      }
+    },
+    {
+      "id": "photo_mclaren_mcl38",
+      "filename": "mclaren_mcl38.jpg",
+      "path": "episodes/EP01/02_script/assets/mclaren_mcl38.jpg",
+      "type": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/2024_McLaren_MCL38_Lando_Norris_F1.jpg",
+      "author": "Calreyn88",
+      "attribution": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons (File:2024 McLaren MCL38 Lando Norris F1.jpg)",
+      "license": "CC BY-SA 4.0",
+      "fom_free": true,
+      "dimensions": {
+        "width": 3368,
+        "height": 1644
+      },
+      "metadata": {
+        "subject": "McLaren MCL38 2024 constructors champion car",
+        "format": "JPEG",
+        "size_bytes": 1243659
+      }
+    },
+    {
+      "id": "telemetry_ep01_data",
+      "filename": "telemetry_data.json",
+      "path": "episodes/EP01/02_script/telemetry_data.json",
+      "type": "telemetry",
+      "source_url": "https://api.openf1.org/v1/car_data?session_key=9621",
+      "author": "OpenF1 & Jolpica-F1 Open APIs",
+      "attribution": "Real F1 telemetry from OpenF1 (2024 Mexico City GP Qualifying, session_key=9621) and historical standings from Jolpica-F1 (2024 & 2022 WDC/WCC)",
+      "license": "Open Public API Data (Non-FOM Broadcast)",
+      "fom_free": true,
+      "dimensions": null,
+      "metadata": {
+        "openf1_session_key": 9621,
+        "openf1_meeting_key": 1248,
+        "jolpica_seasons": [
+          2024,
+          2022
+        ],
+        "size_bytes": 131910
+      }
+    },
+    {
+      "id": "graphic_ep01_thumbnail",
+      "filename": "EP01_thumbnail.png",
+      "path": "episodes/EP01/01_package/EP01_thumbnail.png",
+      "type": "graphic",
+      "source_url": "local://episodes/EP01/01_package/EP01_thumbnail.png",
+      "author": "Fórmula Contada Factory (Headless Chrome HTML/CSS)",
+      "attribution": "Original Fórmula Contada composite incorporating CC-licensed Wikimedia Commons photos (Ben Sutherland CC BY 2.0, Marc Alvarado CC BY-SA 2.0, DaHuzyBru CC BY-SA 4.0, Steffen Prößdorf CC BY-SA 4.0)",
+      "license": "Original / CC BY-SA 4.0 Composite",
+      "fom_free": true,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "metadata": {
+        "purpose": "EP01 YouTube Thumbnail (16:9)",
+        "size_bytes": 796549
+      }
+    }
+  ]
+}

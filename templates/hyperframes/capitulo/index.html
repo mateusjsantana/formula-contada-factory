@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <title>Fórmula Contada — Capítulo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+      font-family: "Inter", "Liberation Sans", sans-serif;
+    }
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+    }
+    #stage {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"
+       data-composition-id="capitulo"
+       data-width="1920"
+       data-height="1080"
+       data-fps="30"
+       data-duration="12">
+    <canvas id="stage" width="1920" height="1080"></canvas>
+  </div>
+  <!-- __PROPS_INJECT__ -->
+  <script type="module">
+    import { BRAND } from "./shared/style.js";
+    import {
+      clamp,
+      lerp,
+      segmentProgress,
+      easeOutCubic,
+      easeOutExpo,
+      fontSpec,
+      drawRoundedRect,
+      drawBadge,
+      wrapText,
+      drawCarbonBackground,
+      drawEditorialHeader,
+      drawEditorialFooter,
+      registerSeekRuntime,
+    } from "./shared/canvas-utils.js";
+
+    const DEFAULT_PROPS = {
+      kicker: "FÓRMULA CONTADA · INVESTIGAÇÃO F1",
+      right_tag: "DOSSIÊ FINANCEIRO",
+      chapter_number: "01",
+      chapter_label: "CAPÍTULO 01",
+      title: "A DEMISSÃO DE R$ 600 MILHÕES",
+      subtitle: "Como o fim da era Christian Horner custou mais que o orçamento anual de uma equipe inteira da Fórmula 1.",
+      chapter_index: 1,
+      total_chapters: 5,
+      accent_color: BRAND.colors.accentF1Red,
+      source: "COMPANIES HOUSE UK · CONTAS 2025/2026",
+    };
+
+    const props = Object.assign({}, DEFAULT_PROPS, window.__BLOCK_PROPS__ || {});
+    const rootEl = document.getElementById("root");
+    const canvas = document.getElementById("stage");
+    const ctx = canvas.getContext("2d");
+    const W = BRAND.width;
+    const H = BRAND.height;
+    const SZ = BRAND.safeZone;
+    const DURATION = Number(rootEl.getAttribute("data-duration")) || 12;
+
+    function renderAt(t) {
+      const time = clamp(Number(t) || 0, 0, DURATION);
+      const norm = DURATION > 0 ? time / DURATION : 0;
+      const accent = props.accent_color || BRAND.colors.accentF1Red;
+
+      // 1. Carbon telemetry background
+      drawCarbonBackground(ctx, W, H, time, { accentColor: accent, seed: 101 });
+
+      // Subtle diagonal speed stripes inside safe frame
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(SZ.x, SZ.y + 80, SZ.width, SZ.height - 150);
+      ctx.clip();
+      ctx.strokeStyle = "rgba(225, 6, 0, 0.08)";
+      ctx.lineWidth = 2;
+      const stripeShift = (time * 36) % 140;
+      for (let sx = -300 + stripeShift; sx < W + 300; sx += 140) {
+        ctx.beginPath();
+        ctx.moveTo(sx, SZ.y + 80);
+        ctx.lineTo(sx - 220, SZ.bottom - 70);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // 2. Top editorial header
+      const contentTop = drawEditorialHeader(ctx, props.kicker, props.right_tag, time);
+
+      // 3. Main elevated editorial card panel
+      const cardX = SZ.x;
+      const cardY = contentTop + 26;
+      const cardW = SZ.width;
+      const cardH = SZ.bottom - 88 - cardY;
+
+      ctx.save();
+      drawRoundedRect(ctx, cardX, cardY, cardW, cardH, 16);
+      ctx.fillStyle = "rgba(20, 24, 31, 0.88)";
+      ctx.fill();
+      ctx.strokeStyle = BRAND.colors.borderSubtle;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Animated left vertical F1 accent bar (starts visible at t=0, grows to full height)
+      const barGrowth = lerp(0.32, 1.0, easeOutExpo(segmentProgress(time, 0, 1.1)));
+      const barH = (cardH - 72) * barGrowth;
+      ctx.fillStyle = accent;
+      drawRoundedRect(ctx, cardX + 36, cardY + 36, 14, barH, 7);
+      ctx.fill();
+
+      // Sweeping highlight beam across the top edge of the card
+      const sweepX = cardX + 24 + (cardW - 260) * norm;
+      const sweepGrad = ctx.createLinearGradient(sweepX, cardY, sweepX + 220, cardY);
+      sweepGrad.addColorStop(0, "rgba(225, 6, 0, 0)");
+      sweepGrad.addColorStop(0.5, "rgba(212, 175, 55, 0.85)");
+      sweepGrad.addColorStop(1, "rgba(225, 6, 0, 0)");
+      ctx.fillStyle = sweepGrad;
+      ctx.fillRect(sweepX, cardY, 220, 4);
+
+      // Giant background chapter number on the right (always visible, subtle parallax drift)
+      const numReveal = lerp(0.75, 1.0, easeOutCubic(segmentProgress(time, 0, 0.9)));
+      const numDriftX = lerp(24, -18, norm);
+      ctx.save();
+      ctx.font = fontSpec(700, 320, "display");
+      ctx.textAlign = "right";
+      ctx.textBaseline = "middle";
+      ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+      ctx.globalAlpha = 0.16 * numReveal;
+      ctx.fillText(String(props.chapter_number || "01"), cardX + cardW - 56 + numDriftX, cardY + cardH * 0.48);
+      ctx.restore();
+
+      // Left column content
+      const textX = cardX + 86;
+      const maxTextW = cardW - 420;
+
+      // Chapter badge
+      const badgeY = cardY + 56;
+      drawBadge(ctx, String(props.chapter_label || "CAPÍTULO 01").toUpperCase(), textX, badgeY, {
+        bg: accent,
+        fg: BRAND.colors.textPrimaryWhite,
+        fontPx: 32,
+        padX: 24,
+        padY: 10,
+      });
+
+      // Chapter numeral accent beside badge
+      ctx.font = fontSpec(700, 36, "mono");
+      ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText(
+        `ATO ${String(props.chapter_index || 1).padStart(2, "0")} / ${String(props.total_chapters || 5).padStart(2, "0")}`,
+        textX + 290,
+        badgeY + 27
+      );
+
+      // Main kinetic display title (visible from t=0 with crisp slide-in settle)
+      const titleEase = easeOutCubic(segmentProgress(time, 0, 0.85));
+      const titleOffsetY = lerp(18, 0, titleEase);
+      ctx.font = fontSpec(700, 82, "display");
+      ctx.fillStyle = BRAND.colors.textPrimaryWhite;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      const titleLines = wrapText(ctx, String(props.title || "").toUpperCase(), maxTextW, 2);
+      const titleStartY = badgeY + 86 + titleOffsetY;
+      titleLines.forEach((line, idx) => {
+        ctx.fillText(line, textX, titleStartY + idx * 96);
+      });
+
+      // Animated red/gold underline bar below title
+      const lineY = titleStartY + titleLines.length * 96 + 16;
+      const lineW = lerp(180, 560, easeOutExpo(segmentProgress(time, 0.2, 1.5)));
+      ctx.fillStyle = accent;
+      ctx.fillRect(textX, lineY, lineW, 6);
+      ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+      ctx.fillRect(textX + lineW + 12, lineY, 44, 6);
+
+      // Subtitle
+      const subEase = easeOutCubic(segmentProgress(time, 0.25, 1.25));
+      ctx.save();
+      ctx.globalAlpha = lerp(0.55, 1.0, subEase);
+      ctx.font = fontSpec(400, 38, "body");
+      ctx.fillStyle = BRAND.colors.textMuted;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      const subLines = wrapText(ctx, props.subtitle || "", maxTextW, 3);
+      const subStartY = lineY + 34 + lerp(12, 0, subEase);
+      subLines.forEach((line, idx) => {
+        ctx.fillText(line, textX, subStartY + idx * 52);
+      });
+      ctx.restore();
+
+      // Chapter progress tracker at bottom of card
+      const total = Math.max(1, Number(props.total_chapters) || 5);
+      const currentIdx = clamp(Number(props.chapter_index) || 1, 1, total);
+      const trackY = cardY + cardH - 76;
+      const trackW = cardW - 172;
+      const segGap = 14;
+      const segW = (trackW - segGap * (total - 1)) / total;
+
+      for (let i = 0; i < total; i++) {
+        const sx = textX + i * (segW + segGap);
+        const isPast = i + 1 < currentIdx;
+        const isActive = i + 1 === currentIdx;
+
+        drawRoundedRect(ctx, sx, trackY, segW, 14, 7);
+        ctx.fillStyle = BRAND.colors.borderSubtle;
+        ctx.fill();
+
+        if (isPast) {
+          drawRoundedRect(ctx, sx, trackY, segW, 14, 7);
+          ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+          ctx.fill();
+        } else if (isActive) {
+          const fillW = Math.max(24, segW * lerp(0.18, 1.0, norm));
+          drawRoundedRect(ctx, sx, trackY, fillW, 14, 7);
+          ctx.fillStyle = accent;
+          ctx.fill();
+        }
+      }
+
+      ctx.restore();
+
+      // 4. Editorial footer
+      drawEditorialFooter(ctx, props.source, time, DURATION);
+    }
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["capitulo"] = {
+      seek(t) { renderAt(t); },
+      pause() {},
+      duration() { return DURATION; },
+    };
+    registerSeekRuntime(renderAt);
+  </script>
+</body>
+</html>

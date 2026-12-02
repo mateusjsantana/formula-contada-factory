@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HyperFrames Block: timeline",
+  "description": "Animated chronological F1 documentary timeline with progressive track line, highlighted milestone nodes, dates, and active detail card.",
+  "type": "object",
+  "properties": {
+    "kicker": {
+      "type": "string",
+      "default": "CRONOLOGIA DA CRISE · 2022–2026"
+    },
+    "right_tag": {
+      "type": "string",
+      "default": "LINHA DO TEMPO"
+    },
+    "title": {
+      "type": "string",
+      "default": "A CONTA DAS DEMISSÕES NA FÓRMULA 1"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": { "type": "string" },
+          "title": { "type": "string" },
+          "detail": { "type": "string" },
+          "metric": { "type": "string" },
+          "highlight": { "type": "boolean" }
+        },
+        "required": ["date", "title", "detail"]
+      },
+      "default": [
+        {
+          "date": "AGO 2022",
+          "title": "RICCIARDO NA MCLAREN",
+          "detail": "McLaren encerra o contrato um ano antes para abrir vaga a Oscar Piastri.",
+          "metric": "US$ 18M"
+        },
+        {
+          "date": "DEZ 2024",
+          "title": "PÉREZ NA RED BULL",
+          "detail": "Após renovar em junho, Sergio Pérez é dispensado com multa milionária.",
+          "metric": "US$ 18M"
+        },
+        {
+          "date": "JUL 2025",
+          "title": "QUEDA DE HORNER",
+          "detail": "Christian Horner deixa o comando após 20 anos e 14 títulos mundiais.",
+          "metric": "20 ANOS"
+        },
+        {
+          "date": "OUT 2026",
+          "title": "BALANÇO OFICIAL UK",
+          "detail": "Companies House revela o maior pacote de desligamento da história da F1.",
+          "metric": "£76,03M",
+          "highlight": true
+        }
+      ]
+    },
+    "source": {
+      "type": "string",
+      "default": "FONTE: COMPANIES HOUSE UK · ARQUIVO FÓRMULA CONTADA"
+    }
+  },
+  "additionalProperties": true
+}

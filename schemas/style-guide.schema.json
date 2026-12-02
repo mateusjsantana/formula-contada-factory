@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://formula-contada.local/schemas/style-guide.schema.json",
+  "title": "Fórmula Contada Brand Style Guide",
+  "description": "Strict brand palette, typography, safe zones, video, audio, and motion defaults for f1-channel-factory.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "brand_name",
+    "primary_language",
+    "dub_ready_languages",
+    "colors",
+    "palette_rules",
+    "typography",
+    "safe_zones",
+    "video_defaults",
+    "audio_defaults",
+    "motion_defaults"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "brand_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primary_language": {
+      "type": "string",
+      "const": "pt-BR"
+    },
+    "dub_ready_languages": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 },
+      "contains": { "const": "en-US" }
+    },
+    "colors": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "required": [
+        "background_carbon",
+        "accent_f1_red",
+        "text_primary_white",
+        "highlight_financial_gold",
+        "surface_elevated",
+        "text_muted",
+        "border_subtle"
+      ],
+      "properties": {
+        "background_carbon": { "const": "#0B0D10" },
+        "accent_f1_red": { "const": "#E10600" },
+        "text_primary_white": { "const": "#F4F5F7" },
+        "highlight_financial_gold": { "const": "#D4AF37" },
+        "surface_elevated": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "text_muted": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "border_subtle": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+      }
+    },
+    "palette_rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_primary_colors",
+        "primary_trio",
+        "financial_highlight_color",
+        "wcag_contrast_ratios",
+        "red_usage_rule"
+      ],
+      "properties": {
+        "max_primary_colors": { "type": "integer", "const": 3 },
+        "primary_trio": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "type": "string" }
+        },
+        "financial_highlight_color": { "type": "string", "const": "highlight_financial_gold" },
+        "wcag_contrast_ratios": {
+          "type": "object",
+          "additionalProperties": { "type": "number", "minimum": 1.0 },
+          "required": [
+            "text_primary_white_on_background_carbon",
+            "highlight_financial_gold_on_background_carbon",
+            "accent_f1_red_on_background_carbon",
+            "text_primary_white_on_accent_f1_red",
+            "background_carbon_on_highlight_financial_gold"
+          ]
+        },
+        "red_usage_rule": { "type": "string", "minLength": 10 }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "display_font_family",
+        "body_font_family",
+        "mono_font_family",
+        "installed_linux_fallbacks",
+        "min_font_px_1080p",
+        "min_caption_px_shorts",
+        "scale_1080p"
+      ],
+      "properties": {
+        "display_font_family": { "type": "string", "minLength": 1 },
+        "body_font_family": { "type": "string", "minLength": 1 },
+        "mono_font_family": { "type": "string", "minLength": 1 },
+        "installed_linux_fallbacks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["display", "body", "mono"],
+          "properties": {
+            "display": { "type": "string", "minLength": 1 },
+            "body": { "type": "string", "minLength": 1 },
+            "mono": { "type": "string", "minLength": 1 }
+          }
+        },
+        "min_font_px_1080p": { "type": "integer", "const": 32 },
+        "min_caption_px_shorts": { "type": "integer", "const": 54 },
+        "scale_1080p": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "hero_number_px",
+            "headline_px",
+            "subheadline_px",
+            "body_px",
+            "lower_third_title_px",
+            "lower_third_subtitle_px",
+            "caption_shorts_px"
+          ],
+          "properties": {
+            "hero_number_px": { "type": "integer", "minimum": 64 },
+            "headline_px": { "type": "integer", "minimum": 48 },
+            "subheadline_px": { "type": "integer", "minimum": 36 },
+            "body_px": { "type": "integer", "minimum": 32 },
+            "lower_third_title_px": { "type": "integer", "minimum": 32 },
+            "lower_third_subtitle_px": { "type": "integer", "minimum": 32 },
+            "caption_shorts_px": { "type": "integer", "minimum": 54 }
+          }
+        }
+      }
+    },
+    "safe_zones": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["master_16x9", "shorts_9x16"],
+      "properties": {
+        "master_16x9": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["width", "height", "margin_x", "margin_y", "safe_box"],
+          "properties": {
+            "width": { "type": "integer", "const": 1920 },
+            "height": { "type": "integer", "const": 1080 },
+            "margin_x": { "type": "integer", "const": 96 },
+            "margin_y": { "type": "integer", "const": 54 },
+            "safe_box": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["x", "y", "width", "height"],
+              "properties": {
+                "x": { "type": "integer", "const": 96 },
+                "y": { "type": "integer", "const": 54 },
+                "width": { "type": "integer", "const": 1728 },
+                "height": { "type": "integer", "const": 972 }
+              }
+            }
+          }
+        },
+        "shorts_9x16": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["width", "height", "top", "bottom", "left", "right", "safe_box"],
+          "properties": {
+            "width": { "type": "integer", "const": 1080 },
+            "height": { "type": "integer", "const": 1920 },
+            "top": { "type": "integer", "const": 220 },
+            "bottom": { "type": "integer", "const": 420 },
+            "left": { "type": "integer", "const": 80 },
+            "right": { "type": "integer", "const": 140 },
+            "safe_box": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["x", "y", "width", "height"],
+              "properties": {
+                "x": { "type": "integer", "const": 80 },
+                "y": { "type": "integer", "const": 220 },
+                "width": { "type": "integer", "const": 860 },
+                "height": { "type": "integer", "const": 1280 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "video_defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fps",
+        "chunk_min_sec",
+        "chunk_max_sec",
+        "min_font_px_1080p",
+        "min_caption_px_shorts",
+        "codec",
+        "pixel_format",
+        "crf",
+        "preset",
+        "audio_codec",
+        "audio_bitrate_kbps",
+        "audio_sample_rate_hz",
+        "audio_channels",
+        "master_duration_min_sec",
+        "master_duration_max_sec",
+        "shorts_duration_min_sec",
+        "shorts_duration_max_sec"
+      ],
+      "properties": {
+        "fps": { "type": "integer", "const": 30 },
+        "chunk_min_sec": { "type": "integer", "const": 10 },
+        "chunk_max_sec": { "type": "integer", "const": 20 },
+        "min_font_px_1080p": { "type": "integer", "const": 32 },
+        "min_caption_px_shorts": { "type": "integer", "const": 54 },
+        "codec": { "type": "string", "const": "libx264" },
+        "pixel_format": { "type": "string", "const": "yuv420p" },
+        "crf": { "type": "integer", "minimum": 14, "maximum": 24 },
+        "preset": { "type": "string", "enum": ["ultrafast", "superfast", "veryfast", "faster", "fast", "medium", "slow"] },
+        "audio_codec": { "type": "string", "const": "aac" },
+        "audio_bitrate_kbps": { "type": "integer", "minimum": 128, "maximum": 320 },
+        "audio_sample_rate_hz": { "type": "integer", "const": 48000 },
+        "audio_channels": { "type": "integer", "const": 2 },
+        "master_duration_min_sec": { "type": "integer", "const": 480 },
+        "master_duration_max_sec": { "type": "integer", "const": 660 },
+        "shorts_duration_min_sec": { "type": "integer", "const": 30 },
+        "shorts_duration_max_sec": { "type": "integer", "const": 50 }
+      }
+    },
+    "audio_defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target_lufs", "lufs_tolerance_lu", "true_peak_dbtp", "lra_target_lu"],
+      "properties": {
+        "target_lufs": { "type": "number", "const": -14.0 },
+        "lufs_tolerance_lu": { "type": "number", "const": 1.0 },
+        "true_peak_dbtp": { "type": "number", "maximum": -1.0 },
+        "lra_target_lu": { "type": "number", "minimum": 5.0, "maximum": 14.0 }
+      }
+    },
+    "motion_defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hyperframes_engine",
+        "determinism_protocol",
+        "transition_duration_ms",
+        "ken_burns_zoom_range"
+      ],
+      "properties": {
+        "hyperframes_engine": { "type": "string", "const": "canvas_2d_priority" },
+        "determinism_protocol": { "type": "string", "const": "hf-seek" },
+        "transition_duration_ms": { "type": "integer", "minimum": 100, "maximum": 1500 },
+        "ken_burns_zoom_range": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number", "minimum": 1.0, "maximum": 1.25 }
+        }
+      }
+    }
+  }
+}

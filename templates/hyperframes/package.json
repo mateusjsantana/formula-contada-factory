@@ -1,0 +1,16 @@
+{
+  "name": "formula-contada-hyperframes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable Canvas-2D HyperFrames editorial blocks for Fórmula Contada F1 documentary production.",
+  "scripts": {
+    "doctor": "HYPERFRAMES_BROWSER_PATH=/usr/bin/google-chrome hyperframes doctor --json",
+    "lint:all": "for b in mapa card_financeiro timeline foto_paralaxe manchete capitulo; do HYPERFRAMES_BROWSER_PATH=/usr/bin/google-chrome hyperframes lint ./$b || exit 1; done",
+    "check:all": "for b in mapa card_financeiro timeline foto_paralaxe manchete capitulo; do HYPERFRAMES_BROWSER_PATH=/usr/bin/google-chrome hyperframes check ./$b --json || exit 1; done",
+    "render": "node ./render_block.mjs"
+  },
+  "dependencies": {
+    "hyperframes": "0.10.7"
+  }
+}

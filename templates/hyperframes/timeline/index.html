@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <title>Fórmula Contada — Timeline</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+      font-family: "Inter", "Liberation Sans", sans-serif;
+    }
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #0B0D10;
+    }
+    #stage {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"
+       data-composition-id="timeline"
+       data-width="1920"
+       data-height="1080"
+       data-fps="30"
+       data-duration="12">
+    <canvas id="stage" width="1920" height="1080"></canvas>
+  </div>
+  <!-- __PROPS_INJECT__ -->
+  <script type="module">
+    import { BRAND } from "./shared/style.js";
+    import {
+      clamp,
+      lerp,
+      segmentProgress,
+      easeOutCubic,
+      fontSpec,
+      drawRoundedRect,
+      drawBadge,
+      wrapText,
+      drawCarbonBackground,
+      drawEditorialHeader,
+      drawEditorialFooter,
+      registerSeekRuntime,
+    } from "./shared/canvas-utils.js";
+
+    const DEFAULT_PROPS = {
+      kicker: "CRONOLOGIA DA CRISE · 2022–2026",
+      right_tag: "LINHA DO TEMPO",
+      title: "A CONTA DAS DEMISSÕES NA FÓRMULA 1",
+      events: [
+        {
+          date: "AGO 2022",
+          title: "RICCIARDO NA MCLAREN",
+          detail: "McLaren encerra o contrato um ano antes para abrir vaga a Oscar Piastri.",
+          metric: "US$ 18M",
+        },
+        {
+          date: "DEZ 2024",
+          title: "PÉREZ NA RED BULL",
+          detail: "Após renovar em junho, Sergio Pérez é dispensado com multa milionária.",
+          metric: "US$ 18M",
+        },
+        {
+          date: "JUL 2025",
+          title: "QUEDA DE HORNER",
+          detail: "Christian Horner deixa o comando após 20 anos e 14 títulos mundiais.",
+          metric: "20 ANOS",
+        },
+        {
+          date: "OUT 2026",
+          title: "BALANÇO OFICIAL UK",
+          detail: "Companies House revela o maior pacote de desligamento da história da F1.",
+          metric: "£76,03M",
+          highlight: true,
+        },
+      ],
+      source: "FONTE: COMPANIES HOUSE UK · ARQUIVO FÓRMULA CONTADA",
+    };
+
+    const props = Object.assign({}, DEFAULT_PROPS, window.__BLOCK_PROPS__ || {});
+    const rootEl = document.getElementById("root");
+    const canvas = document.getElementById("stage");
+    const ctx = canvas.getContext("2d");
+    const W = BRAND.width;
+    const H = BRAND.height;
+    const SZ = BRAND.safeZone;
+    const DURATION = Number(rootEl.getAttribute("data-duration")) || 12;
+
+    function renderAt(t) {
+      const time = clamp(Number(t) || 0, 0, DURATION);
+      const norm = DURATION > 0 ? time / DURATION : 0;
+
+      drawCarbonBackground(ctx, W, H, time, { seed: 404 });
+      const contentTop = drawEditorialHeader(ctx, props.kicker, props.right_tag, time);
+
+      // Section headline
+      ctx.save();
+      ctx.font = fontSpec(700, 60, "display");
+      ctx.fillStyle = BRAND.colors.textPrimaryWhite;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.fillText(String(props.title || "").toUpperCase(), SZ.x, contentTop + 8);
+      ctx.restore();
+
+      const events = Array.isArray(props.events) && props.events.length > 0 ? props.events.slice(0, 5) : DEFAULT_PROPS.events;
+      const count = events.length;
+
+      // Timeline spine geometry
+      const trackY = contentTop + 210;
+      const trackStartX = SZ.x + 110;
+      const trackEndX = SZ.right - 110;
+      const trackW = trackEndX - trackStartX;
+
+      // Progressive track fill across [0, DURATION]
+      const trackProgress = lerp(0.08, 1.0, norm);
+
+      ctx.save();
+      // Base track
+      drawRoundedRect(ctx, trackStartX, trackY - 5, trackW, 10, 5);
+      ctx.fillStyle = BRAND.colors.borderSubtle;
+      ctx.fill();
+
+      // Active F1-red progressive track
+      drawRoundedRect(ctx, trackStartX, trackY - 5, Math.max(20, trackW * trackProgress), 10, 5);
+      ctx.fillStyle = BRAND.colors.accentF1Red;
+      ctx.fill();
+
+      // Determine active milestone index based on time
+      const activeIdx = Math.min(count - 1, Math.floor(norm * count));
+      const slotSpan = count > 1 ? trackW / (count - 1) : 0;
+
+      // Draw milestone nodes
+      events.forEach((ev, idx) => {
+        const nx = count > 1 ? trackStartX + idx * slotSpan : trackStartX + trackW / 2;
+        const reached = idx <= activeIdx;
+        const isActive = idx === activeIdx;
+        const isGold = Boolean(ev.highlight);
+        const nodeColor = isGold && reached ? BRAND.colors.highlightFinancialGold : reached ? BRAND.colors.accentF1Red : BRAND.colors.borderSubtle;
+
+        // Pulsing halo on active milestone
+        if (isActive) {
+          const haloR = 30 + 8 * Math.sin(time * 4.5);
+          ctx.fillStyle = isGold ? "rgba(212, 175, 55, 0.25)" : "rgba(225, 6, 0, 0.28)";
+          ctx.beginPath();
+          ctx.arc(nx, trackY, haloR, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Node circle
+        ctx.fillStyle = nodeColor;
+        ctx.beginPath();
+        ctx.arc(nx, trackY, isActive ? 20 : 15, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = BRAND.colors.backgroundCarbon;
+        ctx.beginPath();
+        ctx.arc(nx, trackY, isActive ? 8 : 6, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Date label above node (>= 32px)
+        ctx.font = fontSpec(700, 34, "mono");
+        ctx.textAlign = "center";
+        ctx.textBaseline = "bottom";
+        ctx.fillStyle = isActive
+          ? (isGold ? BRAND.colors.highlightFinancialGold : BRAND.colors.textPrimaryWhite)
+          : BRAND.colors.textMuted;
+        ctx.fillText(String(ev.date || "").toUpperCase(), nx, trackY - 36);
+
+        // Short metric below node
+        if (ev.metric) {
+          ctx.font = fontSpec(700, 32, "display");
+          ctx.textBaseline = "top";
+          ctx.fillStyle = isActive ? BRAND.colors.highlightFinancialGold : BRAND.colors.textMuted;
+          ctx.fillText(String(ev.metric), nx, trackY + 32);
+        }
+      });
+
+      // Connector pointer from active node to detail card
+      const activeNx = count > 1 ? trackStartX + activeIdx * slotSpan : trackStartX + trackW / 2;
+      const cardY = trackY + 104;
+      const cardH = SZ.bottom - 76 - cardY;
+
+      ctx.strokeStyle = BRAND.colors.accentF1Red;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(activeNx, trackY + 74);
+      ctx.lineTo(activeNx, cardY);
+      ctx.stroke();
+
+      // Active Milestone Detail Card
+      const activeEv = events[activeIdx] || events[0];
+      const slotDur = DURATION / count;
+      const localT = time - activeIdx * slotDur;
+      const cardEase = easeOutCubic(segmentProgress(localT, 0, Math.min(0.45, slotDur * 0.4)));
+      const slideY = lerp(14, 0, cardEase);
+
+      drawRoundedRect(ctx, SZ.x, cardY, SZ.width, cardH, 16);
+      ctx.fillStyle = BRAND.colors.surfaceElevated;
+      ctx.fill();
+      ctx.strokeStyle = activeEv.highlight ? BRAND.colors.highlightFinancialGold : BRAND.colors.accentF1Red;
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      // Left accent stripe
+      ctx.fillStyle = activeEv.highlight ? BRAND.colors.highlightFinancialGold : BRAND.colors.accentF1Red;
+      drawRoundedRect(ctx, SZ.x + 28, cardY + 32, 10, cardH - 64, 5);
+      ctx.fill();
+
+      const innerX = SZ.x + 68;
+      // Date pill
+      drawBadge(ctx, String(activeEv.date || "").toUpperCase(), innerX, cardY + 36 + slideY, {
+        bg: activeEv.highlight ? BRAND.colors.highlightFinancialGold : BRAND.colors.accentF1Red,
+        fg: activeEv.highlight ? BRAND.colors.backgroundCarbon : BRAND.colors.textPrimaryWhite,
+        fontPx: 32,
+        padX: 22,
+        padY: 8,
+      });
+
+      // Milestone step counter
+      ctx.font = fontSpec(600, 32, "mono");
+      ctx.fillStyle = BRAND.colors.textMuted;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText(`MARCO 0${activeIdx + 1} / 0${count}`, innerX + 230, cardY + 60 + slideY);
+
+      // Active title
+      ctx.font = fontSpec(700, 58, "display");
+      ctx.fillStyle = BRAND.colors.textPrimaryWhite;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.fillText(String(activeEv.title || "").toUpperCase(), innerX, cardY + 112 + slideY);
+
+      // Active detail copy
+      ctx.font = fontSpec(400, 36, "body");
+      ctx.fillStyle = BRAND.colors.textMuted;
+      const detailLines = wrapText(ctx, activeEv.detail || "", SZ.width - 680, 3);
+      detailLines.forEach((line, i) => {
+        ctx.fillText(line, innerX, cardY + 190 + i * 48 + slideY);
+      });
+
+      // Right-hand giant metric highlight
+      if (activeEv.metric) {
+        ctx.font = fontSpec(700, 104, "display");
+        ctx.fillStyle = BRAND.colors.highlightFinancialGold;
+        ctx.textAlign = "right";
+        ctx.textBaseline = "middle";
+        ctx.fillText(String(activeEv.metric), SZ.right - 48, cardY + cardH * 0.52 + slideY);
+      }
+
+      ctx.restore();
+
+      drawEditorialFooter(ctx, props.source, time, DURATION);
+    }
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["timeline"] = {
+      seek(t) { renderAt(t); },
+      pause() {},
+      duration() { return DURATION; },
+    };
+    registerSeekRuntime(renderAt);
+  </script>
+</body>
+</html>

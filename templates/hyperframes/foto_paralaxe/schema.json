@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HyperFrames Block: foto_paralaxe",
+  "description": "Editorial photo frame with deterministic Ken Burns zoom/pan, vignette, accent bar, caption, source credit, and rich procedural editorial canvas fallback when no local photo_path is supplied.",
+  "type": "object",
+  "properties": {
+    "photo_path": {
+      "type": "string",
+      "default": "",
+      "description": "Optional local image path (staged into ./assets/ by render_block.mjs). Empty string uses procedural editorial F1 canvas plate."
+    },
+    "image_path": {
+      "type": "string",
+      "default": "",
+      "description": "Alias for photo_path."
+    },
+    "kicker": {
+      "type": "string",
+      "default": "ARQUIVO EDITORIAL · PADDOCK F1"
+    },
+    "right_tag": {
+      "type": "string",
+      "default": "REGISTRO HISTÓRICO"
+    },
+    "headline": {
+      "type": "string",
+      "default": "VINTE ANOS DE PODER ENCERRADOS EM UM DIA"
+    },
+    "caption": {
+      "type": "string",
+      "default": "Seis títulos de Construtores, oito de Pilotos — e uma rescisão recorde de £76 milhões."
+    },
+    "accent_metric": {
+      "type": "string",
+      "default": "£76,03M"
+    },
+    "attribution": {
+      "type": "string",
+      "default": "CRÉDITO: ARQUIVO EDITORIAL · CC BY-SA 4.0"
+    },
+    "zoom_from": {
+      "type": "number",
+      "default": 1.0
+    },
+    "zoom_to": {
+      "type": "number",
+      "default": 1.08
+    },
+    "pan_x": {
+      "type": "number",
+      "default": 0.03
+    },
+    "pan_y": {
+      "type": "number",
+      "default": -0.02
+    }
+  },
+  "additionalProperties": true
+}

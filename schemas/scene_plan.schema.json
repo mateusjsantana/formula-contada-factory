@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://formula-contada.local/schemas/scene_plan.schema.json",
+  "title": "Episode Scene Plan",
+  "description": "Chunked 10-20s scene direction plan contract for f1-channel-factory (M2 -> M4, M5, M6).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode_id",
+    "title",
+    "language",
+    "dub_ready_languages",
+    "fps",
+    "resolution",
+    "target_duration_sec",
+    "scenes"
+  ],
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "pattern": "^EP[0-9]{2,}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "title_en_ref": {
+      "type": "string",
+      "minLength": 5
+    },
+    "language": {
+      "type": "string",
+      "const": "pt-BR"
+    },
+    "dub_ready_languages": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 },
+      "contains": { "const": "en-US" }
+    },
+    "fps": {
+      "type": "integer",
+      "enum": [30, 60],
+      "default": 30
+    },
+    "resolution": {
+      "type": "string",
+      "const": "1920x1080"
+    },
+    "target_duration_sec": {
+      "type": "number",
+      "minimum": 480,
+      "maximum": 660
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 24,
+      "maxItems": 70,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scene_id",
+          "chunk_index",
+          "chapter",
+          "target_start_sec",
+          "target_end_sec",
+          "duration_sec",
+          "engine",
+          "template_id",
+          "a_b_roll",
+          "cut_keyword",
+          "narration_text",
+          "visual_summary",
+          "template_props",
+          "lower_third",
+          "sfx_cues",
+          "bgm_track",
+          "asset_refs"
+        ],
+        "properties": {
+          "scene_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_-]+$"
+          },
+          "chunk_index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "chapter": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_start_sec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "target_end_sec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "duration_sec": {
+            "type": "number",
+            "minimum": 10,
+            "maximum": 20
+          },
+          "engine": {
+            "type": "string",
+            "enum": ["hyperframes", "remotion", "ffmpeg_kenburns"]
+          },
+          "template_id": {
+            "type": "string",
+            "enum": [
+              "mapa",
+              "card_financeiro",
+              "timeline",
+              "foto_paralaxe",
+              "manchete",
+              "capitulo",
+              "TelemetriaFastF1",
+              "ChartRace",
+              "kenburns"
+            ]
+          },
+          "a_b_roll": {
+            "type": "string",
+            "enum": ["A-roll", "B-roll", "Hybrid"]
+          },
+          "cut_keyword": {
+            "type": "string",
+            "minLength": 1
+          },
+          "narration_text": {
+            "type": "string",
+            "minLength": 10
+          },
+          "narration_en_ref": {
+            "type": "string",
+            "minLength": 10
+          },
+          "visual_summary": {
+            "type": "string",
+            "minLength": 5
+          },
+          "template_props": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "lower_third": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["enabled", "title", "subtitle", "start_offset_sec", "duration_sec"],
+            "properties": {
+              "enabled": { "type": "boolean" },
+              "title": { "type": "string" },
+              "subtitle": { "type": "string" },
+              "start_offset_sec": { "type": "number", "minimum": 0 },
+              "duration_sec": { "type": "number", "minimum": 0 }
+            }
+          },
+          "sfx_cues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["sfx_type", "offset_sec", "gain_db"],
+              "properties": {
+                "sfx_type": { "type": "string", "minLength": 1 },
+                "offset_sec": { "type": "number", "minimum": 0 },
+                "gain_db": { "type": "number", "minimum": -40, "maximum": 0 },
+                "notes": { "type": "string" }
+              }
+            }
+          },
+          "bgm_track": {
+            "type": "string",
+            "minLength": 1
+          },
+          "asset_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["asset_id", "license", "fom_free"],
+              "properties": {
+                "asset_id": { "type": "string", "minLength": 1 },
+                "license": { "type": "string", "minLength": 2 },
+                "fom_free": { "const": true },
+                "path": { "type": "string" },
+                "source_url": { "type": "string" },
+                "attribution": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

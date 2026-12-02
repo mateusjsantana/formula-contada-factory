@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://formula-contada.local/schemas/seo_metadata.schema.json",
+  "title": "Episode SEO, Chapters, Thumbnail & Shorts Metadata",
+  "description": "Publishing metadata contract for Fórmula Contada master episode and 3 vertical Shorts (M6 -> M7).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode_id",
+    "channel_name",
+    "primary_language",
+    "dub_ready_languages",
+    "titles",
+    "description",
+    "tags",
+    "chapters",
+    "thumbnail",
+    "shorts"
+  ],
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "pattern": "^EP[0-9]{2,}$"
+    },
+    "channel_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primary_language": {
+      "type": "string",
+      "const": "pt-BR"
+    },
+    "dub_ready_languages": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 },
+      "contains": { "const": "en-US" }
+    },
+    "titles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pt_br", "en_dub", "selected_title_score"],
+      "properties": {
+        "pt_br": { "type": "string", "minLength": 10, "maxLength": 100 },
+        "en_dub": { "type": "string", "minLength": 10, "maxLength": 100 },
+        "selected_title_score": { "type": "number", "minimum": 0, "maximum": 100 },
+        "candidates": {
+          "type": "array",
+          "items": { "type": "object", "additionalProperties": true }
+        }
+      }
+    },
+    "description": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pt_br", "en_dub"],
+      "properties": {
+        "pt_br": { "type": "string", "minLength": 50 },
+        "en_dub": { "type": "string", "minLength": 50 }
+      }
+    },
+    "tags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pt_br", "en_dub"],
+      "properties": {
+        "pt_br": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 30,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "en_dub": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 30,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["timestamp", "start_sec", "title_pt_br", "title_en_dub"],
+        "properties": {
+          "timestamp": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}$" },
+          "start_sec": { "type": "number", "minimum": 0 },
+          "title_pt_br": { "type": "string", "minLength": 2 },
+          "title_en_dub": { "type": "string", "minLength": 2 }
+        }
+      }
+    },
+    "thumbnail": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "concept",
+        "text_overlay_pt_br",
+        "text_overlay_en_dub",
+        "file_path",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "concept": { "type": "string", "minLength": 10 },
+        "text_overlay_pt_br": { "type": "string", "minLength": 1 },
+        "text_overlay_en_dub": { "type": "string", "minLength": 1 },
+        "file_path": { "type": "string", "minLength": 1 },
+        "width": { "type": "integer", "const": 1280 },
+        "height": { "type": "integer", "const": 720 }
+      }
+    },
+    "shorts": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "short_id",
+          "title_pt_br",
+          "title_en_dub",
+          "source_start_sec",
+          "source_end_sec",
+          "duration_sec",
+          "hook_line",
+          "hashtags",
+          "file_path"
+        ],
+        "properties": {
+          "short_id": { "type": "string", "minLength": 1 },
+          "title_pt_br": { "type": "string", "minLength": 5, "maxLength": 100 },
+          "title_en_dub": { "type": "string", "minLength": 5, "maxLength": 100 },
+          "source_start_sec": { "type": "number", "minimum": 0 },
+          "source_end_sec": { "type": "number", "exclusiveMinimum": 0 },
+          "duration_sec": { "type": "number", "minimum": 30, "maximum": 50 },
+          "hook_line": { "type": "string", "minLength": 5 },
+          "hashtags": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 2 }
+          },
+          "file_path": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

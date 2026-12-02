@@ -1,0 +1,23 @@
+# Environments & Dependencies
+.venv/
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+# Heavy rendered media & temp files (hosted in Google Drive)
+episodes/*/03_audio/scenes/
+episodes/*/03_audio/*.wav
+episodes/*/03_audio/*.mp3
+episodes/*/04_chunks/*.mp4
+episodes/*/05_final/*.mp4
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+
+# OS & tool caches
+.DS_Store
+.hyperframes/
+**/.hyperframes/
+*.log

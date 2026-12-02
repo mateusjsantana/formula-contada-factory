@@ -1,0 +1,3 @@
+[submodule "skills/youtube-agent-skill"]
+	path = skills/youtube-agent-skill
+	url = https://github.com/Jakeschincariol/youtube-agent-skill.git

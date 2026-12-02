@@ -1,0 +1,22 @@
+
+  /home/antigravity/f1-channel-factory/episodes/EP01/03_audio/subtitles.srt   585.19s in, 216 cues, dead-air floor 0.45s
+
+    DEAD       11.40 ->    11.80    0.39s   0.84s gap
+    DEAD       15.09 ->    15.17    0.08s   0.53s gap
+    DEAD       38.68 ->    39.08    0.40s   0.85s gap
+    DEAD       47.39 ->    47.78    0.39s   0.84s gap
+    DEAD      105.56 ->   105.96    0.39s   0.84s gap
+    DEAD      126.75 ->   127.15    0.40s   0.85s gap
+    DEAD      292.47 ->   292.86    0.39s   0.84s gap
+    DEAD      323.78 ->   324.17    0.39s   0.85s gap
+    DEAD      345.48 ->   345.88    0.40s   0.85s gap
+    DEAD      380.17 ->   380.56    0.39s   0.85s gap
+    DEAD      406.54 ->   406.93    0.39s   0.84s gap
+    DEAD      442.15 ->   442.23    0.08s   0.53s gap
+    DEAD      505.66 ->   506.06    0.40s   0.85s gap
+    DEAD      517.48 ->   517.87    0.39s   0.84s gap
+    DEAD      564.39 ->   564.79    0.39s   0.84s gap
+    DEAD      582.94 ->   583.33    0.39s   0.84s gap
+
+  16 cuts, 5.69s removed, 579.50s out (1.0% shorter)
+

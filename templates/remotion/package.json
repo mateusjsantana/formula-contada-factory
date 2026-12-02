@@ -1,0 +1,22 @@
+{
+  "name": "formula-contada-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data-driven Remotion templates for Fórmula Contada F1 Channel Factory",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "compositions": "remotion compositions",
+    "render": "remotion render",
+    "studio": "remotion studio"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.32",
+    "typescript": "5.8.3"
+  }
+}

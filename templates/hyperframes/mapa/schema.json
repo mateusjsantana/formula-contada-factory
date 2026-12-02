@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HyperFrames Block: mapa",
+  "description": "Animated F1 circuit or paddock location map with progressive vector route, racing progress dot, waypoint callouts, and telemetry/location metadata.",
+  "type": "object",
+  "properties": {
+    "kicker": {
+      "type": "string",
+      "default": "LOCALIZAÇÃO · MOTORSPORT VALLEY UK"
+    },
+    "right_tag": {
+      "type": "string",
+      "default": "52.04°N · 0.76°W"
+    },
+    "title": {
+      "type": "string",
+      "default": "CORREDOR MILTON KEYNES → SILVERSTONE"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "O epicentro financeiro onde se concentram as sedes da Fórmula 1 moderna."
+    },
+    "mode": {
+      "type": "string",
+      "enum": ["route", "circuit"],
+      "default": "route"
+    },
+    "points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "sublabel": { "type": "string" },
+          "x": { "type": "number", "minimum": 0.05, "maximum": 0.95 },
+          "y": { "type": "number", "minimum": 0.05, "maximum": 0.95 },
+          "metric": { "type": "string" },
+          "highlight": { "type": "boolean" }
+        },
+        "required": ["label", "x", "y"]
+      },
+      "default": [
+        { "label": "MILTON KEYNES", "sublabel": "Red Bull Racing Campus", "x": 0.24, "y": 0.30, "metric": "£76,03M", "highlight": true },
+        { "label": "BRACKLEY", "sublabel": "Mercedes-AMG F1 HQ", "x": 0.46, "y": 0.48, "metric": "38 km" },
+        { "label": "SILVERSTONE", "sublabel": "Aston Martin & Circuito", "x": 0.62, "y": 0.26, "metric": "5,89 km" },
+        { "label": "WOKING", "sublabel": "McLaren Technology Centre", "x": 0.80, "y": 0.74, "metric": "$18M" }
+      ]
+    },
+    "callout_metric": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string" },
+        "value": { "type": "string" },
+        "subvalue": { "type": "string" }
+      },
+      "default": {
+        "label": "CAPITAL NO CORREDOR",
+        "value": "£450M+",
+        "subvalue": "4 SEDES EM 110 KM"
+      }
+    },
+    "source": {
+      "type": "string",
+      "default": "FONTE: COMPANIES HOUSE UK · TELEMETRIA GEOGRÁFICA"
+    }
+  },
+  "additionalProperties": true
+}

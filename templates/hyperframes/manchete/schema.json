@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HyperFrames Block: manchete",
+  "description": "Investigative news or official document headline card with animated red/gold highlight sweep, document metadata, and verification stamp.",
+  "type": "object",
+  "properties": {
+    "kicker": {
+      "type": "string",
+      "default": "DOCUMENTO OFICIAL · REGISTRO PÚBLICO"
+    },
+    "right_tag": {
+      "type": "string",
+      "default": "EVIDÊNCIA #01"
+    },
+    "publication": {
+      "type": "string",
+      "default": "COMPANIES HOUSE · REINO UNIDO"
+    },
+    "date_label": {
+      "type": "string",
+      "default": "OUTUBRO 2026"
+    },
+    "headline": {
+      "type": "string",
+      "default": "RED BULL REGISTRA PAGAMENTO DE £76,027 MILHÕES APÓS SAÍDA DE CHRISTIAN HORNER"
+    },
+    "highlight_phrase": {
+      "type": "string",
+      "default": "£76,027 MILHÕES"
+    },
+    "subtext": {
+      "type": "string",
+      "default": "Demonstrações financeiras de 2025 detalham £33,49M apenas em compensação direta por perda de cargo na Red Bull Racing."
+    },
+    "stamp": {
+      "type": "string",
+      "default": "DOCUMENTO VERIFICADO"
+    },
+    "doc_code": {
+      "type": "string",
+      "default": "REF: UK-CH-03120645 · CONTAS 2025"
+    },
+    "source": {
+      "type": "string",
+      "default": "FONTE: RED BULL RACING LTD · COMPANIES HOUSE UK"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,166 @@
+{
+  "episode_id": "EP01",
+  "winner_id": "H4",
+  "candidates": [
+    {
+      "id": "H1",
+      "formula_target": "Contrarian Flip + The Statistic",
+      "pt_hook": "Você acha que equipes de F1 desperdiçam dinheiro no carro, mas a Red Bull e a McLaren pagaram R$ 600 milhões só para demitir três pessoas — por quê?",
+      "en_hook": "You think F1 teams waste money on cars, but Red Bull and McLaren paid $120M just to fire 3 people—why?",
+      "pt_eval": {
+        "hook": "Você acha que equipes de F1 desperdiçam dinheiro no carro, mas a Red Bull e a McLaren pagaram R$ 600 milhões só para demitir três pessoas — por quê?",
+        "properties": {
+          "SPECIFICITY": 74,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 42,
+          "BREVITY": 51
+        },
+        "verdict": 38,
+        "band": "WEAK",
+        "formula": "The Question"
+      },
+      "en_eval": {
+        "hook": "You think F1 teams waste money on cars, but Red Bull and McLaren paid $120M just to fire 3 people—why?",
+        "properties": {
+          "SPECIFICITY": 91,
+          "ADDRESS": 76,
+          "STAKES": 62,
+          "CURIOSITY": 76,
+          "BREVITY": 100
+        },
+        "verdict": 73,
+        "band": "STRONG",
+        "formula": "The Question"
+      }
+    },
+    {
+      "id": "H2",
+      "formula_target": "The Statistic + Contrarian Flip",
+      "pt_hook": "Se você acha que £76 milhões compram um carro campeão na F1, perdeu o que a Red Bull pagou para demitir um único chefe — por quê?",
+      "en_hook": "If you think £76M buys an F1 title car, you missed what Red Bull actually paid to fire 1 boss—why?",
+      "pt_eval": {
+        "hook": "Se você acha que £76 milhões compram um carro campeão na F1, perdeu o que a Red Bull pagou para demitir um único chefe — por quê?",
+        "properties": {
+          "SPECIFICITY": 74,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 42,
+          "BREVITY": 72
+        },
+        "verdict": 40,
+        "band": "WEAK",
+        "formula": "The Question"
+      },
+      "en_eval": {
+        "hook": "If you think £76M buys an F1 title car, you missed what Red Bull actually paid to fire 1 boss—why?",
+        "properties": {
+          "SPECIFICITY": 91,
+          "ADDRESS": 96,
+          "STAKES": 36,
+          "CURIOSITY": 93,
+          "BREVITY": 100
+        },
+        "verdict": 64,
+        "band": "WORKABLE",
+        "formula": "The Question"
+      }
+    },
+    {
+      "id": "H3",
+      "formula_target": "The Receipt",
+      "pt_hook": "Quando você soma Horner, Pérez e Ricciardo, equipes da F1 perderam R$ 600 milhões em rescisões sem uma única volta — como isso aconteceu?",
+      "en_hook": "When you add up Horner, Pérez, and Ricciardo, F1 teams lost $120M in severance without 1 lap—how did that happen?",
+      "pt_eval": {
+        "hook": "Quando você soma Horner, Pérez e Ricciardo, equipes da F1 perderam R$ 600 milhões em rescisões sem uma única volta — como isso aconteceu?",
+        "properties": {
+          "SPECIFICITY": 74,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 42,
+          "BREVITY": 86
+        },
+        "verdict": 42,
+        "band": "WEAK",
+        "formula": "The Question"
+      },
+      "en_eval": {
+        "hook": "When you add up Horner, Pérez, and Ricciardo, F1 teams lost $120M in severance without 1 lap—how did that happen?",
+        "properties": {
+          "SPECIFICITY": 96,
+          "ADDRESS": 76,
+          "STAKES": 62,
+          "CURIOSITY": 59,
+          "BREVITY": 100
+        },
+        "verdict": 71,
+        "band": "WORKABLE",
+        "formula": "The Question"
+      }
+    },
+    {
+      "id": "H4",
+      "formula_target": "The Mistake",
+      "pt_hook": "Você viu a Red Bull perder o título de 2024, mas quase ninguém viu o prejuízo de 285 pontos por trás de £76 milhões em demissões — por quê?",
+      "en_hook": "You watched Red Bull lose the 2024 title, but almost nobody saw the 285-point cost behind £76M in exits—why?",
+      "pt_eval": {
+        "hook": "Você viu a Red Bull perder o título de 2024, mas quase ninguém viu o prejuízo de 285 pontos por trás de £76 milhões em demissões — por quê?",
+        "properties": {
+          "SPECIFICITY": 100,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 42,
+          "BREVITY": 30
+        },
+        "verdict": 38,
+        "band": "WEAK",
+        "formula": "The Question"
+      },
+      "en_eval": {
+        "hook": "You watched Red Bull lose the 2024 title, but almost nobody saw the 285-point cost behind £76M in exits—why?",
+        "properties": {
+          "SPECIFICITY": 100,
+          "ADDRESS": 76,
+          "STAKES": 88,
+          "CURIOSITY": 100,
+          "BREVITY": 100
+        },
+        "verdict": 86,
+        "band": "STRONG",
+        "formula": "The Question"
+      }
+    },
+    {
+      "id": "H5",
+      "formula_target": "Someone Else's Result",
+      "pt_hook": "Christian Horner levou £76 milhões para deixar a Red Bull em 2025, enquanto Pérez e Ricciardo custaram mais US$ 38 milhões — o que os balanços revelam?",
+      "en_hook": "Christian Horner walked away with £76M from Red Bull while Pérez and Ricciardo cost $38M more—what do the filings reveal?",
+      "pt_eval": {
+        "hook": "Christian Horner levou £76 milhões para deixar a Red Bull em 2025, enquanto Pérez e Ricciardo custaram mais US$ 38 milhões — o que os balanços revelam?",
+        "properties": {
+          "SPECIFICITY": 100,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 42,
+          "BREVITY": 58
+        },
+        "verdict": 42,
+        "band": "WEAK",
+        "formula": "The Question"
+      },
+      "en_eval": {
+        "hook": "Christian Horner walked away with £76M from Red Bull while Pérez and Ricciardo cost $38M more—what do the filings reveal?",
+        "properties": {
+          "SPECIFICITY": 96,
+          "ADDRESS": 26,
+          "STAKES": 62,
+          "CURIOSITY": 59,
+          "BREVITY": 100
+        },
+        "verdict": 52,
+        "band": "WEAK",
+        "formula": "The Question"
+      }
+    }
+  ]
+}

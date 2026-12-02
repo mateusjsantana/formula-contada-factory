@@ -1,0 +1,470 @@
+{
+  "episode_id": "EP01",
+  "voice_clean": "episodes/EP01/03_audio/voice_clean.wav",
+  "voice_raw": "episodes/EP01/03_audio/voice_raw.wav",
+  "timestamps_path": "episodes/EP01/03_audio/timestamps.json",
+  "sample_rate_hz": 48000,
+  "bgm_stems": [
+    {
+      "id": "bgm_01_bgm_investigation_dark",
+      "path": "episodes/EP01/03_audio/bgm/01_bgm_investigation_dark.wav",
+      "start_sec": 0.0,
+      "end_sec": 43.5827,
+      "base_gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "bgm_02_bgm_financial_tension",
+      "path": "episodes/EP01/03_audio/bgm/02_bgm_financial_tension.wav",
+      "start_sec": 43.5827,
+      "end_sec": 185.7738,
+      "base_gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "bgm_03_bgm_investigation_dark",
+      "path": "episodes/EP01/03_audio/bgm/03_bgm_investigation_dark.wav",
+      "start_sec": 185.7738,
+      "end_sec": 276.2213,
+      "base_gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "bgm_04_bgm_telemetry_drive",
+      "path": "episodes/EP01/03_audio/bgm/04_bgm_telemetry_drive.wav",
+      "start_sec": 276.2213,
+      "end_sec": 414.0354,
+      "base_gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "bgm_05_bgm_financial_tension",
+      "path": "episodes/EP01/03_audio/bgm/05_bgm_financial_tension.wav",
+      "start_sec": 414.0354,
+      "end_sec": 513.2699,
+      "base_gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "bgm_06_bgm_irony_climax",
+      "path": "episodes/EP01/03_audio/bgm/06_bgm_irony_climax.wav",
+      "start_sec": 513.2699,
+      "end_sec": 585.616,
+      "base_gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    }
+  ],
+  "sfx_events": [
+    {
+      "id": "sfx_001_riser_tension",
+      "sfx_type": "riser_tension",
+      "path": "episodes/EP01/03_audio/sfx/riser_tension.wav",
+      "at_sec": 0.5098,
+      "gain_db": -11.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_002_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 7.9535,
+      "gain_db": -8.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_003_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 19.6939,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_004_whoosh_transition",
+      "sfx_type": "whoosh_transition",
+      "path": "episodes/EP01/03_audio/sfx/whoosh_transition.wav",
+      "at_sec": 28.4012,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_005_team_radio_beep",
+      "sfx_type": "team_radio_beep",
+      "path": "episodes/EP01/03_audio/sfx/team_radio_beep.wav",
+      "at_sec": 43.7761,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_006_whoosh_transition",
+      "sfx_type": "whoosh_transition",
+      "path": "episodes/EP01/03_audio/sfx/whoosh_transition.wav",
+      "at_sec": 55.3651,
+      "gain_db": -13.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_007_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 72.5886,
+      "gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_008_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 82.0228,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_009_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 93.6888,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_010_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 107.3888,
+      "gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_011_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 114.6356,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_012_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 128.83,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_013_engine_bed_subtle",
+      "sfx_type": "engine_bed_subtle",
+      "path": "episodes/EP01/03_audio/sfx/engine_bed_subtle.wav",
+      "at_sec": 136.0958,
+      "gain_db": -24.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_014_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 158.1418,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_015_riser_tension",
+      "sfx_type": "riser_tension",
+      "path": "episodes/EP01/03_audio/sfx/riser_tension.wav",
+      "at_sec": 182.1167,
+      "gain_db": -11.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_016_team_radio_beep",
+      "sfx_type": "team_radio_beep",
+      "path": "episodes/EP01/03_audio/sfx/team_radio_beep.wav",
+      "at_sec": 185.9664,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_017_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 204.756,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_018_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 223.8793,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_019_whoosh_transition",
+      "sfx_type": "whoosh_transition",
+      "path": "episodes/EP01/03_audio/sfx/whoosh_transition.wav",
+      "at_sec": 229.767,
+      "gain_db": -13.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_020_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 254.9124,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_021_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 271.7136,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_022_team_radio_beep",
+      "sfx_type": "team_radio_beep",
+      "path": "episodes/EP01/03_audio/sfx/team_radio_beep.wav",
+      "at_sec": 276.4235,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_023_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 296.3984,
+      "gain_db": -15.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_024_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 303.7108,
+      "gain_db": -15.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_025_engine_bed_subtle",
+      "sfx_type": "engine_bed_subtle",
+      "path": "episodes/EP01/03_audio/sfx/engine_bed_subtle.wav",
+      "at_sec": 315.1961,
+      "gain_db": -24.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_026_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 338.6146,
+      "gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_027_whoosh_transition",
+      "sfx_type": "whoosh_transition",
+      "path": "episodes/EP01/03_audio/sfx/whoosh_transition.wav",
+      "at_sec": 346.2131,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_028_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 356.0172,
+      "gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_029_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 370.9184,
+      "gain_db": -8.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_030_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 387.9347,
+      "gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_031_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 395.496,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_032_whoosh_transition",
+      "sfx_type": "whoosh_transition",
+      "path": "episodes/EP01/03_audio/sfx/whoosh_transition.wav",
+      "at_sec": 410.9927,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_033_team_radio_beep",
+      "sfx_type": "team_radio_beep",
+      "path": "episodes/EP01/03_audio/sfx/team_radio_beep.wav",
+      "at_sec": 414.2393,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_034_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 434.3128,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_035_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 453.9173,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_036_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 468.1654,
+      "gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_037_whoosh_transition",
+      "sfx_type": "whoosh_transition",
+      "path": "episodes/EP01/03_audio/sfx/whoosh_transition.wav",
+      "at_sec": 477.9893,
+      "gain_db": -13.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_038_telemetry_tick",
+      "sfx_type": "telemetry_tick",
+      "path": "episodes/EP01/03_audio/sfx/telemetry_tick.wav",
+      "at_sec": 496.3941,
+      "gain_db": -16.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_039_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 507.6446,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_040_riser_tension",
+      "sfx_type": "riser_tension",
+      "path": "episodes/EP01/03_audio/sfx/riser_tension.wav",
+      "at_sec": 513.6364,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_041_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 535.1438,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_042_cash_document_sting",
+      "sfx_type": "cash_document_sting",
+      "path": "episodes/EP01/03_audio/sfx/cash_document_sting.wav",
+      "at_sec": 552.0825,
+      "gain_db": -10.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_043_stamp_impact",
+      "sfx_type": "stamp_impact",
+      "path": "episodes/EP01/03_audio/sfx/stamp_impact.wav",
+      "at_sec": 568.8591,
+      "gain_db": -9.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    },
+    {
+      "id": "sfx_044_team_radio_beep",
+      "sfx_type": "team_radio_beep",
+      "path": "episodes/EP01/03_audio/sfx/team_radio_beep.wav",
+      "at_sec": 584.2411,
+      "gain_db": -12.0,
+      "license": "Original Procedural Synthesis (CC0 / Royalty-Free)",
+      "fom_free": true
+    }
+  ],
+  "deadair_stats": {
+    "raw_duration_sec": 600.84,
+    "clean_duration_sec": 585.616,
+    "removed_sec": 15.224,
+    "cuts_count": 36,
+    "floor_sec": 0.25
+  },
+  "target_lufs": -14.0,
+  "true_peak_dbtp": -1.5
+}

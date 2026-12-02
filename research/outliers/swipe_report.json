@@ -1,0 +1,373 @@
+{
+  "source_files": {
+    "raw": "research/outliers/collected.json",
+    "en_translated": "research/outliers/collected_en.json"
+  },
+  "min_multiple": 1.5,
+  "channel_stats": {
+    "Otto Historias": {
+      "video_count": 18,
+      "median_views": 327000,
+      "mean_views": 338944,
+      "max_views": 764000,
+      "min_views": 1000,
+      "median_duration_sec": 563,
+      "min_duration_sec": 481,
+      "max_duration_sec": 796
+    },
+    "Driver61": {
+      "video_count": 25,
+      "median_views": 1200000,
+      "mean_views": 1761600,
+      "max_views": 6400000,
+      "min_views": 191000,
+      "median_duration_sec": 1120,
+      "min_duration_sec": 599,
+      "max_duration_sec": 3310
+    },
+    "THE RACE": {
+      "video_count": 22,
+      "median_views": 452500,
+      "mean_views": 440318,
+      "max_views": 738000,
+      "min_views": 121000,
+      "median_duration_sec": 619,
+      "min_duration_sec": 514,
+      "max_duration_sec": 911
+    }
+  },
+  "raw": {
+    "outliers": [
+      {
+        "channel": "Driver61",
+        "title": "Why This Genius Race Car Was Banned",
+        "views": 6400000,
+        "median": 1200000,
+        "multiple": 5.33,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=--gfBRgeIZo"
+      },
+      {
+        "channel": "Driver61",
+        "title": "The Insane Genius of a Formula 1 Gearbox",
+        "views": 5700000,
+        "median": 1200000,
+        "multiple": 4.75,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=8E1ecqCo6gM"
+      },
+      {
+        "channel": "Driver61",
+        "title": "0 to 345mph in 3.7 Seconds",
+        "views": 4400000,
+        "median": 1200000,
+        "multiple": 3.67,
+        "formula": "The List",
+        "url": "https://www.youtube.com/watch?v=x8AQK4rXTuA"
+      },
+      {
+        "channel": "Driver61",
+        "title": "The Insane Engineering of the World's Fastest Car",
+        "views": 4100000,
+        "median": 1200000,
+        "multiple": 3.42,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=xkXvL8YCtIE"
+      },
+      {
+        "channel": "Driver61",
+        "title": "What Happens to F1 Cars After Racing?",
+        "views": 3400000,
+        "median": 1200000,
+        "multiple": 2.83,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=L7JkwXh2FZ8"
+      },
+      {
+        "channel": "Driver61",
+        "title": "How Formula 1 Cars Are Made",
+        "views": 3100000,
+        "median": 1200000,
+        "multiple": 2.58,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=OnUouEol6ng"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "A Vida de LUXO de Kimi Antonelli",
+        "views": 764000,
+        "median": 327000,
+        "multiple": 2.34,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=kbFtiHBakvI"
+      },
+      {
+        "channel": "Driver61",
+        "title": "So Genius It Makes Modern F1 Look STUPID!",
+        "views": 2800000,
+        "median": 1200000,
+        "multiple": 2.33,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=WO8ZKMmPaws"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "How Much Has Lance Stroll's Father Spent on F1?",
+        "views": 727000,
+        "median": 327000,
+        "multiple": 2.22,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=IyFMsyAnkKU"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "Why Haas Fired Esteban Ocon",
+        "views": 597000,
+        "median": 327000,
+        "multiple": 1.83,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=rJypCPxiODI"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "Richest vs. Poorest F1 Drivers (Their True Stories)",
+        "views": 588000,
+        "median": 327000,
+        "multiple": 1.8,
+        "formula": "The Comparison",
+        "url": "https://www.youtube.com/watch?v=xqWJslnIVl0"
+      },
+      {
+        "channel": "Driver61",
+        "title": "Man Builds Formula 1 Car at Home",
+        "views": 2000000,
+        "median": 1200000,
+        "multiple": 1.67,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=PsHTtMEydE0"
+      },
+      {
+        "channel": "THE RACE",
+        "title": "The genius behind Red Bull’s incredible F1 engine success",
+        "views": 738000,
+        "median": 452500,
+        "multiple": 1.63,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=BoNoefG9SRQ"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "Why almost all F1 drivers live in Monaco",
+        "views": 523000,
+        "median": 327000,
+        "multiple": 1.6,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=zURnywV6Fu0"
+      },
+      {
+        "channel": "THE RACE",
+        "title": "Ocon's sudden Haas exit: What we know",
+        "views": 720000,
+        "median": 452500,
+        "multiple": 1.59,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=QrH_6wt-8XU"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "The Luxurious Life of Lawrence Stroll",
+        "views": 510000,
+        "median": 327000,
+        "multiple": 1.56,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=9Ujo-ljCjQc"
+      },
+      {
+        "channel": "Driver61",
+        "title": "Why This Formula 1 Car Was Impossible to Beat",
+        "views": 1800000,
+        "median": 1200000,
+        "multiple": 1.5,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=Ga3AjEN0U2I"
+      },
+      {
+        "channel": "Driver61",
+        "title": "Rebuilding The Greatest F1 Car Ever Made (with Ferrari)",
+        "views": 1800000,
+        "median": 1200000,
+        "multiple": 1.5,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=CeLT-DLt_HQ"
+      }
+    ],
+    "skipped_thin_channels": []
+  },
+  "en_translated": {
+    "outliers": [
+      {
+        "channel": "Driver61",
+        "title": "Why This Genius Race Car Was Banned",
+        "views": 6400000,
+        "median": 1200000,
+        "multiple": 5.33,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=--gfBRgeIZo"
+      },
+      {
+        "channel": "Driver61",
+        "title": "The Insane Genius of a Formula 1 Gearbox",
+        "views": 5700000,
+        "median": 1200000,
+        "multiple": 4.75,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=8E1ecqCo6gM"
+      },
+      {
+        "channel": "Driver61",
+        "title": "0 to 345mph in 3.7 Seconds",
+        "views": 4400000,
+        "median": 1200000,
+        "multiple": 3.67,
+        "formula": "The List",
+        "url": "https://www.youtube.com/watch?v=x8AQK4rXTuA"
+      },
+      {
+        "channel": "Driver61",
+        "title": "The Insane Engineering of the World's Fastest Car",
+        "views": 4100000,
+        "median": 1200000,
+        "multiple": 3.42,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=xkXvL8YCtIE"
+      },
+      {
+        "channel": "Driver61",
+        "title": "What Happens to F1 Cars After Racing?",
+        "views": 3400000,
+        "median": 1200000,
+        "multiple": 2.83,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=L7JkwXh2FZ8"
+      },
+      {
+        "channel": "Driver61",
+        "title": "How Formula 1 Cars Are Made",
+        "views": 3100000,
+        "median": 1200000,
+        "multiple": 2.58,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=OnUouEol6ng"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "Inside the Luxury Life of Kimi Antonelli",
+        "views": 764000,
+        "median": 327000,
+        "multiple": 2.34,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=kbFtiHBakvI"
+      },
+      {
+        "channel": "Driver61",
+        "title": "So Genius It Makes Modern F1 Look STUPID!",
+        "views": 2800000,
+        "median": 1200000,
+        "multiple": 2.33,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=WO8ZKMmPaws"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "How Much Has Lance Stroll's Father Spent on F1?",
+        "views": 727000,
+        "median": 327000,
+        "multiple": 2.22,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=IyFMsyAnkKU"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "Why Haas Fired Esteban Ocon",
+        "views": 597000,
+        "median": 327000,
+        "multiple": 1.83,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=rJypCPxiODI"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "Richest vs. Poorest F1 Drivers (Their True Stories)",
+        "views": 588000,
+        "median": 327000,
+        "multiple": 1.8,
+        "formula": "The Comparison",
+        "url": "https://www.youtube.com/watch?v=xqWJslnIVl0"
+      },
+      {
+        "channel": "Driver61",
+        "title": "Man Builds Formula 1 Car at Home",
+        "views": 2000000,
+        "median": 1200000,
+        "multiple": 1.67,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=PsHTtMEydE0"
+      },
+      {
+        "channel": "THE RACE",
+        "title": "The genius behind Red Bull’s incredible F1 engine success",
+        "views": 738000,
+        "median": 452500,
+        "multiple": 1.63,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=BoNoefG9SRQ"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "Why almost all F1 drivers live in Monaco",
+        "views": 523000,
+        "median": 327000,
+        "multiple": 1.6,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=zURnywV6Fu0"
+      },
+      {
+        "channel": "THE RACE",
+        "title": "Ocon's sudden Haas exit: What we know",
+        "views": 720000,
+        "median": 452500,
+        "multiple": 1.59,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=QrH_6wt-8XU"
+      },
+      {
+        "channel": "Otto Historias",
+        "title": "The Luxurious Life of Lawrence Stroll",
+        "views": 510000,
+        "median": 327000,
+        "multiple": 1.56,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=9Ujo-ljCjQc"
+      },
+      {
+        "channel": "Driver61",
+        "title": "Why This Formula 1 Car Was Impossible to Beat",
+        "views": 1800000,
+        "median": 1200000,
+        "multiple": 1.5,
+        "formula": "The Question",
+        "url": "https://www.youtube.com/watch?v=Ga3AjEN0U2I"
+      },
+      {
+        "channel": "Driver61",
+        "title": "Rebuilding The Greatest F1 Car Ever Made (with Ferrari)",
+        "views": 1800000,
+        "median": 1200000,
+        "multiple": 1.5,
+        "formula": "Unclassified",
+        "url": "https://www.youtube.com/watch?v=CeLT-DLt_HQ"
+      }
+    ],
+    "skipped_thin_channels": []
+  }
+}
