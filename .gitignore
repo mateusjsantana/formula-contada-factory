@@ -21,3 +21,9 @@ episodes/*/05_final/*.mp4
 .hyperframes/
 **/.hyperframes/
 *.log
+
+# V2 documentary engine heavy binaries & cached Wikimedia photos
+episodes/*/04_chunks_v2/*.mp4
+episodes/*/02_script/doc_media/*/*.jpg
+episodes/*/02_script/doc_media/*/*.png
+research/ref_video/

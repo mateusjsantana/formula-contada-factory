@@ -1,0 +1,1277 @@
+{
+  "episode_id": "EP01",
+  "total_shots": 137,
+  "shots": [
+    {
+      "shot_idx": 1,
+      "scene_id": "s01_hook_paradox",
+      "style": "fullbleed",
+      "duration_sec": 3.8238,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_01.jpg",
+      "label": "RED BULL RACING • 2024",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 2,
+      "scene_id": "s01_hook_paradox",
+      "style": "quote_card",
+      "duration_sec": 3.8238,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_01.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_01.jpg",
+      "quote_text": "Você viu a Red Bull perder o título de construtores de 2024, mas quase ninguém viu o prejuízo de 285 pontos por trás de 76 milhões de libras em demissões — por...",
+      "highlight_phrase": "76 milhões de libras",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 3,
+      "scene_id": "s01_hook_paradox",
+      "style": "fullbleed",
+      "duration_sec": 3.8238,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/mclaren/mclaren_02.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 4,
+      "scene_id": "s01_hook_paradox",
+      "style": "fullbleed",
+      "duration_sec": 3.8238,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_01.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 5,
+      "scene_id": "s02_three_exits_600m",
+      "style": "fullbleed",
+      "duration_sec": 4.2654,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_01.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 6,
+      "scene_id": "s02_three_exits_600m",
+      "style": "split_compare",
+      "duration_sec": 4.2654,
+      "left_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_04.jpg",
+      "right_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_02.jpg",
+      "left_label": "Christian Horner",
+      "left_stat": "£76,03M",
+      "right_label": "Pérez + Ricciardo",
+      "right_stat": "US$ 38M",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 7,
+      "scene_id": "s02_three_exits_600m",
+      "style": "fullbleed",
+      "duration_sec": 4.2654,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_03.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 8,
+      "scene_id": "s03_cost_cap_paradox",
+      "style": "fullbleed",
+      "duration_sec": 3.8728,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/mclaren/mclaren_07.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 9,
+      "scene_id": "s03_cost_cap_paradox",
+      "style": "quote_card",
+      "duration_sec": 3.8728,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_04.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_02.jpg",
+      "quote_text": "No papel, a Fórmula 1 moderna vive sob um teto orçamentário rígido de 135 milhões de dólares por ano.",
+      "highlight_phrase": "teto orçamentário",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 10,
+      "scene_id": "s03_cost_cap_paradox",
+      "style": "fullbleed",
+      "duration_sec": 3.8728,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_02.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 11,
+      "scene_id": "s03_cost_cap_paradox",
+      "style": "fullbleed",
+      "duration_sec": 3.8729,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_03.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 12,
+      "scene_id": "s04_ch1_horner_chapter",
+      "style": "archival_frame",
+      "duration_sec": 3.8688,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_05.jpg",
+      "label": "CHRISTIAN HORNER • RED BULL RACING",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 13,
+      "scene_id": "s04_ch1_horner_chapter",
+      "style": "fullbleed",
+      "duration_sec": 3.8688,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_04.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 14,
+      "scene_id": "s04_ch1_horner_chapter",
+      "style": "fullbleed",
+      "duration_sec": 3.8689,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_04.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 15,
+      "scene_id": "s05_horner_20_years",
+      "style": "fullbleed",
+      "duration_sec": 4.6899,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_08.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 16,
+      "scene_id": "s05_horner_20_years",
+      "style": "fullbleed",
+      "duration_sec": 4.6899,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_05.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 17,
+      "scene_id": "s05_horner_20_years",
+      "style": "fullbleed",
+      "duration_sec": 4.6899,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_06.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 18,
+      "scene_id": "s06_horner_timeline_exit",
+      "style": "archival_frame",
+      "duration_sec": 4.4396,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_06.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 19,
+      "scene_id": "s06_horner_timeline_exit",
+      "style": "fullbleed",
+      "duration_sec": 4.4396,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_05.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 20,
+      "scene_id": "s06_horner_timeline_exit",
+      "style": "fullbleed",
+      "duration_sec": 4.4396,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_08.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 21,
+      "scene_id": "s06_horner_timeline_exit",
+      "style": "fullbleed",
+      "duration_sec": 4.4396,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_05.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 22,
+      "scene_id": "s07_companies_house_76m",
+      "style": "fullbleed",
+      "duration_sec": 4.0505,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_03.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 23,
+      "scene_id": "s07_companies_house_76m",
+      "style": "quote_card",
+      "duration_sec": 4.0505,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_07.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_07.jpg",
+      "quote_text": "Nos registros oficiais da Companies House, no Reino Unido, os balanços de 2025 protocolados em outubro de 2026 revelaram o número exato: 76,027 milhões de libras...",
+      "highlight_phrase": "76,027 milhões de libras",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 24,
+      "scene_id": "s07_companies_house_76m",
+      "style": "archival_frame",
+      "duration_sec": 4.0505,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/mclaren/mclaren_10.jpg",
+      "label": "MCLAREN F1 TEAM • WOKING",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 25,
+      "scene_id": "s07_companies_house_76m",
+      "style": "fullbleed",
+      "duration_sec": 4.0506,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_06.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 26,
+      "scene_id": "s08_horner_breakdown_entities",
+      "style": "fullbleed",
+      "duration_sec": 4.219,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_06.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 27,
+      "scene_id": "s08_horner_breakdown_entities",
+      "style": "fullbleed",
+      "duration_sec": 4.219,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_07.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 28,
+      "scene_id": "s08_horner_breakdown_entities",
+      "style": "fullbleed",
+      "duration_sec": 4.219,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_07.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 29,
+      "scene_id": "s08_horner_breakdown_entities",
+      "style": "fullbleed",
+      "duration_sec": 4.2191,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_08.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 30,
+      "scene_id": "s09_horner_scale_math",
+      "style": "archival_frame",
+      "duration_sec": 3.882,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_09.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 31,
+      "scene_id": "s09_horner_scale_math",
+      "style": "quote_card",
+      "duration_sec": 3.882,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_09.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_09.jpg",
+      "quote_text": "Faça as contas.",
+      "highlight_phrase": "Faça as contas",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 32,
+      "scene_id": "s09_horner_scale_math",
+      "style": "fullbleed",
+      "duration_sec": 3.882,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_10.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 33,
+      "scene_id": "s09_horner_scale_math",
+      "style": "fullbleed",
+      "duration_sec": 3.882,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_10.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 34,
+      "scene_id": "s10_milton_keynes_map",
+      "style": "fullbleed",
+      "duration_sec": 4.7226,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_10.jpg",
+      "label": "MILTON KEYNES • REINO UNIDO",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 35,
+      "scene_id": "s10_milton_keynes_map",
+      "style": "fullbleed",
+      "duration_sec": 4.7226,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_03.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 36,
+      "scene_id": "s10_milton_keynes_map",
+      "style": "archival_frame",
+      "duration_sec": 4.7225,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/horner_landscape.jpg",
+      "label": "CHRISTIAN HORNER • RED BULL RACING",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 37,
+      "scene_id": "s10b_horner_per_year_math",
+      "style": "fullbleed",
+      "duration_sec": 4.4537,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_01.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 38,
+      "scene_id": "s10b_horner_per_year_math",
+      "style": "quote_card",
+      "duration_sec": 4.4537,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_04.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_01.jpg",
+      "quote_text": "Faça a conta por temporada.",
+      "highlight_phrase": "3,8 milhões de libras",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 39,
+      "scene_id": "s10b_horner_per_year_math",
+      "style": "fullbleed",
+      "duration_sec": 4.4537,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/rb20_car.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 40,
+      "scene_id": "s10b_horner_per_year_math",
+      "style": "fullbleed",
+      "duration_sec": 4.4537,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_09.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 41,
+      "scene_id": "s10b_horner_per_year_math",
+      "style": "fullbleed",
+      "duration_sec": 4.4535,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_02.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 42,
+      "scene_id": "s11_horner_context_crisis",
+      "style": "archival_frame",
+      "duration_sec": 4.5714,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_04.jpg",
+      "label": "CHRISTIAN HORNER • RED BULL RACING",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 43,
+      "scene_id": "s11_horner_context_crisis",
+      "style": "fullbleed",
+      "duration_sec": 4.5714,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_01.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 44,
+      "scene_id": "s11_horner_context_crisis",
+      "style": "fullbleed",
+      "duration_sec": 4.5715,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_02.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 45,
+      "scene_id": "s12_ch2_perez_chapter",
+      "style": "fullbleed",
+      "duration_sec": 3.8525,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_02.jpg",
+      "label": "SERGIO PÉREZ",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 46,
+      "scene_id": "s12_ch2_perez_chapter",
+      "style": "fullbleed",
+      "duration_sec": 3.8525,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_03.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 47,
+      "scene_id": "s12_ch2_perez_chapter",
+      "style": "fullbleed",
+      "duration_sec": 3.8524,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_03.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 48,
+      "scene_id": "s13_perez_buyout_estimate",
+      "style": "archival_frame",
+      "duration_sec": 4.3999,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_02.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 49,
+      "scene_id": "s13_perez_buyout_estimate",
+      "style": "fullbleed",
+      "duration_sec": 4.3999,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_10.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 50,
+      "scene_id": "s13_perez_buyout_estimate",
+      "style": "fullbleed",
+      "duration_sec": 4.3998,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_04.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 51,
+      "scene_id": "s14_perez_ver_285_gap",
+      "style": "fullbleed",
+      "duration_sec": 3.7821,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_04.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 52,
+      "scene_id": "s14_perez_ver_285_gap",
+      "style": "split_compare",
+      "duration_sec": 3.7821,
+      "left_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_03.jpg",
+      "right_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_06.jpg",
+      "left_label": "Max Verstappen (2024)",
+      "left_stat": "437 PTS",
+      "right_label": "Sergio Pérez",
+      "right_stat": "152 PTS",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 53,
+      "scene_id": "s14_perez_ver_285_gap",
+      "style": "fullbleed",
+      "duration_sec": 3.7821,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_04.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 54,
+      "scene_id": "s14_perez_ver_285_gap",
+      "style": "archival_frame",
+      "duration_sec": 3.7821,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_04.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 55,
+      "scene_id": "s14_perez_ver_285_gap",
+      "style": "fullbleed",
+      "duration_sec": 3.782,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_05.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 56,
+      "scene_id": "s15_perez_share_pct",
+      "style": "fullbleed",
+      "duration_sec": 4.072,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_07.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 57,
+      "scene_id": "s15_perez_share_pct",
+      "style": "fullbleed",
+      "duration_sec": 4.072,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_01.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 58,
+      "scene_id": "s15_perez_share_pct",
+      "style": "fullbleed",
+      "duration_sec": 4.072,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_08.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 59,
+      "scene_id": "s15_perez_share_pct",
+      "style": "fullbleed",
+      "duration_sec": 4.0718,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_06.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 60,
+      "scene_id": "s16_wcc_prize_money_loss",
+      "style": "archival_frame",
+      "duration_sec": 3.8667,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_06.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 61,
+      "scene_id": "s16_wcc_prize_money_loss",
+      "style": "quote_card",
+      "duration_sec": 3.8667,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_05.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_03.jpg",
+      "quote_text": "E na Fórmula 1, o título de pilotos traz prestígio, mas quem paga as contas é o Mundial de Construtores.",
+      "highlight_phrase": "terceiro lugar",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 62,
+      "scene_id": "s16_wcc_prize_money_loss",
+      "style": "fullbleed",
+      "duration_sec": 3.8667,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_05.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 63,
+      "scene_id": "s16_wcc_prize_money_loss",
+      "style": "fullbleed",
+      "duration_sec": 3.8666,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_04.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 64,
+      "scene_id": "s17_perez_double_math",
+      "style": "fullbleed",
+      "duration_sec": 3.7564,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_05.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 65,
+      "scene_id": "s17_perez_double_math",
+      "style": "fullbleed",
+      "duration_sec": 3.7564,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_07.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 66,
+      "scene_id": "s17_perez_double_math",
+      "style": "archival_frame",
+      "duration_sec": 3.7564,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_09.jpg",
+      "label": "SERGIO PÉREZ • RED BULL",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 67,
+      "scene_id": "s17_perez_double_math",
+      "style": "fullbleed",
+      "duration_sec": 3.7564,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_07.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 68,
+      "scene_id": "s18_ch3_telemetry_chapter",
+      "style": "fullbleed",
+      "duration_sec": 4.0445,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_08.jpg",
+      "label": "AUTÓDROMO HERMANOS RODRÍGUEZ",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 69,
+      "scene_id": "s18_ch3_telemetry_chapter",
+      "style": "fullbleed",
+      "duration_sec": 4.0445,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_10.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 70,
+      "scene_id": "s18_ch3_telemetry_chapter",
+      "style": "fullbleed",
+      "duration_sec": 4.0445,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_05.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 71,
+      "scene_id": "s19_wcc_chart_race_2024",
+      "style": "fullbleed",
+      "duration_sec": 4.0,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_05.jpg",
+      "label": "MUNDIAL DE CONSTRUTORES 2024",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 72,
+      "scene_id": "s19_wcc_chart_race_2024",
+      "style": "video_clip",
+      "duration_sec": 13.0,
+      "video_src": "/home/antigravity/f1-channel-factory/episodes/EP01/04_chunks/chunk_20_s19_wcc_chart_race_2024.mp4"
+    },
+    {
+      "shot_idx": 73,
+      "scene_id": "s19_wcc_chart_race_2024",
+      "style": "fullbleed",
+      "duration_sec": 9.3246,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/perez_portrait.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 74,
+      "scene_id": "s20_mexico_circuit_map",
+      "style": "fullbleed",
+      "duration_sec": 3.8752,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_06.jpg",
+      "label": "GP DO MÉXICO 2024",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 75,
+      "scene_id": "s20_mexico_circuit_map",
+      "style": "fullbleed",
+      "duration_sec": 3.8752,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_06.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 76,
+      "scene_id": "s20_mexico_circuit_map",
+      "style": "fullbleed",
+      "duration_sec": 3.8752,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_09.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 77,
+      "scene_id": "s20_mexico_circuit_map",
+      "style": "fullbleed",
+      "duration_sec": 3.8752,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/perez_redbull.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 78,
+      "scene_id": "s20_mexico_circuit_map",
+      "style": "archival_frame",
+      "duration_sec": 3.8753,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_08.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 79,
+      "scene_id": "s21_telemetry_speed_348",
+      "style": "fullbleed",
+      "duration_sec": 4.0,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_01.jpg",
+      "label": "GP DO MÉXICO 2024 • OPENF1",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 80,
+      "scene_id": "s21_telemetry_speed_348",
+      "style": "video_clip",
+      "duration_sec": 13.0,
+      "video_src": "/home/antigravity/f1-channel-factory/episodes/EP01/04_chunks/chunk_22_s21_telemetry_speed_348.mp4"
+    },
+    {
+      "shot_idx": 81,
+      "scene_id": "s22_telemetry_sectors_delta",
+      "style": "fullbleed",
+      "duration_sec": 4.222,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_02.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 82,
+      "scene_id": "s22_telemetry_sectors_delta",
+      "style": "fullbleed",
+      "duration_sec": 4.222,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_02.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 83,
+      "scene_id": "s22_telemetry_sectors_delta",
+      "style": "fullbleed",
+      "duration_sec": 4.222,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_10.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 84,
+      "scene_id": "s22_telemetry_sectors_delta",
+      "style": "archival_frame",
+      "duration_sec": 4.222,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_07.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 85,
+      "scene_id": "s22_telemetry_sectors_delta",
+      "style": "fullbleed",
+      "duration_sec": 4.222,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_03.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 86,
+      "scene_id": "s22_telemetry_sectors_delta",
+      "style": "fullbleed",
+      "duration_sec": 4.222,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_03.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 87,
+      "scene_id": "s22b_monaco_repeat_pattern",
+      "style": "fullbleed",
+      "duration_sec": 3.8952,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_09.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 88,
+      "scene_id": "s22b_monaco_repeat_pattern",
+      "style": "fullbleed",
+      "duration_sec": 3.8952,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_09.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 89,
+      "scene_id": "s22b_monaco_repeat_pattern",
+      "style": "fullbleed",
+      "duration_sec": 3.8952,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_07.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 90,
+      "scene_id": "s22b_monaco_repeat_pattern",
+      "style": "archival_frame",
+      "duration_sec": 3.8952,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/verstappen_portrait.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 91,
+      "scene_id": "s22b_monaco_repeat_pattern",
+      "style": "fullbleed",
+      "duration_sec": 3.8952,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_10.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 92,
+      "scene_id": "s22b_monaco_repeat_pattern",
+      "style": "fullbleed",
+      "duration_sec": 3.8952,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_08.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 93,
+      "scene_id": "s23_telemetry_to_boardroom",
+      "style": "fullbleed",
+      "duration_sec": 4.3468,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/verstappen/verstappen_02.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 94,
+      "scene_id": "s23_telemetry_to_boardroom",
+      "style": "fullbleed",
+      "duration_sec": 4.3468,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/rb20_car.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 95,
+      "scene_id": "s23_telemetry_to_boardroom",
+      "style": "fullbleed",
+      "duration_sec": 4.3467,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_10.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 96,
+      "scene_id": "s24_ch4_ricciardo_chapter",
+      "style": "archival_frame",
+      "duration_sec": 4.0772,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_09.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 97,
+      "scene_id": "s24_ch4_ricciardo_chapter",
+      "style": "fullbleed",
+      "duration_sec": 4.0772,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_04.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 98,
+      "scene_id": "s24_ch4_ricciardo_chapter",
+      "style": "fullbleed",
+      "duration_sec": 4.0771,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_05.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 99,
+      "scene_id": "s25_ricciardo_buyout_card",
+      "style": "fullbleed",
+      "duration_sec": 4.0229,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_05.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 100,
+      "scene_id": "s25_ricciardo_buyout_card",
+      "style": "quote_card",
+      "duration_sec": 4.0229,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_10.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_08.jpg",
+      "quote_text": "Ricciardo tinha contrato garantido até o fim de 2023.",
+      "highlight_phrase": "18 milhões de dólares",
+      "attribution": "DADOS OFICIAIS F1 • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 101,
+      "scene_id": "s25_ricciardo_buyout_card",
+      "style": "fullbleed",
+      "duration_sec": 4.0229,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/norris_portrait.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 102,
+      "scene_id": "s25_ricciardo_buyout_card",
+      "style": "archival_frame",
+      "duration_sec": 4.0231,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_03.jpg",
+      "label": "",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 103,
+      "scene_id": "s26_ricciardo_vs_norris_2022",
+      "style": "fullbleed",
+      "duration_sec": 3.6987,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_07.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 104,
+      "scene_id": "s26_ricciardo_vs_norris_2022",
+      "style": "split_compare",
+      "duration_sec": 3.6987,
+      "left_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/mclaren/mclaren_02.jpg",
+      "right_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_09.jpg",
+      "left_label": "Lando Norris (2022)",
+      "left_stat": "122 PTS",
+      "right_label": "Daniel Ricciardo",
+      "right_stat": "37 PTS",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 105,
+      "scene_id": "s26_ricciardo_vs_norris_2022",
+      "style": "fullbleed",
+      "duration_sec": 3.6987,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_01.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 106,
+      "scene_id": "s26_ricciardo_vs_norris_2022",
+      "style": "fullbleed",
+      "duration_sec": 3.6987,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_06.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 107,
+      "scene_id": "s26_ricciardo_vs_norris_2022",
+      "style": "fullbleed",
+      "duration_sec": 3.6989,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_10.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 108,
+      "scene_id": "s27_mclaren_14pts_alpine",
+      "style": "archival_frame",
+      "duration_sec": 4.219,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/mclaren/mclaren_09.jpg",
+      "label": "MCLAREN F1 TEAM • WOKING",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 109,
+      "scene_id": "s27_mclaren_14pts_alpine",
+      "style": "quote_card",
+      "duration_sec": 4.219,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_02.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/ricciardo_portrait.jpg",
+      "quote_text": "No Mundial de Construtores de 2022, a Alpine ficou em quarto lugar com 173 pontos.",
+      "highlight_phrase": "14 pontos",
+      "attribution": "DADOS OFICIAIS F1 • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 110,
+      "scene_id": "s27_mclaren_14pts_alpine",
+      "style": "fullbleed",
+      "duration_sec": 4.219,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_07.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 111,
+      "scene_id": "s27_mclaren_14pts_alpine",
+      "style": "fullbleed",
+      "duration_sec": 4.2191,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/ricciardo_mclaren.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 112,
+      "scene_id": "s28_ricciardo_kenburns_exit",
+      "style": "fullbleed",
+      "duration_sec": 4.3468,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_06.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 113,
+      "scene_id": "s28_ricciardo_kenburns_exit",
+      "style": "fullbleed",
+      "duration_sec": 4.3468,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_08.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 114,
+      "scene_id": "s28_ricciardo_kenburns_exit",
+      "style": "archival_frame",
+      "duration_sec": 4.3467,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_02.jpg",
+      "label": "DANIEL RICCIARDO • MCLAREN",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 115,
+      "scene_id": "s29_three_bills_timeline",
+      "style": "fullbleed",
+      "duration_sec": 4.5002,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_04.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 116,
+      "scene_id": "s29_three_bills_timeline",
+      "style": "fullbleed",
+      "duration_sec": 4.5002,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_01.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 117,
+      "scene_id": "s29_three_bills_timeline",
+      "style": "fullbleed",
+      "duration_sec": 4.5002,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/mclaren/mclaren_07.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 118,
+      "scene_id": "s29_three_bills_timeline",
+      "style": "fullbleed",
+      "duration_sec": 4.5002,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_01.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 119,
+      "scene_id": "s29_three_bills_timeline",
+      "style": "fullbleed",
+      "duration_sec": 4.5003,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_05.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 120,
+      "scene_id": "s30_ch5_irony_chapter",
+      "style": "archival_frame",
+      "duration_sec": 3.6646,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_03.jpg",
+      "label": "DANIEL RICCIARDO • MCLAREN",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 121,
+      "scene_id": "s30_ch5_irony_chapter",
+      "style": "fullbleed",
+      "duration_sec": 3.6646,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/mclaren/mclaren_10.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 122,
+      "scene_id": "s30_ch5_irony_chapter",
+      "style": "fullbleed",
+      "duration_sec": 3.6645,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/redbull_car/redbull_car_03.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 123,
+      "scene_id": "s31_cost_cap_exemption_card",
+      "style": "fullbleed",
+      "duration_sec": 4.2037,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/norris_portrait.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 124,
+      "scene_id": "s31_cost_cap_exemption_card",
+      "style": "quote_card",
+      "duration_sec": 4.2037,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_07.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_08.jpg",
+      "quote_text": "Porque o regulamento financeiro da FIA exclui do limite de 135 milhões justamente os salários dos pilotos e dos três executivos mais bem pagos da equipe.",
+      "highlight_phrase": "fora do teto",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 125,
+      "scene_id": "s31_cost_cap_exemption_card",
+      "style": "fullbleed",
+      "duration_sec": 4.2037,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_08.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 126,
+      "scene_id": "s31_cost_cap_exemption_card",
+      "style": "archival_frame",
+      "duration_sec": 4.2037,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_07.jpg",
+      "label": "CHRISTIAN HORNER • RED BULL RACING",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 127,
+      "scene_id": "s32_mclaren_2024_payoff",
+      "style": "fullbleed",
+      "duration_sec": 4.0015,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_09.jpg",
+      "label": "MCLAREN MCL38 • CAMPEÃ 2024",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 128,
+      "scene_id": "s32_mclaren_2024_payoff",
+      "style": "fullbleed",
+      "duration_sec": 4.0015,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/circuits_places/circuits_places_09.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 129,
+      "scene_id": "s32_mclaren_2024_payoff",
+      "style": "fullbleed",
+      "duration_sec": 4.0015,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_04.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 130,
+      "scene_id": "s32_mclaren_2024_payoff",
+      "style": "fullbleed",
+      "duration_sec": 4.0015,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/assets/mclaren_mcl38.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 131,
+      "scene_id": "s33_irony_cheap_to_fire",
+      "style": "fullbleed",
+      "duration_sec": 3.9249,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_10.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 132,
+      "scene_id": "s33_irony_cheap_to_fire",
+      "style": "quote_card",
+      "duration_sec": 3.9249,
+      "bg_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/paddock_f1/paddock_f1_03.jpg",
+      "portrait_photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_09.jpg",
+      "quote_text": "O cheque estimado em 18 milhões para demitir Ricciardo se pagou com sobras em premiação, patrocinadores e um título mundial.",
+      "highlight_phrase": "sai mais barato",
+      "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA",
+      "motion": "gentle_push"
+    },
+    {
+      "shot_idx": 133,
+      "scene_id": "s33_irony_cheap_to_fire",
+      "style": "fullbleed",
+      "duration_sec": 3.9249,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_08.jpg",
+      "label": "",
+      "motion": "pan_right"
+    },
+    {
+      "shot_idx": 134,
+      "scene_id": "s33_irony_cheap_to_fire",
+      "style": "fullbleed",
+      "duration_sec": 3.9249,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_05.jpg",
+      "label": "",
+      "motion": "zoom_out"
+    },
+    {
+      "shot_idx": 135,
+      "scene_id": "s34_final_binary_cta",
+      "style": "fullbleed",
+      "duration_sec": 4.2773,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/horner/horner_10.jpg",
+      "label": "",
+      "motion": "pan_left"
+    },
+    {
+      "shot_idx": 136,
+      "scene_id": "s34_final_binary_cta",
+      "style": "fullbleed",
+      "duration_sec": 4.2773,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/perez/perez_06.jpg",
+      "label": "",
+      "motion": "zoom_in"
+    },
+    {
+      "shot_idx": 137,
+      "scene_id": "s34_final_binary_cta",
+      "style": "fullbleed",
+      "duration_sec": 4.2774,
+      "photo": "/home/antigravity/f1-channel-factory/episodes/EP01/02_script/doc_media/ricciardo/ricciardo_06.jpg",
+      "label": "",
+      "motion": "pan_right"
+    }
+  ]
+}
