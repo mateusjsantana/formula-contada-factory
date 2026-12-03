@@ -1,0 +1,13 @@
+{
+  "width": 450,
+  "height": 766,
+  "mouth_line_y": 0.2472,
+  "mouth_center_x": 0.5878,
+  "mouth_width": 0.111,
+  "chin_x": 0.5833,
+  "chin_y": 0.3008,
+  "mouth_to_chin": 0.0536,
+  "face_height": 0.1809,
+  "neck_pivot_x": 0.5833,
+  "neck_pivot_y": 0.346
+}

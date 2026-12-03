@@ -37,3 +37,9 @@ episodes/*/04_chunks_v3/*.mp4
 episodes/*/02_script/doc_videos/*.webm
 episodes/*/02_script/doc_videos/*.ogv
 episodes/*/02_script/doc_videos/*.mp4
+
+# Vertical collage heavy renders
+projects/*/out/*.mp4
+projects/*/out/stills/
+projects/*/assets/audio/*.pcm
+templates/remotion/public/ferrari_lambo/*.wav

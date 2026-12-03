@@ -12,6 +12,7 @@ import { TelemetriaFastF1 } from './compositions/TelemetriaFastF1';
 import { ChartRace } from './compositions/ChartRace';
 import { LowerThird } from './compositions/LowerThird';
 import { Shorts9x16 } from './compositions/Shorts9x16';
+import { EditorialCollage } from './compositions/EditorialCollage';
 
 const DEFAULT_TELEMETRIA_PROPS: TelemetriaFastF1Props = {
   title: 'VERSTAPPEN vs PÉREZ • TELEMETRIA',
@@ -213,6 +214,14 @@ export const RemotionRoot: React.FC = () => {
           durationInFrames: calcDurationInFrames(props.duration_sec, 35),
           fps: VIDEO_FPS,
         })}
+      />
+      <Composition
+        id="EditorialCollage"
+        component={EditorialCollage}
+        durationInFrames={708}
+        fps={VIDEO_FPS}
+        width={1080}
+        height={1920}
       />
     </>
   );
