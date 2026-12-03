@@ -1,0 +1,32 @@
+{
+  "horner": {
+    "mouth_line_y": 0.4977,
+    "mouth_center_x": 0.2873,
+    "mouth_width": 0.1116,
+    "chin_x": 0.2616,
+    "chin_y": 0.6062,
+    "mouth_to_chin": 0.1085,
+    "neck_pivot_x": 0.2616,
+    "neck_pivot_y": 0.6992
+  },
+  "perez": {
+    "mouth_line_y": 0.4181,
+    "mouth_center_x": 0.4738,
+    "mouth_width": 0.1387,
+    "chin_x": 0.4858,
+    "chin_y": 0.514,
+    "mouth_to_chin": 0.0959,
+    "neck_pivot_x": 0.4858,
+    "neck_pivot_y": 0.5986
+  },
+  "ricciardo": {
+    "mouth_line_y": 0.4168,
+    "mouth_center_x": 0.5663,
+    "mouth_width": 0.1884,
+    "chin_x": 0.5531,
+    "chin_y": 0.5188,
+    "mouth_to_chin": 0.102,
+    "neck_pivot_x": 0.5531,
+    "neck_pivot_y": 0.6071
+  }
+}

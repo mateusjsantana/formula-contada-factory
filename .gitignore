@@ -43,3 +43,4 @@ projects/*/out/*.mp4
 projects/*/out/stills/
 projects/*/assets/audio/*.pcm
 templates/remotion/public/ferrari_lambo/*.wav
+templates/remotion/public/ep01_hook/*.wav
