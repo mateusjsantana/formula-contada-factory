@@ -108,8 +108,11 @@ const CutoutRig: React.FC<{
   rig: typeof RIG_HORNER;
   tAbs: number;
   talking?: boolean;
+  mode?: 'studio' | 'collage';
+  rimColor?: string;
+  focusAmt?: number; // 0 = dim in penumbra, 1 = full spotlight
   style?: React.CSSProperties;
-}> = ({ src, rig, tAbs, talking = false, style }) => {
+}> = ({ src, rig, tAbs, talking = false, mode = 'collage', rimColor = '#ffffff', focusAmt = 1, style }) => {
   const syl = talking ? Math.max(0, Math.sin(tAbs * 6.5 * Math.PI * 2)) * (0.65 + 0.35 * Math.sin(tAbs * 11.3)) : 0;
   const dropPct = syl * rig.mouth_to_chin * 16;
   const headRot = talking ? Math.sin(tAbs * 4.0) * 1.5 : Math.sin(tAbs * 1.5) * 0.5;
@@ -121,65 +124,132 @@ const CutoutRig: React.FC<{
   const ry = rig.mouth_to_chin * 78;
   const cy = my + rig.mouth_to_chin * 55;
 
+  const brightness = mode === 'studio' ? interpolate(focusAmt, [0, 1], [0.46, 1.12]) : 1.02;
+  const focusScale = mode === 'studio' ? interpolate(focusAmt, [0, 1], [0.97, 1.04]) : 1.0;
+
+  // Studio mode: soft radial/vertical feather on cut shoulders & bottom so person emerges from shadow
+  // Collage mode: tactile white paper-cut edge + cast shadow
+  const outerMask =
+    mode === 'studio'
+      ? 'linear-gradient(to bottom, black 0%, black 66%, transparent 98%), linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%)'
+      : undefined;
+
+  const rimFilter =
+    mode === 'studio'
+      ? `drop-shadow(0 0 ${Math.round(10 + focusAmt * 16)}px ${rimColor}) drop-shadow(0 -4px 12px rgba(255,255,255,${(0.18 + focusAmt * 0.22).toFixed(2)}))`
+      : 'drop-shadow(0 0 2px rgba(255,255,255,0.85)) drop-shadow(0 18px 34px rgba(0,0,0,0.48))';
+
   return (
     <div
       style={{
         position: 'relative',
         transformOrigin: `${rig.neck_pivot_x * 100}% ${rig.neck_pivot_y * 100}%`,
-        transform: `rotate(${headRot}deg) translateY(${headNod}px)`,
+        transform: `scale(${focusScale}) rotate(${headRot}deg) translateY(${headNod}px)`,
+        filter: rimFilter,
         ...style,
       }}
     >
-      <Img src={src} style={{ width: '100%', height: '100%', objectFit: 'contain', filter: 'grayscale(1) contrast(1.28)', display: 'block' }} />
-      {talking && (
-        <>
-          <div
-            style={{
-              position: 'absolute',
-              left: `${(rig.mouth_center_x - rig.mouth_width * 0.4) * 100}%`,
-              top: `${my - 0.5}%`,
-              width: `${rig.mouth_width * 80}%`,
-              height: `${Math.max(0.8, dropPct + 1.1)}%`,
-              borderRadius: '50%',
-              backgroundColor: '#0b0d12',
-              opacity: 0.8 * Math.min(1, syl * 1.5),
-              filter: 'blur(1.5px)',
-            }}
-          />
+      <div
+        style={{
+          position: 'relative',
+          width: '100%',
+          height: '100%',
+          WebkitMaskImage: outerMask,
+          maskImage: outerMask,
+          WebkitMaskComposite: mode === 'studio' ? 'source-in' : undefined,
+          maskComposite: mode === 'studio' ? 'intersect' : undefined,
+        }}
+      >
+        <Img
+          src={src}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'contain',
+            filter: `grayscale(1) contrast(1.26) brightness(${brightness.toFixed(2)})`,
+            display: 'block',
+          }}
+        />
+        {talking && (
+          <>
+            <div
+              style={{
+                position: 'absolute',
+                left: `${(rig.mouth_center_x - rig.mouth_width * 0.4) * 100}%`,
+                top: `${my - 0.5}%`,
+                width: `${rig.mouth_width * 80}%`,
+                height: `${Math.max(0.8, dropPct + 1.1)}%`,
+                borderRadius: '50%',
+                backgroundColor: '#0b0d12',
+                opacity: 0.8 * Math.min(1, syl * 1.5),
+                filter: 'blur(1.5px)',
+              }}
+            />
+            <div
+              style={{
+                position: 'absolute',
+                inset: 0,
+                transform: `translateY(${dropPct}%)`,
+                WebkitMaskImage: `linear-gradient(to bottom, transparent ${my}%, black ${my + 3}%), radial-gradient(ellipse ${rx}% ${ry}% at ${cx}% ${cy}%, black 62%, transparent 100%)`,
+                maskImage: `linear-gradient(to bottom, transparent ${my}%, black ${my + 3}%), radial-gradient(ellipse ${rx}% ${ry}% at ${cx}% ${cy}%, black 62%, transparent 100%)`,
+                WebkitMaskComposite: 'source-in',
+                maskComposite: 'intersect',
+              }}
+            >
+              <Img
+                src={src}
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'contain',
+                  filter: `grayscale(1) contrast(1.26) brightness(${brightness.toFixed(2)})`,
+                }}
+              />
+            </div>
+          </>
+        )}
+        {/* Halftone screen masked strictly inside cutout */}
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            backgroundImage: 'radial-gradient(circle, rgba(0,0,0,0.55) 38%, transparent 42%)',
+            backgroundSize: '7px 7px',
+            mixBlendMode: 'multiply',
+            opacity: 0.42,
+            WebkitMaskImage: `url(${src})`,
+            maskImage: `url(${src})`,
+            WebkitMaskSize: 'contain',
+            maskSize: 'contain',
+            WebkitMaskRepeat: 'no-repeat',
+            maskRepeat: 'no-repeat',
+            WebkitMaskPosition: 'center',
+            maskPosition: 'center',
+            pointerEvents: 'none',
+          }}
+        />
+        {/* Studio colored light-wrap / rim-tint wash */}
+        {mode === 'studio' && (
           <div
             style={{
               position: 'absolute',
               inset: 0,
-              transform: `translateY(${dropPct}%)`,
-              WebkitMaskImage: `linear-gradient(to bottom, transparent ${my}%, black ${my + 3}%), radial-gradient(ellipse ${rx}% ${ry}% at ${cx}% ${cy}%, black 62%, transparent 100%)`,
-              maskImage: `linear-gradient(to bottom, transparent ${my}%, black ${my + 3}%), radial-gradient(ellipse ${rx}% ${ry}% at ${cx}% ${cy}%, black 62%, transparent 100%)`,
-              WebkitMaskComposite: 'source-in',
-              maskComposite: 'intersect',
+              background: `radial-gradient(ellipse 90% 80% at 50% 45%, transparent 45%, ${rimColor} 100%)`,
+              mixBlendMode: 'screen',
+              opacity: 0.16 + focusAmt * 0.22,
+              WebkitMaskImage: `url(${src})`,
+              maskImage: `url(${src})`,
+              WebkitMaskSize: 'contain',
+              maskSize: 'contain',
+              WebkitMaskRepeat: 'no-repeat',
+              maskRepeat: 'no-repeat',
+              WebkitMaskPosition: 'center',
+              maskPosition: 'center',
+              pointerEvents: 'none',
             }}
-          >
-            <Img src={src} style={{ width: '100%', height: '100%', objectFit: 'contain', filter: 'grayscale(1) contrast(1.28)' }} />
-          </div>
-        </>
-      )}
-      <div
-        style={{
-          position: 'absolute',
-          inset: 0,
-          backgroundImage: 'radial-gradient(circle, rgba(0,0,0,0.55) 38%, transparent 42%)',
-          backgroundSize: '7px 7px',
-          mixBlendMode: 'multiply',
-          opacity: 0.45,
-          WebkitMaskImage: `url(${src})`,
-          maskImage: `url(${src})`,
-          WebkitMaskSize: 'contain',
-          maskSize: 'contain',
-          WebkitMaskRepeat: 'no-repeat',
-          maskRepeat: 'no-repeat',
-          WebkitMaskPosition: 'center',
-          maskPosition: 'center',
-          pointerEvents: 'none',
-        }}
-      />
+          />
+        )}
+      </div>
     </div>
   );
 };
@@ -375,30 +445,41 @@ export const HookEP01_16x9: React.FC = () => {
       ))}
 
       {/* === CENA 1 (0.00–4.04s): ESTÚDIO ESCURO 16:9 — OS 3 PROTAGONISTAS === */}
-      {s1 && (
-        <AbsoluteFill
-          style={{
-            background: `radial-gradient(ellipse 68% 58% at 50% 8%, rgba(255,255,255,0.22), transparent 65%), ${DARK}`,
-            transformOrigin: '50% 58%',
-            transform: `scale(${cam1})`,
-          }}
-        >
-          <div style={{ position: 'absolute', left: 120, top: 260, width: 520, height: 640, borderRadius: '50%', background: RED, filter: 'blur(130px)', opacity: 0.55 }} />
-          <div style={{ position: 'absolute', left: 700, top: 240, width: 520, height: 640, borderRadius: '50%', background: BLUE, filter: 'blur(130px)', opacity: 0.65 }} />
-          <div style={{ position: 'absolute', right: 120, top: 260, width: 520, height: 640, borderRadius: '50%', background: YELLOW, filter: 'blur(130px)', opacity: 0.35 }} />
+      {s1 && (() => {
+        const allLit = interpolate(t, [3.02, 3.25], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+        const fHorner = Math.max(allLit, interpolate(t, [0.24, 0.45, 1.30, 1.55], [0.15, 1, 1, 0.25], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
+        const fPerez = Math.max(allLit, interpolate(t, [1.32, 1.52, 2.15, 2.40], [0.15, 1, 1, 0.25], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
+        const fRicciardo = Math.max(allLit, interpolate(t, [2.15, 2.38, 3.05, 3.30], [0.15, 1, 1, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
+        return (
+          <AbsoluteFill
+            style={{
+              background: `radial-gradient(ellipse 68% 58% at 50% 8%, rgba(255,255,255,0.22), transparent 65%), ${DARK}`,
+              transformOrigin: '50% 58%',
+              transform: `scale(${cam1})`,
+            }}
+          >
+            <div style={{ position: 'absolute', left: 120, top: 240, width: 540, height: 660, borderRadius: '50%', background: RED, filter: 'blur(135px)', opacity: 0.28 + fHorner * 0.40 }} />
+            <div style={{ position: 'absolute', left: 690, top: 220, width: 540, height: 660, borderRadius: '50%', background: BLUE, filter: 'blur(135px)', opacity: 0.30 + fPerez * 0.45 }} />
+            <div style={{ position: 'absolute', right: 120, top: 240, width: 540, height: 660, borderRadius: '50%', background: YELLOW, filter: 'blur(135px)', opacity: 0.16 + fRicciardo * 0.28 }} />
 
-          <CutoutRig src={ASSET('horner_cutout.png')} rig={RIG_HORNER} tAbs={t} talking={t >= 0.24 && t < 1.3} style={{ position: 'absolute', left: 150, bottom: 0, width: 520, height: 740 }} />
-          <CutoutRig src={ASSET('perez_cutout.png')} rig={RIG_PEREZ} tAbs={t} talking={t >= 1.36 && t < 2.1} style={{ position: 'absolute', left: 690, bottom: 0, width: 540, height: 740 }} />
-          <CutoutRig src={ASSET('ricciardo_cutout.png')} rig={RIG_RICCIARDO} tAbs={t} talking={t >= 2.18 && t < 3.0} style={{ position: 'absolute', right: 150, bottom: 0, width: 520, height: 740 }} />
+            <CutoutRig src={ASSET('horner_cutout.png')} rig={RIG_HORNER} tAbs={t} talking={t >= 0.24 && t < 1.3} mode="studio" rimColor={RED} focusAmt={fHorner} style={{ position: 'absolute', left: 140, bottom: -20, width: 540, height: 780 }} />
+            <CutoutRig src={ASSET('perez_cutout.png')} rig={RIG_PEREZ} tAbs={t} talking={t >= 1.36 && t < 2.1} mode="studio" rimColor={BLUE} focusAmt={fPerez} style={{ position: 'absolute', left: 685, bottom: -20, width: 550, height: 780 }} />
+            <CutoutRig src={ASSET('ricciardo_cutout.png')} rig={RIG_RICCIARDO} tAbs={t} talking={t >= 2.18 && t < 3.0} mode="studio" rimColor={YELLOW} focusAmt={fRicciardo} style={{ position: 'absolute', right: 140, bottom: -20, width: 540, height: 780 }} />
 
-          <Tag text="CHRISTIAN HORNER" tAbs={t} tEnter={0.68} variant="red" fontSize={36} style={{ position: 'absolute', left: 190, bottom: 130 }} />
-          <Tag text="SERGIO PÉREZ" tAbs={t} tEnter={1.64} variant="white" fontSize={36} style={{ position: 'absolute', left: 785, bottom: 165 }} />
-          <Tag text="DANIEL RICCIARDO" tAbs={t} tEnter={2.58} variant="yellow" fontSize={36} style={{ position: 'absolute', right: 170, bottom: 130 }} />
+            {/* Studio floor shadow/mist blending all 3 busts seamlessly into the dark stage */}
+            <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 290, background: 'linear-gradient(to top, rgba(11,13,18,0.96) 10%, rgba(11,13,18,0.55) 55%, transparent 100%)', pointerEvents: 'none', zIndex: 25 }} />
+            {/* Overhead volumetric spotlight cone passing OVER cutouts to unify the lens */}
+            <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 60% 45% at 50% 0%, rgba(255,255,255,0.16), transparent 72%)', mixBlendMode: 'screen', pointerEvents: 'none', zIndex: 28 }} />
 
-          <Img src={ASSET('rb20_cutout.png')} style={{ position: 'absolute', left: -140, bottom: -110, width: 620, filter: 'blur(9px) brightness(0.75)', opacity: 0.88 }} />
-          <KineticBanner text="O QUE ELES TÊM EM COMUM?" tAbs={t} tEnter={0.05} />
-        </AbsoluteFill>
-      )}
+            <Tag text="CHRISTIAN HORNER" tAbs={t} tEnter={0.68} variant="red" fontSize={36} style={{ position: 'absolute', left: 190, bottom: 130, zIndex: 32 }} />
+            <Tag text="SERGIO PÉREZ" tAbs={t} tEnter={1.64} variant="white" fontSize={36} style={{ position: 'absolute', left: 785, bottom: 165, zIndex: 32 }} />
+            <Tag text="DANIEL RICCIARDO" tAbs={t} tEnter={2.58} variant="yellow" fontSize={36} style={{ position: 'absolute', right: 170, bottom: 130, zIndex: 32 }} />
+
+            <Img src={ASSET('rb20_cutout.png')} style={{ position: 'absolute', left: -140, bottom: -110, width: 620, filter: 'blur(9px) brightness(0.75)', opacity: 0.88, zIndex: 34 }} />
+            <KineticBanner text="O QUE ELES TÊM EM COMUM?" tAbs={t} tEnter={0.05} />
+          </AbsoluteFill>
+        );
+      })()}
 
       {/* === CENA 2 (4.04–10.44s): STORYTELLING FOTOGRÁFICO LISO + CARIMBO DEMISSÕES === */}
       {s2 && (
@@ -670,9 +751,10 @@ export const HookEP01_16x9: React.FC = () => {
               background: `radial-gradient(ellipse 68% 58% at 50% 10%, rgba(255,255,255,0.22), transparent 65%), ${DARK}`,
             }}
           >
-            <div style={{ position: 'absolute', left: 160, top: 200, width: 640, height: 640, borderRadius: '50%', background: RED, filter: 'blur(140px)', opacity: 0.45 }} />
-            <CutoutRig src={ASSET('horner_cutout.png')} rig={RIG_HORNER} tAbs={t} talking={true} style={{ position: 'absolute', left: 180, bottom: -40, width: 620, height: 860 }} />
-            <Tag text="CAPÍTULO 01 • O CHEQUE" tAbs={t} tEnter={38.80} variant="red" fontSize={44} style={{ position: 'absolute', left: 860, top: 280 }} />
+            <div style={{ position: 'absolute', left: 160, top: 200, width: 640, height: 640, borderRadius: '50%', background: RED, filter: 'blur(140px)', opacity: 0.55 }} />
+            <CutoutRig src={ASSET('horner_cutout.png')} rig={RIG_HORNER} tAbs={t} talking={true} mode="studio" rimColor={RED} focusAmt={1} style={{ position: 'absolute', left: 180, bottom: -40, width: 640, height: 880 }} />
+            <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 260, background: 'linear-gradient(to top, rgba(11,13,18,0.96) 10%, transparent 100%)', pointerEvents: 'none', zIndex: 25 }} />
+            <Tag text="CAPÍTULO 01 • O CHEQUE" tAbs={t} tEnter={38.80} variant="red" fontSize={44} style={{ position: 'absolute', left: 860, top: 280, zIndex: 30 }} />
             <DistressedBigText
               main="£76,03M"
               sub="O CHEQUE MAIS CARO DA F1"
@@ -681,7 +763,7 @@ export const HookEP01_16x9: React.FC = () => {
               mainSize={210}
               subSize={58}
               color={YELLOW}
-              style={{ position: 'absolute', left: 840, top: 370, right: 80 }}
+              style={{ position: 'absolute', left: 840, top: 370, right: 80, zIndex: 30 }}
             />
             <Img
               src={ASSET('rb20_cutout.png')}
@@ -697,6 +779,19 @@ export const HookEP01_16x9: React.FC = () => {
           </AbsoluteFill>
         </Chicote>
       )}
+
+      {/* Subtle animated 30fps film grain unifying background and cutouts under one camera lens */}
+      <AbsoluteFill
+        style={{
+          backgroundImage: `url("data:image/svg+xml,${encodeURIComponent(
+            `<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='${frame % 12}'/></filter><rect width='240' height='240' filter='url(%23g)' opacity='0.55'/></svg>`
+          )}")`,
+          mixBlendMode: 'overlay',
+          opacity: 0.14,
+          pointerEvents: 'none',
+          zIndex: 48,
+        }}
+      />
 
       <AbsoluteFill
         style={{
