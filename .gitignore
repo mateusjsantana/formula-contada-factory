@@ -27,3 +27,13 @@ episodes/*/04_chunks_v2/*.mp4
 episodes/*/02_script/doc_media/*/*.jpg
 episodes/*/02_script/doc_media/*/*.png
 research/ref_video/
+.env
+
+# V3 media & voice cache (keep .env and heavy binaries out of git)
+.env
+episodes/*/03_audio/scenes_gemini/
+episodes/*/03_audio/voice_samples/
+episodes/*/04_chunks_v3/*.mp4
+episodes/*/02_script/doc_videos/*.webm
+episodes/*/02_script/doc_videos/*.ogv
+episodes/*/02_script/doc_videos/*.mp4

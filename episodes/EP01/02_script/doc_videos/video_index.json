@@ -1,0 +1,58 @@
+[
+  {
+    "category": "f1_track",
+    "title": "File:Animación 3D Aerodinámica F1.webm",
+    "local_path": "episodes/EP01/02_script/doc_videos/clip_04_f1_track.webm",
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 10.08
+  },
+  {
+    "category": "f1_track",
+    "title": "File:2011 MCR - Fisichella drift.ogv",
+    "local_path": "episodes/EP01/02_script/doc_videos/clip_02_f1_track.ogv",
+    "width": 640,
+    "height": 480,
+    "duration_sec": 19.27
+  },
+  {
+    "category": "f1_track",
+    "title": "File:Max Verstappen at the Red Bull Fan Zone – Crown Riverwalk, Melbourne (028A7670).webm",
+    "local_path": "episodes/EP01/02_script/doc_videos/clip_06_f1_track.webm",
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 10.16
+  },
+  {
+    "category": "f1_track",
+    "title": "File:2025-08-15 Pebble auction Ferrari 400 2407SA.webm",
+    "local_path": "episodes/EP01/02_script/doc_videos/clip_ex_03_f1_track.webm",
+    "width": 1842,
+    "height": 1032,
+    "duration_sec": 35.68
+  },
+  {
+    "category": "f1_track",
+    "title": "File:Alonsos car tested in garage.ogv",
+    "local_path": "episodes/EP01/02_script/doc_videos/clip_ex_04_f1_track.ogv",
+    "width": 640,
+    "height": 480,
+    "duration_sec": 72.95
+  },
+  {
+    "category": "f1_real",
+    "title": "File:2021 Russian Grand Prix - start for warm-up.webm",
+    "local_path": "episodes/EP01/02_script/doc_videos/f1_real_02.webm",
+    "width": 1280,
+    "height": 720,
+    "duration_sec": 17.96
+  },
+  {
+    "category": "f1_real",
+    "title": "File:Mitch Evans Car in the pitlane.webm",
+    "local_path": "episodes/EP01/02_script/doc_videos/f1_real_03.webm",
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 8.07
+  }
+]
