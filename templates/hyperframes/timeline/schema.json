@@ -59,7 +59,7 @@
     },
     "source": {
       "type": "string",
-      "default": "FONTE: COMPANIES HOUSE UK · ARQUIVO FÓRMULA CONTADA"
+      "default": "FONTE: COMPANIES HOUSE UK · ARQUIVO SOB A VISEIRA"
     }
   },
   "additionalProperties": true

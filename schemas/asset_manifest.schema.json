@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://formula-contada.local/schemas/asset_manifest.schema.json",
+  "$id": "https://sob-a-viseira.local/schemas/asset_manifest.schema.json",
   "title": "Episode Visual & Data Asset Manifest",
   "description": "Content-ID-safe provenance and license log for all episode assets (Zero-FOM policy).",
   "type": "object",

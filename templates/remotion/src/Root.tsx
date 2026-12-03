@@ -132,7 +132,7 @@ const DEFAULT_SHORTS_PROPS: Shorts9x16Props = {
   media_metric: 'R$ 600M',
   media_headline: 'Horner, Pérez e Ricciardo: o preço real de demitir na Fórmula 1',
   media_sublabel: 'UK COMPANIES HOUSE • RELATÓRIO OFICIAL',
-  watermark: '@FormulaContada',
+  watermark: '@SobAViseira',
   caption_font_px: 60,
   caption_window_words: 4,
   duration_sec: 35,

@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://formula-contada.local/schemas/seo_metadata.schema.json",
+  "$id": "https://sob-a-viseira.local/schemas/seo_metadata.schema.json",
   "title": "Episode SEO, Chapters, Thumbnail & Shorts Metadata",
-  "description": "Publishing metadata contract for Fórmula Contada master episode and 3 vertical Shorts (M6 -> M7).",
+  "description": "Publishing metadata contract for Sob a Viseira master episode and 3 vertical Shorts (M6 -> M7).",
   "type": "object",
   "additionalProperties": false,
   "required": [

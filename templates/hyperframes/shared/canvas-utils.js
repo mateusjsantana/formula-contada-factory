@@ -1,4 +1,4 @@
-// Deterministic Canvas-2D helpers for Fórmula Contada HyperFrames blocks.
+// Deterministic Canvas-2D helpers for Sob a Viseira HyperFrames blocks.
 // Strictly zero Math.random(), Date.now(), performance.now(), or requestAnimationFrame.
 
 import { BRAND } from "./style.js";
@@ -209,7 +209,7 @@ export function drawEditorialHeader(ctx, kicker, rightTag, t) {
   ctx.fillStyle = BRAND.colors.textMuted;
   ctx.textBaseline = "middle";
   ctx.textAlign = "left";
-  ctx.fillText(String(kicker || "FÓRMULA CONTADA").toUpperCase(), sz.x + 34, y + 26);
+  ctx.fillText(String(kicker || "SOB A VISEIRA").toUpperCase(), sz.x + 34, y + 26);
 
   // Right tag
   if (rightTag) {
@@ -254,12 +254,12 @@ export function drawEditorialFooter(ctx, sourceText, t, duration) {
   ctx.fillStyle = BRAND.colors.textMuted;
   ctx.textBaseline = "top";
   ctx.textAlign = "left";
-  ctx.fillText(String(sourceText || "FÓRMULA CONTADA · ARQUIVO"), sz.x, barY + 14);
+  ctx.fillText(String(sourceText || "SOB A VISEIRA · ARQUIVO"), sz.x, barY + 14);
 
   // Brand signature right
   ctx.textAlign = "right";
   ctx.fillStyle = BRAND.colors.textPrimaryWhite;
-  ctx.fillText("FÓRMULA CONTADA", sz.right, barY + 14);
+  ctx.fillText("SOB A VISEIRA", sz.right, barY + 14);
   ctx.restore();
 }
 

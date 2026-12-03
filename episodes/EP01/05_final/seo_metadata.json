@@ -1,6 +1,6 @@
 {
   "episode_id": "EP01",
-  "channel_name": "Fórmula Contada",
+  "channel_name": "Sob a Viseira",
   "primary_language": "pt-BR",
   "dub_ready_languages": [
     "en-US"
@@ -296,7 +296,7 @@
     ]
   },
   "description": {
-    "pt_br": "Quanto custa demitir na Fórmula 1? Somando as rescisões de Christian Horner (£76,027M no UK Companies House), Sergio Pérez e Daniel Ricciardo, a conta ultrapassa R$ 600 milhões — sem colocar uma única peça nova na pista.\n\nNeste documentário do Fórmula Contada, cruzamos balanços financeiros oficiais, a classificação real do Mundial de Construtores 2024 (Jolpica-F1) e a telemetria do GP do México 2024 (OpenF1) para revelar o custo oculto das demissões na F1.\n\nCapítulos:\n00:00 A Conta de R$ 600 Milhões\n00:44 02_horner_76m\n03:06 03_perez_collapse\n04:36 04_telemetry_proof\n06:54 05_ricciardo_mclaren\n08:33 06_irony_climax\n\nFontes: UK Companies House, OpenF1 API, Jolpica-F1 API, Wikimedia Commons (CC).\n#Formula1 #F1 #BastidoresF1 #FormulaContada #RedBullRacing",
+    "pt_br": "Quanto custa demitir na Fórmula 1? Somando as rescisões de Christian Horner (£76,027M no UK Companies House), Sergio Pérez e Daniel Ricciardo, a conta ultrapassa R$ 600 milhões — sem colocar uma única peça nova na pista.\n\nNeste documentário do Sob a Viseira, cruzamos balanços financeiros oficiais, a classificação real do Mundial de Construtores 2024 (Jolpica-F1) e a telemetria do GP do México 2024 (OpenF1) para revelar o custo oculto das demissões na F1.\n\nCapítulos:\n00:00 A Conta de R$ 600 Milhões\n00:44 02_horner_76m\n03:06 03_perez_collapse\n04:36 04_telemetry_proof\n06:54 05_ricciardo_mclaren\n08:33 06_irony_climax\n\nFontes: UK Companies House, OpenF1 API, Jolpica-F1 API, Wikimedia Commons (CC).\n#Formula1 #F1 #BastidoresF1 #FormulaContada #RedBullRacing",
     "en_dub": "How much does getting fired in Formula 1 actually cost? Adding the buyouts of Christian Horner (£76.027M in UK Companies House), Sergio Pérez, and Daniel Ricciardo, the bill tops $120 million without bolting a single new part onto a car.\n\nChapters:\n00:00 The $120M Firing Bill\n00:44 02_horner_76m\n03:06 03_perez_collapse\n04:36 04_telemetry_proof\n06:54 05_ricciardo_mclaren\n08:33 06_irony_climax\n\nSources: UK Companies House, OpenF1 API, Jolpica-F1 API, Wikimedia Commons (CC).\n#Formula1 #F1 #RedBullRacing #McLaren"
   },
   "tags": {

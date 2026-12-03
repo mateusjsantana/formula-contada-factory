@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://formula-contada.local/schemas/audio_manifest.schema.json",
+  "$id": "https://sob-a-viseira.local/schemas/audio_manifest.schema.json",
   "title": "Episode Audio Manifest",
   "description": "Audio stems, BGM beds, timed SFX events, deadair.py trim stats, and loudness targets (M4 -> M5, M6).",
   "type": "object",

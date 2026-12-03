@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada — M5 Chunked Rendering & QA Screenshot Pipeline
+Sob a Viseira — M5 Chunked Rendering & QA Screenshot Pipeline
 Renders all scenes from scene_plan.json synced to exact post-trim durations from timestamps.json:
   - hyperframes -> templates/hyperframes/render_block.mjs (Canvas 2D)
   - remotion    -> templates/remotion (ChartRace, TelemetriaFastF1)
@@ -110,9 +110,9 @@ def adapt_hyperframes_props(block: str, raw_props: dict[str, Any], scene: dict[s
             "chapter_label": f"CAPÍTULO {num_str}",
             "title": p.get("chapter_title") or p.get("title") or scene["visual_summary"],
             "subtitle": p.get("chapter_subtitle") or p.get("subtitle") or "",
-            "kicker": "FÓRMULA CONTADA • INVESTIGAÇÃO F1",
+            "kicker": "SOB A VISEIRA • INVESTIGAÇÃO F1",
             "right_tag": "DOSSIÊ FINANCEIRO",
-            "source": "FÓRMULA CONTADA • EP01",
+            "source": "SOB A VISEIRA • EP01",
             "accent_color": p.get("accent_color", "#E10600"),
         }
 
@@ -130,7 +130,7 @@ def adapt_hyperframes_props(block: str, raw_props: dict[str, Any], scene: dict[s
         ]
         return {
             "kicker": eyebrow,
-            "right_tag": "FÓRMULA CONTADA",
+            "right_tag": "SOB A VISEIRA",
             "title": headline,
             "target_value": val,
             "currency_prefix": prefix,
@@ -153,7 +153,7 @@ def adapt_hyperframes_props(block: str, raw_props: dict[str, Any], scene: dict[s
         if len(raw_cap) > 54:
             raw_cap = raw_cap[:51].rstrip() + "..."
         return {
-            "kicker": "FÓRMULA CONTADA • ARQUIVO EDITORIAL",
+            "kicker": "SOB A VISEIRA • ARQUIVO EDITORIAL",
             "right_tag": "100% FOM-FREE",
             "headline": p.get("title") or p.get("headline") or "",
             "caption": raw_cap,
@@ -176,7 +176,7 @@ def adapt_hyperframes_props(block: str, raw_props: dict[str, Any], scene: dict[s
         if len(first_sent) > 130:
             first_sent = first_sent[:127].rstrip() + "..."
         return {
-            "kicker": "REGISTRO DOCUMENTAL • FÓRMULA CONTADA",
+            "kicker": "REGISTRO DOCUMENTAL • SOB A VISEIRA",
             "right_tag": "ARQUIVO F1",
             "publication": src[:44],
             "date_label": p.get("date_label") or "2024–2026",
@@ -201,14 +201,14 @@ def adapt_hyperframes_props(block: str, raw_props: dict[str, Any], scene: dict[s
                 label = loc if isinstance(loc, str) else loc.get("name", str(loc))
                 points.append({"x": cx, "y": cy, "label": label, "highlight": idx == 0})
         return {
-            "kicker": "MAPA ESTRATÉGICO • FÓRMULA CONTADA",
+            "kicker": "MAPA ESTRATÉGICO • SOB A VISEIRA",
             "right_tag": "DADOS REAIS",
             "title": p.get("title") or "MAPA DA TEMPORADA",
             "subtitle": p.get("subtitle") or "",
             "callout_metric": p.get("delta") or p.get("callout_metric") or "F1 2024",
             "mode": mode,
             "points": points or [],
-            "source": "OpenF1 / Jolpica-F1 • Fórmula Contada",
+            "source": "OpenF1 / Jolpica-F1 • Sob a Viseira",
         }
 
     if block == "timeline":
@@ -217,18 +217,18 @@ def adapt_hyperframes_props(block: str, raw_props: dict[str, Any], scene: dict[s
         for ev in raw_events:
             if isinstance(ev, dict):
                 lbl = ev.get("title") or ev.get("label") or ev.get("event") or ""
-                det = ev.get("detail") or ev.get("description") or f"Marco registrado no dossiê Fórmula Contada ({ev.get('date', '')})."
+                det = ev.get("detail") or ev.get("description") or f"Marco registrado no dossiê Sob a Viseira ({ev.get('date', '')})."
                 norm_events.append({
                     "date": str(ev.get("date", "")),
                     "title": str(lbl),
                     "detail": str(det),
                 })
         return {
-            "kicker": "LINHA DO TEMPO • FÓRMULA CONTADA",
+            "kicker": "LINHA DO TEMPO • SOB A VISEIRA",
             "right_tag": "CRONOLOGIA",
             "title": p.get("title") or "CRONOLOGIA",
             "events": norm_events,
-            "source": "Fórmula Contada • Dossiê EP01",
+            "source": "Sob a Viseira • Dossiê EP01",
         }
 
     return p
@@ -443,7 +443,7 @@ def render_kenburns_scene(scene: dict[str, Any], dur: float, out_mp4: Path) -> N
             f"drawtext=fontfile={font_path}:text='{esc}':fontcolor=#F4F5F7:fontsize=38:x=124:y=908"
         )
     vf_parts.append(
-        f"drawtext=fontfile={font_path}:text='FÓRMULA CONTADA':fontcolor=#D4AF37:fontsize=26:x=1540:y=56"
+        f"drawtext=fontfile={font_path}:text='SOB A VISEIRA':fontcolor=#D4AF37:fontsize=26:x=1540:y=56"
     )
     vf_parts.append("format=yuv420p")
 

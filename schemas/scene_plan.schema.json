@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://formula-contada.local/schemas/scene_plan.schema.json",
+  "$id": "https://sob-a-viseira.local/schemas/scene_plan.schema.json",
   "title": "Episode Scene Plan",
   "description": "Chunked 10-20s scene direction plan contract for f1-channel-factory (M2 -> M4, M5, M6).",
   "type": "object",

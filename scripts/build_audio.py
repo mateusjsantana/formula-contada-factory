@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada — M4 Audio Pipeline
+Sob a Viseira — M4 Audio Pipeline
 Generates per-scene PT-BR narration via edge-tts (with WordBoundary timestamps),
 trims dead air, runs deadair.py audit, synthesizes copyright-free procedural BGM & SFX,
 and outputs voice_raw.wav, voice_clean.wav, timestamps.json, subtitles.srt, and audio_manifest.json.

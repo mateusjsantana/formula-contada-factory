@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada v2 — Documentary Visual Engine (Otto Histórias / Vox Style)
+Sob a Viseira v2 — Documentary Visual Engine (Otto Histórias / Vox Style)
 Replaces slow corporate slide-deck blocks with ~140 fast-cut documentary shots (3.5-5s each):
   - fullbleed      (~62%): Full-screen real CC photography with smooth Ken Burns & optional minimalist label
   - archival_frame (~16%): Blurred dark photo backdrop + crisp white-bordered archival frame floating in center
@@ -432,7 +432,7 @@ def build_storyboard(
                     "portrait_photo": str(pick(portrait_cat)),
                     "quote_text": first_sent,
                     "highlight_phrase": kw,
-                    "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA" if "horner" in cats else "DADOS OFICIAIS F1 • FÓRMULA CONTADA",
+                    "attribution": "UK COMPANIES HOUSE • SOB A VISEIRA" if "horner" in cats else "DADOS OFICIAIS F1 • SOB A VISEIRA",
                     "motion": "gentle_push",
                 })
             elif sub_i == 1 and ("ver_285" in sid or "vs_norris" in sid or "three_exits" in sid):

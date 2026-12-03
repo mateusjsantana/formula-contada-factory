@@ -1,6 +1,6 @@
-# sfx-bgm-rules.md — Fórmula Contada Audio Mixing, Ducking & Loudness Rules
+# sfx-bgm-rules.md — Sob a Viseira Audio Mixing, Ducking & Loudness Rules
 
-> **Scope:** Authoritative audio engineering specification for all `Fórmula Contada` episodes (`16:9` Master and `9:16` Shorts).  
+> **Scope:** Authoritative audio engineering specification for all `Sob a Viseira` episodes (`16:9` Master and `9:16` Shorts).  
 > **Reference Contracts:** `brand/style-guide.json` (`audio_defaults`), `schemas/audio_manifest.schema.json`.
 
 ---

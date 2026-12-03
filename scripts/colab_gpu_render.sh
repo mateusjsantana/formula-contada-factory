@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fórmula Contada — Google Colab GPU Offload Runner (T4 / L4)
+# Sob a Viseira — Google Colab GPU Offload Runner (T4 / L4)
 # Usage: ./scripts/colab_gpu_render.sh [EP01] [T4|L4]
 # Automatically stops the Colab GPU session on exit so compute units are never wasted.
 
@@ -29,12 +29,12 @@ echo "[COLAB-GPU] Syncing repo and running GPU pipeline for ${EPISODE}..."
 ssh -o ProxyCommand="$COLAB_BIN ssh --proxy-mode -s $SESSION -i $HOME/.ssh/id_ed25519.pub" \
     -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
     root@colab "set -e
-      if [ ! -d /content/formula-contada-factory ]; then
-        git clone --depth 1 https://github.com/mateusjsantana/formula-contada-factory.git /content/formula-contada-factory
+      if [ ! -d /content/sob-a-viseira-factory ]; then
+        git clone --depth 1 https://github.com/mateusjsantana/sob-a-viseira-factory.git /content/sob-a-viseira-factory
       else
-        cd /content/formula-contada-factory && git pull --ff-only
+        cd /content/sob-a-viseira-factory && git pull --ff-only
       fi
-      cd /content/formula-contada-factory
+      cd /content/sob-a-viseira-factory
       pip install -q opencv-python-headless pillow numpy faster-whisper
       echo '[COLAB-GPU] Environment ready for ${EPISODE}!'
     "

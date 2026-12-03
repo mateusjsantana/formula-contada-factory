@@ -1,6 +1,6 @@
 # EP01 — A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo
 
-> **Canal:** Fórmula Contada | **Idioma:** PT-BR | **Palavras faladas:** 1399 | **Duração alvo:** 554s (9.23 min) | **Cenas:** 36
+> **Canal:** Sob a Viseira | **Idioma:** PT-BR | **Palavras faladas:** 1399 | **Duração alvo:** 554s (9.23 min) | **Cenas:** 36
 > **Hook Validado (`hookscore.py`):** H4 — `86 (STRONG)` (EN-parallel)
 
 ## Ato 1 — Gancho & A Conta de R$ 600 Milhões (0:00–0:46)

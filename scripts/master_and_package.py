@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada — M6 Mastering, 3x Vertical Shorts (9:16), Direction Table & SEO Metadata
+Sob a Viseira — M6 Mastering, 3x Vertical Shorts (9:16), Direction Table & SEO Metadata
 1. Concatenates all 36 rendered 16:9 chunks (1920x1080, 30fps CFR).
 2. Builds continuous BGM bed + sample-accurate SFX bus, applies FFmpeg sidechain ducking
    so BGM ducks automatically under narration, and loudnorm-masters to -14 LUFS / -1.5 dBTP.
@@ -163,7 +163,7 @@ def render_short(
         "media_metric": short_spec["media_metric"],
         "media_headline": short_spec["media_headline"],
         "media_sublabel": short_spec["media_sublabel"],
-        "watermark": "@FormulaContada",
+        "watermark": "@SobAViseira",
         "caption_font_px": 60,
         "caption_window_words": 4,
         "duration_sec": dur,
@@ -221,10 +221,10 @@ def build_direction_table(
     out_md: Path,
 ) -> None:
     lines = [
-        "# Tabela de Direção — EP01 (Fórmula Contada)",
+        "# Tabela de Direção — EP01 (Sob a Viseira)",
         "",
         "**Episódio:** A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo  ",
-        "**Canal:** Fórmula Contada  ",
+        "**Canal:** Sob a Viseira  ",
         "**Formato:** 1920x1080 • 30fps CFR • -14 LUFS • 100% FOM-Free",
         "",
         "| # | Tempo | Capítulo | Palavra-chave de Corte | A/B-Roll | Motor / Template | O que aparece na tela | SFX / BGM |",
@@ -328,7 +328,7 @@ def main() -> int:
             "accent_badge": "UK COMPANIES HOUSE",
             "media_metric": "£76,027M",
             "media_headline": "Horner, Pérez e Ricciardo: US$ 120M+ sem uma peça nova na pista",
-            "media_sublabel": "FÓRMULA CONTADA • BASTIDORES F1",
+            "media_sublabel": "SOB A VISEIRA • BASTIDORES F1",
             "hashtags": ["#f1", "#formula1", "#redbullracing", "#bastidoresf1", "#shorts"],
             "file_path": f"episodes/{episode_id}/05_final/{episode_id}_short_01_horner_600m.mp4",
         },
@@ -344,7 +344,7 @@ def main() -> int:
             "accent_badge": "TELEMETRIA OPENF1",
             "media_metric": "+1,440s",
             "media_headline": "Verstappen vs. Pérez no GP do México 2024: onde o tempo sumiu",
-            "media_sublabel": "FÓRMULA CONTADA • DADOS REAIS",
+            "media_sublabel": "SOB A VISEIRA • DADOS REAIS",
             "hashtags": ["#f1", "#telemetria", "#verstappen", "#sergioperez", "#shorts"],
             "file_path": f"episodes/{episode_id}/05_final/{episode_id}_short_02_perez_telemetria.mp4",
         },
@@ -360,7 +360,7 @@ def main() -> int:
             "accent_badge": "CONTRATO F1",
             "media_metric": "US$ 18M",
             "media_headline": "O acordo que abriu espaço para Piastri e deu o título de 2024 à McLaren",
-            "media_sublabel": "FÓRMULA CONTADA • HISTÓRIAS F1",
+            "media_sublabel": "SOB A VISEIRA • HISTÓRIAS F1",
             "hashtags": ["#f1", "#mclaren", "#ricciardo", "#piastri", "#shorts"],
             "file_path": f"episodes/{episode_id}/05_final/{episode_id}_short_03_ricciardo_mclaren.mp4",
         },
@@ -426,7 +426,7 @@ def main() -> int:
 
     seo_payload = {
         "episode_id": episode_id,
-        "channel_name": "Fórmula Contada",
+        "channel_name": "Sob a Viseira",
         "primary_language": "pt-BR",
         "dub_ready_languages": ["en-US"],
         "titles": {
@@ -440,7 +440,7 @@ def main() -> int:
                 "Quanto custa demitir na Fórmula 1? Somando as rescisões de Christian Horner (£76,027M "
                 "no UK Companies House), Sergio Pérez e Daniel Ricciardo, a conta ultrapassa R$ 600 milhões "
                 "— sem colocar uma única peça nova na pista.\n\n"
-                "Neste documentário do Fórmula Contada, cruzamos balanços financeiros oficiais, "
+                "Neste documentário do Sob a Viseira, cruzamos balanços financeiros oficiais, "
                 "a classificação real do Mundial de Construtores 2024 (Jolpica-F1) e a telemetria "
                 "do GP do México 2024 (OpenF1) para revelar o custo oculto das demissões na F1.\n\n"
                 f"Capítulos:\n{chapters_desc_pt}\n\n"

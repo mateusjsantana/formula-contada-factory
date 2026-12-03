@@ -1,0 +1,103 @@
+{
+  "ferruccio": [
+    {
+      "file": "ferruccio_1.jpg",
+      "title": "File:1963 Lamborghini 350 GTV Ferruccio e Canestrini.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/1963_Lamborghini_350_GTV_Ferruccio_e_Canestrini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 737,
+      "h": 669,
+      "lic": "Public domain",
+      "artist": "Unknown photographer"
+    },
+    {
+      "file": "ferruccio_2.jpg",
+      "title": "File:1968ish Bertone Lamborghini.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/1968ish_Bertone_Lamborghini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 983,
+      "h": 725,
+      "lic": "Public domain",
+      "artist": "Unknown photographer"
+    }
+  ],
+  "enzo": [],
+  "tractor": [
+    {
+      "file": "tractor_1.jpg",
+      "title": "File:2022 Lamborghini Trattori Cross 60 R.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2022_Lamborghini_Trattori_Cross_60_R.jpg/1920px-2022_Lamborghini_Trattori_Cross_60_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 4608,
+      "h": 3456,
+      "lic": "CC BY-SA 4.0",
+      "artist": "Chanokchon"
+    },
+    {
+      "file": "tractor_2.jpg",
+      "title": "File:2022 Lamborghini Trattori Rekord 80.4e.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2022_Lamborghini_Trattori_Rekord_80.4e.jpg/1920px-2022_Lamborghini_Trattori_Rekord_80.4e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 4608,
+      "h": 3456,
+      "lic": "CC BY-SA 4.0",
+      "artist": "Chanokchon"
+    }
+  ],
+  "ferrari_250": [
+    {
+      "file": "ferrari_250_1.jpg",
+      "title": "File:Ferrari-250-GT-Berlinetta-1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ferrari-250-GT-Berlinetta-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 1726,
+      "h": 943,
+      "lic": "CC BY-SA 3.0",
+      "artist": "Unknown"
+    },
+    {
+      "file": "ferrari_250_2.jpg",
+      "title": "File:Ferrari 250 GT 2+2 Classic-Gala 2025 DSC 0846.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ferrari_250_GT_2%2B2_Classic-Gala_2025_DSC_0846.jpg/1920px-Ferrari_250_GT_2%2B2_Classic-Gala_2025_DSC_0846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 5142,
+      "h": 3538,
+      "lic": "CC BY-SA 4.0",
+      "artist": "Alexander Migl"
+    }
+  ],
+  "lambo_350": [
+    {
+      "file": "lambo_350_1.jpg",
+      "title": "File:1965 Lamborghini 350 GT.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1965_Lamborghini_350_GT.jpg/1920px-1965_Lamborghini_350_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 2501,
+      "h": 1345,
+      "lic": "CC BY-SA 4.0",
+      "artist": "MrWalkr"
+    },
+    {
+      "file": "lambo_350_2.jpg",
+      "title": "File:1965 Lamborghini 350 GT HCC24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1965_Lamborghini_350_GT_HCC24.jpg/1920px-1965_Lamborghini_350_GT_HCC24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 4476,
+      "h": 2518,
+      "lic": "CC BY-SA 4.0",
+      "artist": "MrWalkr"
+    }
+  ],
+  "miura": [
+    {
+      "file": "miura_1.jpg",
+      "title": "File:12-01-03-autostadtl-by-RalfR-32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/12-01-03-autostadtl-by-RalfR-32.jpg/1920px-12-01-03-autostadtl-by-RalfR-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 4288,
+      "h": 2848,
+      "lic": "FAL",
+      "artist": "Ralf Roletschek (talk) - Wissensmanagement mit Wikis"
+    },
+    {
+      "file": "miura_2.jpg",
+      "title": "File:1967 Lamborghini Miura P400.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/1967_Lamborghini_Miura_P400.jpg/1920px-1967_Lamborghini_Miura_P400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 15900,
+      "h": 8998,
+      "lic": "CC BY-SA 4.0",
+      "artist": "Calreyn88"
+    }
+  ]
+}

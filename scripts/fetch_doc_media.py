@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada v2 — Documentary Photo Curator (Wikimedia Commons CC/Public Domain)
+Sob a Viseira v2 — Documentary Photo Curator (Wikimedia Commons CC/Public Domain)
 Fetches 70+ high-resolution, 100% FOM-free editorial photos across all subjects in EP01
 so the video has ~145 fast visual cuts (3-5s per shot) like Otto Histórias / Vox.
 """
@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "episodes" / "EP01" / "02_script" / "doc_media"
-HEADERS = {"User-Agent": "FormulaContadaDocFactory/2.0 (https://github.com/mateusjsantana/formula-contada-factory)"}
+HEADERS = {"User-Agent": "FormulaContadaDocFactory/2.0 (https://github.com/mateusjsantana/sob-a-viseira-factory)"}
 
 # Categorized search queries covering every chapter and beat of EP01
 CATEGORIES: dict[str, list[str]] = {

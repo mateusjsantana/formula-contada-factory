@@ -62,7 +62,7 @@
           "fom_free": true,
           "path": "episodes/EP01/01_package/EP01_thumbnail.png",
           "source_url": "local://episodes/EP01/01_package/EP01_thumbnail.png",
-          "attribution": "Original Fórmula Contada composite incorporating CC-licensed Wikimedia Commons photos (Ben Sutherland CC BY 2.0, Marc Alvarado CC BY-SA 2.0, DaHuzyBru CC BY-SA 4.0, Steffen Prößdorf CC BY-SA 4.0)"
+          "attribution": "Original Sob a Viseira composite incorporating CC-licensed Wikimedia Commons photos (Ben Sutherland CC BY 2.0, Marc Alvarado CC BY-SA 2.0, DaHuzyBru CC BY-SA 4.0, Steffen Prößdorf CC BY-SA 4.0)"
         }
       ]
     },
@@ -151,7 +151,7 @@
           "US$ 135M",
           "RESCISÕES"
         ],
-        "date_label": "INVESTIGAÇÃO FÓRMULA CONTADA"
+        "date_label": "INVESTIGAÇÃO SOB A VISEIRA"
       },
       "lower_third": {
         "enabled": false,
@@ -1939,7 +1939,7 @@
       },
       "lower_third": {
         "enabled": true,
-        "title": "DEBATE FÓRMULA CONTADA",
+        "title": "DEBATE SOB A VISEIRA",
         "subtitle": "A) Romper o contrato na hora  |  B) Segurar até o fim",
         "start_offset_sec": 1.5,
         "duration_sec": 6.0

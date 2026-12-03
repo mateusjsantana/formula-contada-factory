@@ -1,4 +1,4 @@
-# Fórmula Contada — F1 Documentary Video Factory
+# Sob a Viseira — F1 Documentary Video Factory
 
 Fábrica automatizada e reutilizável para produção de documentários investigativos de Fórmula 1 em alta retenção (**100% FOM-Free** — zero clipes de transmissão oficial), combinando **HyperFrames (Canvas 2D)**, **Remotion (React/TS)**, **FFmpeg**, **edge-tts**, **OpenF1 + Jolpica-F1** e o workflow do `youtube-agent-skill`.
 
@@ -47,4 +47,4 @@ Fábrica automatizada e reutilizável para produção de documentários investig
 ## Episódio Piloto (EP01)
 
 - **Título:** *A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo*
-- **Master 16:9 + 3 Shorts 9:16:** Publicados na pasta `Formula_Contada_Factory/EP01/` no Google Drive.
+- **Master 16:9 + 3 Shorts 9:16:** Publicados na pasta `Sob_a_Viseira/EP01/` no Google Drive.

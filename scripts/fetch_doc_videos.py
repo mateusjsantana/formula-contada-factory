@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada v3 — Real Video B-Roll Curator (Wikimedia Commons CC Video)
+Sob a Viseira v3 — Real Video B-Roll Curator (Wikimedia Commons CC Video)
 Downloads real moving video clips (F1 cars, pit lanes, Monaco, Silverstone, London,
 Red Bull, McLaren, motorsport action) so EP01 v3 mixes real moving video with smooth sub-pixel photos.
 """
@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "episodes" / "EP01" / "02_script" / "doc_videos"
-HEADERS = {"User-Agent": "FormulaContadaDocFactory/3.0 (https://github.com/mateusjsantana/formula-contada-factory)"}
+HEADERS = {"User-Agent": "FormulaContadaDocFactory/3.0 (https://github.com/mateusjsantana/sob-a-viseira-factory)"}
 
 QUERIES = [
     ("f1_track", "Formula One car racing"),

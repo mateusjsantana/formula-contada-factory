@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada v3 — Smooth Sub-Pixel + Real Video Documentary Engine
+Sob a Viseira v3 — Smooth Sub-Pixel + Real Video Documentary Engine
 Upgrades v2 with:
   1. 100% JITTER-FREE sub-pixel motion via OpenCV cv2.warpAffine(INTER_LINEAR) streamed to FFmpeg
      (completely eliminates FFmpeg zoompan integer-pixel rounding jitter!).
@@ -283,7 +283,7 @@ def build_v3_storyboard(
                     "portrait_photo": str(pick_photo(portrait_cat)),
                     "quote_text": first_sent,
                     "highlight_phrase": kw,
-                    "attribution": "UK COMPANIES HOUSE • FÓRMULA CONTADA" if "horner" in cats else "DADOS OFICIAIS F1 • FÓRMULA CONTADA",
+                    "attribution": "UK COMPANIES HOUSE • SOB A VISEIRA" if "horner" in cats else "DADOS OFICIAIS F1 • SOB A VISEIRA",
                     "motion": "gentle_push",
                 })
             elif sub_i == 1 and ("ver_285" in sid or "vs_norris" in sid or "three_exits" in sid):

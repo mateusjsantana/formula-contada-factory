@@ -1,8 +1,8 @@
 {
-  "name": "formula-contada-remotion",
+  "name": "sob-a-viseira-remotion",
   "version": "1.0.0",
   "private": true,
-  "description": "Data-driven Remotion templates for Fórmula Contada F1 Channel Factory",
+  "description": "Data-driven Remotion templates for Sob a Viseira F1 Channel Factory",
   "scripts": {
     "typecheck": "tsc --noEmit",
     "compositions": "remotion compositions",

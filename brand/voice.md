@@ -1,6 +1,6 @@
-# voice.md — Fórmula Contada
+# voice.md — Sob a Viseira
 
-> **Channel:** Fórmula Contada  
+> **Channel:** Sob a Viseira  
 > **Primary Language:** Português (PT-BR) — EN-dub-ready (`en-US` parallel scripts, isolated clean voice stem, externalized JSON text/SRT)  
 > **Outlier Benchmark:** `https://youtube.com/@ottohistorias_yt` (8–11 min surgical runtime, high-contrast financial/power storytelling, concrete numbers over empty gossip)  
 > **Narration Engine:** Cloud TTS (`edge-tts` `pt-BR-AntonioNeural`) or studio voiceover matching the exact cadence below  
@@ -130,7 +130,7 @@ I sound like an **investigative documentary narrator** with calm, journalistic a
   3. Specific numbers beat vague big claims.
   4. Show a concrete visual artifact inside 20 seconds.
   5. Never open with a self-intro, channel recap, or subscribe pitch.
-- Preferred hook formulas for Fórmula Contada: `the-statistic`, `contrarian-flip`, `someone-elses-result`, `the-mistake`.
+- Preferred hook formulas for Sob a Viseira: `the-statistic`, `contrarian-flip`, `someone-elses-result`, `the-mistake`.
 - Because upstream `youtube-agent-skill` scripts (`title.py`, `hookscore.py`, `swipe.py`) evaluate English/ASCII patterns, every episode maintains parallel PT-BR and EN reference text for titles, thumbnails, hooks, and scripts. This also keeps every episode **EN-dub-ready** via isolated clean voice stems and externalized JSON/SRT text.
 
 ---

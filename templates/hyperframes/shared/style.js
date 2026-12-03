@@ -2,7 +2,7 @@
 // Uses HyperFrames-bundled font families (Oswald, Inter, JetBrains Mono) with Linux fallbacks.
 
 export const BRAND = Object.freeze({
-  brandName: "Fórmula Contada",
+  brandName: "Sob a Viseira",
   width: 1920,
   height: 1080,
   fps: 30,

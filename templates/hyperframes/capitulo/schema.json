@@ -6,7 +6,7 @@
   "properties": {
     "kicker": {
       "type": "string",
-      "default": "FÓRMULA CONTADA · INVESTIGAÇÃO F1"
+      "default": "SOB A VISEIRA · INVESTIGAÇÃO F1"
     },
     "right_tag": {
       "type": "string",

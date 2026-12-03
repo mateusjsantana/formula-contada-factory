@@ -1,4 +1,4 @@
-# Fórmula Contada — HyperFrames Editorial Blocks
+# Sob a Viseira — HyperFrames Editorial Blocks
 
 Reusable Canvas-2D HyperFrames (`hyperframes@0.10.7`) motion graphics blocks built strictly to `brand/style-guide.json`:
 - **Palette**: `#0B0D10` (carbon), `#E10600` (F1 red), `#F4F5F7` (primary white), `#D4AF37` (financial gold), `#14181F` (elevated surface), `#A8B0BC` (muted text), `#262C36` (subtle border)

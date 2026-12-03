@@ -1,6 +1,6 @@
 # EP01 — The $120M Cost of Getting Fired in F1 (EN-Dub Reference)
 
-> **Channel:** Fórmula Contada | **Language:** EN-US (Dub-Ready Parallel) | **Spoken words:** 1208 | **Target duration:** 554s (9.23 min) | **Scenes:** 36
+> **Channel:** Sob a Viseira | **Language:** EN-US (Dub-Ready Parallel) | **Spoken words:** 1208 | **Target duration:** 554s (9.23 min) | **Scenes:** 36
 > **Validated Hook (`hookscore.py`):** H4 — `86 (STRONG)`
 
 ## Act 1 — Hook & The $120M Severance Bill (0:00–0:46)

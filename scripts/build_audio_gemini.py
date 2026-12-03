@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fórmula Contada v3 — Gemini 2.5 Flash TTS Audio Pipeline (Voice: Algenib)
+Sob a Viseira v3 — Gemini 2.5 Flash TTS Audio Pipeline (Voice: Algenib)
 Synthesizes all 36 scenes of EP01 with natural documentary narration via Gemini TTS,
 trims silence, updates post-trim scene_timings, mixes procedural BGM + SFX with
 FFmpeg sidechain ducking, and loudnorm-masters to -14 LUFS / -1.5 dBTP.

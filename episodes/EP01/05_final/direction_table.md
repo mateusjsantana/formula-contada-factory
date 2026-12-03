@@ -1,7 +1,7 @@
-# Tabela de Direção — EP01 (Fórmula Contada)
+# Tabela de Direção — EP01 (Sob a Viseira)
 
 **Episódio:** A Demissão de R$ 600M na F1: Horner, Pérez e Ricciardo  
-**Canal:** Fórmula Contada  
+**Canal:** Sob a Viseira  
 **Formato:** 1920x1080 • 30fps CFR • -14 LUFS • 100% FOM-Free
 
 | # | Tempo | Capítulo | Palavra-chave de Corte | A/B-Roll | Motor / Template | O que aparece na tela | SFX / BGM |

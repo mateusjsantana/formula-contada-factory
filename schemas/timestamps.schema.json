@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://formula-contada.local/schemas/timestamps.schema.json",
+  "$id": "https://sob-a-viseira.local/schemas/timestamps.schema.json",
   "title": "Post-Trim Word & Scene Timestamps",
   "description": "Strict post-deadair.py-trim word-level and scene-level timing contract (M4 -> M5, M6).",
   "type": "object",

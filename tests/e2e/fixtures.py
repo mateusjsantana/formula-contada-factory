@@ -182,7 +182,7 @@ def build_valid_factory(root: Path) -> Path:
     # 2. Brand foundation
     _write_text(
         root / "brand" / "voice.md",
-        "# Fórmula Contada — Identidade Narrativa\n\n"
+        "# Sob a Viseira — Identidade Narrativa\n\n"
         "Canal documental investigativo de Fórmula 1 focado em engenharia de outliers, "
         "bastidores bilionários, contratos, telemetria real e decisões estratégicas.\n"
         "Ritmo de cortes rápido (10–20s por cena), ganchos baseados em números concretos "
@@ -194,7 +194,7 @@ def build_valid_factory(root: Path) -> Path:
     _write_json(
         root / "brand" / "style-guide.json",
         {
-            "channel": "Fórmula Contada",
+            "channel": "Sob a Viseira",
             "colors": {
                 "background_carbon": "#0B0D10",
                 "accent_f1_red": "#E10600",
@@ -685,7 +685,7 @@ def build_valid_factory(root: Path) -> Path:
                 "template_props": {"headline": f"Cena {idx:02d}"},
                 "lower_third": {
                     "enabled": idx % 3 == 0,
-                    "title": "Fórmula Contada",
+                    "title": "Sob a Viseira",
                     "subtitle": chap,
                     "start_offset_sec": 1.0,
                     "duration_sec": 4.0,
@@ -766,7 +766,7 @@ def build_valid_factory(root: Path) -> Path:
     )
     _write_text(
         qa_dir / "qa_review.md",
-        "# Revisão Visual QA — EP01 (Fórmula Contada)\n\n"
+        "# Revisão Visual QA — EP01 (Sob a Viseira)\n\n"
         "Todos os 33 chunks (10–20s cada, 1920x1080 30fps CFR) foram inspecionados nos "
         "keyframes start, mid e end. Zero frames em branco ou sólidos detectados; "
         "tipografia e lower thirds respeitam a safe zone 1920x1080 (margem 96x54px) e "
@@ -826,12 +826,12 @@ def build_valid_factory(root: Path) -> Path:
         {
             "title": "A Demissão de R$ 600 Milhões na F1: O Preço Real de Demitir Horner, Pérez e Ricciardo",
             "description": "Documentário investigativo com zero transmissão oficial da FOM e telemetria real.",
-            "tags": ["Formula 1", "F1", "Red Bull", "Christian Horner", "Sergio Perez", "Fórmula Contada"],
+            "tags": ["Formula 1", "F1", "Red Bull", "Christian Horner", "Sergio Perez", "Sob a Viseira"],
         },
     )
     _write_text(
         final_dir / "seo_metadata.md",
-        "# SEO Metadata — EP01 (Fórmula Contada)\n\n"
+        "# SEO Metadata — EP01 (Sob a Viseira)\n\n"
         "- Título PT-BR: A Demissão de R$ 600 Milhões na F1: O Preço Real de Demitir Horner, Pérez e Ricciardo\n"
         "- Descrição, tags e capítulos otimizados para descoberta orgânica em PT-BR e dublagem EN.\n",
     )
@@ -843,7 +843,7 @@ def build_valid_factory(root: Path) -> Path:
 
     _write_text(
         final_dir / "delivery_summary.md",
-        "# Resumo de Entrega — EP01 (Fórmula Contada)\n\n"
+        "# Resumo de Entrega — EP01 (Sob a Viseira)\n\n"
         "- Master 16:9 1080p 30fps CFR (495s, -14.0 LUFS, True Peak <= -1.0 dBTP, sidechain ducking verificado).\n"
         "- 3 Shorts verticais 9:16 1080x1920 (35s cada, -14.0 LUFS, legendas cinéticas).\n"
         "- Tabela de direção (.md/.csv), capítulos YouTube (chapters.txt), legendas PT-BR (ep01_ptbr.srt), "

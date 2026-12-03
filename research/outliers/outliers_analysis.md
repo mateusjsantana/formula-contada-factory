@@ -1,4 +1,4 @@
-# Outlier Research Analysis — Fórmula Contada (EP01 Topic Selection)
+# Outlier Research Analysis — Sob a Viseira (EP01 Topic Selection)
 
 > **Data Collection Method:** Live metadata extraction via `yt-dlp --flat-playlist -J` across 3 benchmark motorsport/F1 channels (`65` valid videos after filtering entries with `view_count: None`), analyzed with `youtube-agent-skill/skills/yt-viral/swipe.py --min 1.5 --json` on both raw (`collected.json`) and EN-normalized (`collected_en.json`) datasets.  
 > **Raw Data:** [collected.json](file:///home/antigravity/f1-channel-factory/research/outliers/collected.json) | [collected_en.json](file:///home/antigravity/f1-channel-factory/research/outliers/collected_en.json) | [swipe_report.json](file:///home/antigravity/f1-channel-factory/research/outliers/swipe_report.json)

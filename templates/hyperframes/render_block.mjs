@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Fórmula Contada — HyperFrames Block Render CLI
+ * Sob a Viseira — HyperFrames Block Render CLI
  *
  * Usage:
  *   node render_block.mjs \

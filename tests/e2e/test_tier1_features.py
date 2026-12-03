@@ -167,7 +167,7 @@ class TestTier1Features(unittest.TestCase):
         low = content.lower()
         self.assertTrue(
             "apex insider" in low or "f1" in low or "fórmula 1" in low,
-            "brand/voice.md must reference Fórmula Contada or F1 documentary identity",
+            "brand/voice.md must reference Sob a Viseira or F1 documentary identity",
         )
 
     def test_t1_f03_02_style_guide_exact_tokens(self) -> None:
