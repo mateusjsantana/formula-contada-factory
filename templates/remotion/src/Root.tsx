@@ -14,6 +14,7 @@ import { LowerThird } from './compositions/LowerThird';
 import { Shorts9x16 } from './compositions/Shorts9x16';
 import { EditorialCollage } from './compositions/EditorialCollage';
 import { HookEP01_16x9 } from './compositions/HookEP01_16x9';
+import { NoirDiorama9x16 } from './compositions/NoirDiorama9x16';
 
 const DEFAULT_TELEMETRIA_PROPS: TelemetriaFastF1Props = {
   title: 'VERSTAPPEN vs PÉREZ • TELEMETRIA',
@@ -231,6 +232,14 @@ export const RemotionRoot: React.FC = () => {
         fps={VIDEO_FPS}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="NoirDiorama-9x16"
+        component={NoirDiorama9x16}
+        durationInFrames={984}
+        fps={VIDEO_FPS}
+        width={1080}
+        height={1920}
       />
     </>
   );

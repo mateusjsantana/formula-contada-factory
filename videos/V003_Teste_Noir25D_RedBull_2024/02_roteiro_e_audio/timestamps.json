@@ -1,0 +1,39 @@
+{
+  "segments": [
+    {
+      "start_s": 0.0,
+      "end_s": 5.2,
+      "text": "Em 2024, Christian Horner tinha o carro mais dominante da Fórmula 1,"
+    },
+    {
+      "start_s": 5.2,
+      "end_s": 10.0,
+      "text": "mas renovou com Sergio Perez no pior momento da carreira dele."
+    },
+    {
+      "start_s": 10.0,
+      "end_s": 14.8,
+      "text": "O resultado: 285 pontos atrás de Verstappen."
+    },
+    {
+      "start_s": 14.8,
+      "end_s": 18.9,
+      "text": "Horner bancou a aposta, Perez não entregou,"
+    },
+    {
+      "start_s": 18.9,
+      "end_s": 21.6,
+      "text": "e nos bastidores, o time rachou."
+    },
+    {
+      "start_s": 21.6,
+      "end_s": 26.9,
+      "text": "A Red Bull despencou para terceiro nos construtores e perdeu o título para a McLaren."
+    },
+    {
+      "start_s": 26.9,
+      "end_s": 32.4,
+      "text": "Uma única assinatura que custou milhões e abriu a maior crise de Milton Keynes."
+    }
+  ]
+}
