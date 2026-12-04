@@ -1,0 +1,66 @@
+{
+  "total_duration_s": 363.889,
+  "total_frames": 10917,
+  "blocks": [
+    {
+      "id": "b00_hook_turn",
+      "title": "Hook + A Virada",
+      "style": "C",
+      "start_s": 0.0,
+      "end_s": 32.98,
+      "duration_s": 32.98,
+      "start_frame": 0,
+      "end_frame": 989
+    },
+    {
+      "id": "b01_ato1_honda_buyout",
+      "title": "Ato 1 — O Colapso da Honda e a Compra por £1",
+      "style": "B",
+      "start_s": 33.43,
+      "end_s": 109.486,
+      "duration_s": 76.056,
+      "start_frame": 1003,
+      "end_frame": 3285
+    },
+    {
+      "id": "b02_ato2_double_diffuser",
+      "title": "Ato 2 — A Brecha de 2 Linhas: O Difusor Duplo",
+      "style": "B+A",
+      "start_s": 109.936,
+      "end_s": 175.745,
+      "duration_s": 65.809,
+      "start_frame": 3298,
+      "end_frame": 5272
+    },
+    {
+      "id": "b03_ato3_melbourne_fia",
+      "title": "Ato 3 — O Choque em Melbourne e a Guerra na FIA",
+      "style": "C",
+      "start_s": 176.195,
+      "end_s": 239.272,
+      "duration_s": 63.076,
+      "start_frame": 5286,
+      "end_frame": 7178
+    },
+    {
+      "id": "b04_ato4_barrichello_interlagos",
+      "title": "Ato 4 — A Virada Brasileira: Barrichello e Interlagos",
+      "style": "C",
+      "start_s": 239.722,
+      "end_s": 308.883,
+      "duration_s": 69.162,
+      "start_frame": 7192,
+      "end_frame": 9267
+    },
+    {
+      "id": "b05_ato5_payoff",
+      "title": "Ato 5 — De £1 a £110 Milhões: O Império",
+      "style": "B+A",
+      "start_s": 309.333,
+      "end_s": 363.889,
+      "duration_s": 54.556,
+      "start_frame": 9280,
+      "end_frame": 10917
+    }
+  ]
+}
