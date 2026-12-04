@@ -22,35 +22,46 @@ A maioria dos canais de Fórmula 1 comenta o que já aconteceu na transmissão d
 
 ---
 
-## 3. Identidade Visual Oficial (`00_BRAND/`)
-- **Paleta Editorial (máx. 5 tokens fixos):**
-  - **Carbono Estúdio (Fundo):** `#0B0D12`
-  - **Azul Royal Editorial (com retícula branca):** `#1C33D8`
-  - **Creme Papel / Arquivo:** `#EFE9DC`
-  - **Vermelho F1 / Carimbos / Etiquetas:** `#E5262C`
-  - **Amarelo Destaque / Números Financeiros:** `#FFD400`
-- **Tipografia:**
-  - **Display / Números Gigantes (textura gasta `feTurbulence`):** `Archivo 900`
-  - **Legendas / Editorial:** `Plus Jakarta Sans 800`
-  - **Dados / Telemetria:** `JetBrains Mono`
-- **Assets oficiais prontos em `00_BRAND/`:**
-  - `sob_a_viseira_logo_1024x1024.png` — Ícone de perfil (`1024x1024`)
-  - `sob_a_viseira_banner_2560x1440.png` — Banner do YouTube (`2560x1440`, texto 100% dentro da área segura desktop/mobile `1546x423`)
+## 3. Os 3 Estilos Visuais Oficiais do Canal (`A`, `B` e `C`)
+
+O **Sob a Viseira** opera com **3 estilos visuais oficiais** intercambiáveis conforme o tom de cada pauta:
+
+### Estilo A — Colagem Editorial Cinética (`video-ref.mp4`)
+- **Referência & Composição:** `EditorialCollage.tsx` (`9:16`) e `HookEP01_16x9.tsx` (`16:9`).
+- **Visual:** Alta energia editorial — fundo `#0B0D12` / `#1C33D8` com retícula branca / papel creme `#EFE9DC`, destaque amarelo `#FFD400` e etiquetas vermelhas `#E5262C`, recortes P&B com *rim-light* + *feather* orgânico, rig facial MediaPipe, chicotes (*whip-pan*) e legendas palavra por palavra em `Plus Jakarta Sans 800`.
+- **Uso ideal:** Shorts explosivos (20–28s), curiosidades ("O que A e B têm em comum?"), listas rápidas e blocos de dados/números.
+
+### Estilo B — Noir 2.5D Documentary Diorama (`Ref-01`)
+- **Referência & Composição:** `NoirDiorama9x16.tsx` e dossiê [ESTILO_REF01_NOIR_25D.md](ESTILO_REF01_NOIR_25D.md).
+- **Visual:** Cinema noir investigativo — obsidiana `#07080A`, luz quente âmbar `#D89A4B`, vermelho neon `#D92329`, **Rack Focus ao vivo em 2.5D** entre personagens em planos Z distintos, mesa física em perspectiva com Polaroids e etiquetas manila, datas gigantes vermelhas atrás do sujeito, blueprints inclinados com anel de alerta, legendas condensadas contidas (`Oswald` 2–4 palavras no terço inferior) e callouts monoespaçados `[ TEXTO ]` com linha-guia.
+- **Uso ideal:** Bastidores sombrios, conspirações de paddock, rivalidades pessoais, decisões milionárias e confrontos dramáticos.
+
+### Estilo C — Híbrido Documental de Pista (`A + B + B-Rolls Reais de Corrida`)
+- **Conceito:** Fusão oficial dos **Estilos A e B** integrada a **B-rolls reais de corridas, pit stops, largadas e paddock** (domínio público / YouTube via `yt-dlp`, sempre pré-inspecionados frame a frame antes do render e tratados com color grade coerente + vinheta + cortes no beat).
+- **Estrutura típica em vídeo longo (`16:9`, 8–12 min):**
+  - **0–45s (Hook):** Estilo A ou B de alto impacto + flashes rápidos de B-roll real de pista.
+  - **Desenvolvimento:** Alternância dinâmica entre **B-rolls reais de corrida** (contexto de pista), **Estilo A** (telemetria, gráficos, números financeiros e comparações) e **Estilo B** (confrontos de bastidor em Rack Focus, documentos na mesa e viradas dramáticas).
+- **Uso ideal:** Episódios longos principais (`16:9`) e Shorts documentais premium (`9:16`).
+
+### Identidade de Marca (`00_BRAND/LOGOS_E_BANNER/`)
+- **Logo Oficial (`sob_a_viseira_logo_1024x1024.png`):** Capacete de F1 inspirado no clássico capacete brasileiro do Senna (amarelo `#FFD400`, verde `#009C3B`, azul `#002776`) integrado a pista em S com zebras brasileiras e reflexo de curva sob a viseira.
+- **Banner YouTube (`sob_a_viseira_banner_2560x1440.png`):** Mesma identidade visual com área segura centralizada para TV, desktop e mobile (`1546x423`).
 
 ---
 
 ## 4. Identidade Sonora & Ritmo
-- **Voz Oficial:** **Gemini 2.5 Flash TTS — `Algenib`** (timbre grave cinematográfico), com cortes de silêncio `> 0,35s` → `0,20s`:
-  - **Shorts (`9:16`, 20–28s):** `atempo=1.18` (ritmo explosivo, 60–75 palavras).
-  - **Longos (`16:9`, 8–11 min):** `atempo=1.13–1.14` (ritmo ágil sem cansar).
-- **Sincronia:** 100% alinhado palavra por palavra no **Whisper** (Colab).
-- **Masterização:** Mixagem com *sidechain ducking* automático, SFX alinhados pelo ataque e normalização final **`-14 LUFS`** / `-1.5 dBTP` (`AAC 192k`, `48 kHz`).
+- **Voz Oficial:** **Gemini 2.5 Flash TTS — `Algenib`** (timbre grave cinematográfico):
+  - **Estilo A (Shorts rápidos):** `atempo=1.18` (~175 WPM), pausas `> 0,35s` reduzidas.
+  - **Estilo B (Noir 2.5D):** `atempo=1.12–1.24` (~150–155 WPM), cadência grave e pausada + trilha em 3 atos (pulso tenso → pad orquestral no confronto → *BRAAM* na virada).
+  - **Estilo C (Longos `16:9` híbridos):** `atempo=1.14` (~160 WPM) + som ambiente real de motores/pista sob os B-rolls.
+- **Sincronia:** Alinhamento preciso de frases/palavras (Whisper / Gemini timestamps).
+- **Masterização:** Mixagem com *ducking* automático e normalização final **`-14 LUFS`** / `-1.3 a -1.5 dBTP` (`AAC 192k`, `48 kHz`).
 
 ---
 
 ## 5. Formatos & Cadência
-- **1 Vídeo Longo por semana (`16:9`, `1920x1080`, `30fps`, 8–11 min):** Padrão editorial híbrido (35% colagem Remotion + 50% storytelling fotográfico sub-pixel liso + 15% clipes reais curados a dedo).
-- **3 Shorts por semana (`9:16`, `1080x1920`, `30fps`, 20–28s):** Padrão **`EditorialCollage`** ("O que A e B têm em comum?" / pílulas de bastidores).
+- **1 Vídeo Longo por semana (`16:9`, `1920x1080`, `30fps`, 8–12 min):** Preferencialmente no **Estilo C (Híbrido A + B + B-rolls de corrida)**.
+- **3 Shorts por semana (`9:16`, `1080x1920`, `30fps`, 25–45s):** Alternando **Estilo A** (Colagem Editorial), **Estilo B** (Noir 2.5D) e **Estilo C** (com B-rolls reais de pista).
 
 ---
 
