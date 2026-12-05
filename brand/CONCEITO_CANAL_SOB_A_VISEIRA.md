@@ -85,3 +85,22 @@ Estrutura padronizada em 5 subpastas por vídeo:
 3. `03_assets_e_qa/` — fotos originais, recortes `rembg`, `rigs.json` (MediaPipe), QA magenta & grade de cenas
 4. `04_entregaveis_16x9/` — vídeo master `16:9`, thumbnail `1280x720`, `seo_metadata.json`, capítulos e `.srt`
 5. `05_shorts_9x16/` — cortes verticais `9:16` (20–28s) + comparações
+
+---
+
+## 8. Regras Obrigatórias de Qualidade & QA (Padrão Fixo para Todos os Vídeos)
+
+1. **Enquadramento Portrait-Safe (`ZERO rostos cortados`):**
+   - Nenhuma foto vertical ou quadrada (`aspect < 1.28`) pode sofrer *center-crop* em tela cheia `16:9`.
+   - Toda foto vertical/quadrada entra automaticamente no modo **Retrato Documental em Estúdio** (fundo desfocado escurecido em `16:9` + retrato inteiro sem corte de cabeça/olhos, borda editorial fina e movimento sub-pixel suave).
+   - Obrigatório gerar e inspecionar visualmente `03_assets_e_qa/photo_framing_qa.jpg` (frame central de todos os planos fotográficos) antes do upload.
+2. **Sincronia 100% Travada no Áudio Final (`Beat-Locked Sync`):**
+   - A timeline visual **sempre** é calculada após a aprovação da faixa de áudio final, usando os timestamps reais falados extraídos do áudio definitivo (`v2_beats.json` / Whisper).
+   - Se o áudio for regenerado, a timeline visual e os capítulos do YouTube **devem** ser recalculados automaticamente.
+3. **Padrão Vocal `Algenib` PT-BR (Zero picotes, Zero sotaque inglês):**
+   - **Proibido** usar `silenceremove` no meio das frases (causa voz picotada). Remover apenas silêncio inicial/final (`-50dB`).
+   - Gerar em poucos blocos longos nivelados individualmente em `-16 LUFS` antes da mixagem final (`-14 LUFS`, `LRA <= 4.5 LU`) para manter timbre uniforme do início ao fim.
+   - Passar todo roteiro pelo **dicionário fonético PT-BR** antes do TTS (`padóque`, `carga aerodinâmica`, nomes estrangeiros adaptados) para evitar *code-switching* para inglês.
+4. **Paleta Coerente com F1:**
+   - Priorizar **Vermelho F1 + Carbono Preto**, **Noir Obsidiana + Âmbar** e **Creme/Arquivo** (evitar fundos azuis chapados fora de contexto).
+

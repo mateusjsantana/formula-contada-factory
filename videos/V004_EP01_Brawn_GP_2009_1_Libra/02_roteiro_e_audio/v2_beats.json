@@ -1,0 +1,84 @@
+{
+  "beats": [
+    {
+      "name": "hook_inicio",
+      "start_s": 0.0,
+      "end_s": 10.5
+    },
+    {
+      "name": "carro_branco_melbourne",
+      "start_s": 10.5,
+      "end_s": 21.0
+    },
+    {
+      "name": "promessa_turn",
+      "start_s": 21.0,
+      "end_s": 35.5
+    },
+    {
+      "name": "honda_dez_2008",
+      "start_s": 35.5,
+      "end_s": 74.0
+    },
+    {
+      "name": "ross_brawn_compra_1libra",
+      "start_s": 74.0,
+      "end_s": 94.5
+    },
+    {
+      "name": "sem_motor_mercedes",
+      "start_s": 94.5,
+      "end_s": 115.5
+    },
+    {
+      "name": "regulamento_2009_difusor",
+      "start_s": 115.5,
+      "end_s": 163.0
+    },
+    {
+      "name": "testes_barcelona",
+      "start_s": 163.0,
+      "end_s": 184.5
+    },
+    {
+      "name": "melbourne_estreia_1_2",
+      "start_s": 184.5,
+      "end_s": 211.0
+    },
+    {
+      "name": "protesto_tribunal_fia",
+      "start_s": 211.0,
+      "end_s": 240.0
+    },
+    {
+      "name": "button_6_de_7",
+      "start_s": 240.0,
+      "end_s": 254.5
+    },
+    {
+      "name": "sem_dinheiro_redbull",
+      "start_s": 254.5,
+      "end_s": 271.5
+    },
+    {
+      "name": "barrichello_valencia_monza",
+      "start_s": 271.5,
+      "end_s": 296.5
+    },
+    {
+      "name": "interlagos_tempestade",
+      "start_s": 296.5,
+      "end_s": 325.5
+    },
+    {
+      "name": "payoff_100pct_mercedes_110m",
+      "start_s": 325.5,
+      "end_s": 364.5
+    },
+    {
+      "name": "outro_cta",
+      "start_s": 364.5,
+      "end_s": 374.4
+    }
+  ]
+}
