@@ -1,7 +1,7 @@
 # YouTube SEO, Descrição & Capítulos — EP01 Oficial (`Sob a Viseira`)
 
-## Título Oficial (`44 chars`, validado `yt-package`)
-`A Equipe de 1 Libra que Quebrou a F1 em 2009`
+## Título Oficial (`44 chars`, fórmula #1 comprovada `8,23x` + `yt-package`)
+`Por Que Este Carro Genial de 2009 Foi Banido`
 
 ## Thumbnail (`1280x720`)
 - **Arquivo:** `EP01_thumbnail_1280x720.png`

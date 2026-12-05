@@ -251,15 +251,22 @@ const Polaroid: React.FC<{
   </div>
 );
 
-/** Estilo A blue halftone background */
-const RoyalHalftoneBg: React.FC<{ bg?: string }> = ({ bg = C.royal }) => (
+/** F1 Red + Carbon Black editorial studio halftone background */
+const F1RedCarbonBg: React.FC = () => (
   <AbsoluteFill
     style={{
-      background: bg,
-      backgroundImage: 'radial-gradient(rgba(255,255,255,0.16) 2px, transparent 2px)',
-      backgroundSize: '20px 20px',
+      background:
+        'radial-gradient(ellipse 85% 75% at 28% 30%, #B8141B 0%, #52090D 46%, #0B0809 100%)',
     }}
-  />
+  >
+    <AbsoluteFill
+      style={{
+        backgroundImage: 'radial-gradient(rgba(255,255,255,0.11) 1.8px, transparent 1.8px)',
+        backgroundSize: '22px 22px',
+        opacity: 0.7,
+      }}
+    />
+  </AbsoluteFill>
 );
 
 /* ---- 12 BESPOKE ESTILO C HERO SET-PIECES ---- */
@@ -358,7 +365,7 @@ const S02TurnCollage: React.FC = () => {
   const pop = spring({ frame, fps, config: { damping: 12, stiffness: 140 } });
   return (
     <AbsoluteFill>
-      <RoyalHalftoneBg />
+      <F1RedCarbonBg />
       <div
         style={{
           position: 'absolute',
@@ -738,7 +745,7 @@ const S08Button6of7: React.FC = () => {
   const s = spring({ frame, fps, config: { damping: 12, stiffness: 130 } });
   return (
     <AbsoluteFill>
-      <RoyalHalftoneBg />
+      <F1RedCarbonBg />
       <StudioCutout
         src="ep01_brawn/jenson_button_cutout.png"
         noir={false}
