@@ -1,0 +1,96 @@
+# Manual Técnico de Produção — Padrão Ouro **Sob a Viseira** (`Estilo C`)
+
+> **Referência Aprovada:** `V004_EP01_Brawn_GP_2009_1_Libra` (*Por Que Este Carro Genial de 2009 Foi Banido* — `375,40s`, `40 takes únicos`, `1920x1080`, `30fps`, `-13,8 LUFS`).  
+> **Regra Geral:** Todo novo vídeo longo (`16:9`) do canal deve seguir exatamente esta arquitetura, estas proporções visuais e todos os portões de QA listados abaixo antes de ser entregue no Google Drive.
+
+---
+
+## 1. Estrutura Visual Oficial (`Estilo C` — Fórmula de 3 Camadas)
+
+Cada episódio longo (`6–10 min`, ritmo médio de **1 corte a cada 7–10 segundos**, cerca de **38 a 50 takes únicos**) combina exatamente **3 camadas visuais** — **sem nenhuma repetição de asset**:
+
+| Camada | Proporção Alvo | Função Narrativa | Padrão Técnico Obrigatório |
+| :--- | :---: | :--- | :--- |
+| **1. Animações Autorais Remotion** | **~30%** (10–14 cenas) | Hook Noir 2.5D, números gigantes, gráficos/mapas, blueprints técnicos (ex.: difusor), colagens de personagens, tribunal/viradas em Rack Focus, payoff financeiro e CTA final | `1920x1080`, `30fps`, `CRF 18`, paleta **Vermelho F1 + Carbono Preto** ou **Noir Obsidiana + Âmbar**, render estável (`--concurrency=1` se houver risco de flicker) |
+| **2. Vídeos Reais de Corrida / Paddock** | **~30%** (10–14 trechos) | Largadas, ultrapassagens, onboard, pit wall, boxes, pódios e comemorações reais da temporada/equipe narrada | Baixados via `yt-dlp` no **Google Colab** (`colab exec -f`), recorte superior `>= 1.21x` (zero logo F1), **varredura obrigatória de 1 em 1s** (zero wipes de replay com logo F1 / zero texto em inglês) |
+| **3. Fotos Reais de Arquivo (`16:9` HD)** | **~40%** (15–20 fotos) | Contexto histórico da fábrica, carros específicos do ano narrado, chefes de equipe, pilotos e rivais citados na frase exata | Fotos reais `16:9` horizontais do ano/equipe corretos, OpenCV Ken Burns sub-pixel suave, enquadramento superior (`bias=0.0` em retratos/rostos), vinheta cinema e tarja PT-BR limpa |
+
+### Regra de Ouro de Coerência Narrativa
+- **100% de aderência visual à frase falada:** Se o narrador cita a **Honda (2008)**, entra foto/vídeo real da **Honda 2008** (jamais B-roll genérico de outra equipe). Se cita **Red Bull / Vettel**, entra **Red Bull 2009**. Se cita **Mercedes**, entra **Mercedes 2010**.
+- **Trava automática em código (`assert`):** O script de montagem (`assemble_*.py`) **deve** abortar a execução se qualquer foto, cena Remotion ou trecho de vídeo aparecer mais de 1 vez no mesmo episódio.
+
+---
+
+## 2. Pipeline Passo a Passo (Do Zero ao YouTube Studio)
+
+### Fase 1 — Pesquisa & Packaging Orientados a Outliers (`sob-a-viseira-yt-research`)
+1. Rodar `scripts/yt_research.py` (`scan`, `titles`, `trends`) + skills `yt-research-pack` (`title-formulas`, `thumbnail-concepts`, `video-ideation`, `comment-mining`).
+2. Escolher o tema e o título com maior *outlier score* (`40–55 caracteres`, curiosidade concreta, sem clickbait vazio).
+3. Validar título + thumbnail juntos via `yt-package`:
+   - **Thumbnail `1280x720` PNG:** Pessoa real protagonista (sem confundir o rosto!) + carro/elemento técnico + logo da equipe quando relevante + **no máximo 2–3 palavras** complementares que **não** repitam o título.
+4. Criar a pasta isolada do episódio (`videos/V00X_<Slug>/`) com as 5 subpastas padrão (`01_brief_e_fontes`, `02_roteiro_e_audio`, `03_assets_e_qa`, `04_entregaveis_16x9`, `05_shorts_9x16`) localmente e no Google Drive.
+
+### Fase 2 — Roteiro, Dicionário Fonético & Áudio Master (`Algenib`)
+1. **Estrutura narrativa (6 atos):** Hook & Promessa (`0:00–0:35`) → Crise/Setup → Segredo Técnico/Engenharia → Choque na Pista/Política → Virada/Protagonismo Humano → Payoff Financeiro/Legado + CTA (`Últimos 10–15s`).
+2. **Dicionário Fonético PT-BR obrigatório antes do TTS:** Substituir termos que induzem sotaque inglês no TTS (`paddock` → `padóque`, `downforce` → `carga aerodinâmica`, `Brawn GP` → `Bráun Gê Pê`, `Ross Brawn` → `Róss Bráun`, `Jenson Button` → `Jênson Bâton`, `Vettel` → `Fétel`, `Brackley` → `Brécli`, etc.).
+3. **Síntese Vocal (`Gemini 2.5 Flash TTS — Algenib`):**
+   - Gerar em **poucos blocos contínuos longos** (3 a 5 blocos para um vídeo de 6–10 min) para travar o timbre e evitar oscilações entre frases.
+   - **PROIBIDO** usar `silenceremove=stop_periods=-1` no meio da fala (causa voz picotada). Cortar apenas silêncio inicial/final em `-50 dB`.
+   - Nivelar cada bloco individualmente em `-16 LUFS` antes da concatenação com respiro natural (`0,25–0,40s` entre atos).
+4. **Masterização Final:** BGM em 3 atos com *sidechain ducking* suave sob a voz → normalização final **`-14 LUFS` (±0,3)**, **`-1,3 dBTP`**, **`LRA <= 4,5 LU`**, `48 kHz` (`AAC 192k` no MP4).
+5. **Sincronia Exata por Palavra (`faster-whisper`):**
+   - Extrair `whisper_segments.json` diretamente do áudio master aprovado (pipando `ffmpeg -f f32le -ac 1 -ar 16000` para o `WhisperModel("base", device="cpu", compute_type="int8")`).
+   - **Nunca** estimar tempos à mão ou usar timestamps antigos se o áudio mudar.
+
+### Fase 3 — Coleta de Vídeos Reais via Google Colab (`yt-dlp`) & Fotos Reais
+1. **Vídeos reais de corrida (`yt-dlp` no Colab):**
+   - Usar `colab exec -s <sessao> -f script.py` + `colab download` (o IP do Colab baixa 720p/1080p sem bloqueio 403/SABR).
+   - **OBRIGATÓRIO:** Envolver sempre com `trap 'colab stop -s <sessao>' EXIT` e verificar `colab ls` = `0 sessões ativas` logo após o download.
+2. **Inspeção de 1 em 1 segundo (`Anti-Logo de Replay` — Lição do EP01 `3:41`):**
+   - Antes de cortar qualquer trecho de vídeo (`vid`), gerar uma tira de frames **a cada `1,0s`** do intervalo escolhido (`ss` até `ss + dur`).
+   - **Rejeitar ou cortar fora** qualquer segundo que contenha:
+     - **Vinheta/wipe de replay com logo da Fórmula 1** passando no meio do clipe (ex.: transição de replay no minuto `3:41` do EP01);
+     - **Intro/outro de canal** (ex.: cofre F1, tela vermelha `SUBSCRIBE`);
+     - **Texto em inglês** na tela (se for cena indispensável como pódio, aplicar zoom `>= 1.45x` ancorado nos sujeitos cortando 100% da barra de texto).
+3. **Recorte Anti-Logo Padrão em Todos os Clipes de Corrida (`vid`):**
+   - Aplicar `scale=2320:1306:force_original_aspect_ratio=increase,crop=1920:1080:(iw-1920)/2:0` (zoom `1,21x` ancorado no topo `y=0`), eliminando os `17,3%` inferiores onde ficam o logo `F1` e o badge do GP (`BRAZIL 2009`, `AUSTRALIA 2009`).
+   - Alternar sempre os cenários/ângulos entre cortes consecutivos (pista aberta → pit wall/boxes → onboard → pódio/parque fechado).
+4. **Fotos Reais de Arquivo (`photo`):**
+   - Preferir fotos horizontais `16:9` (`>= 1280px` de largura) da equipe/ano exatos.
+   - Usar `bias = 0.0` (topo ancorado) em fotos com rostos/pessoas para **zero cabeças cortadas**; se uma foto indispensável for vertical (`aspect < 1.28`), usar obrigatoriamente o **Modo Retrato Documental em Estúdio** (fundo desfocado `16:9` + foto inteira sem corte).
+   - Conferir visualmente `real_photos_qa.jpg` para descartar imagens de anos/equipes erradas antes da montagem.
+
+### Fase 4 — Animações Remotion (`templates/remotion/`)
+1. **Composições Oficiais & Paleta:**
+   - **Editorial de Dados / Colagem (`F1RedCarbonBg`):** Fundo Vermelho F1 + Carbono Preto (`#B8141B` → `#52090D` → `#0B0809`) com retícula sutil — **zero fundos azuis chapados** fora de contexto.
+   - **Noir 2.5D (`Ref-01`):** Obsidiana `#07080A` + luz quente âmbar `#D89A4B` + vermelho `#D92329`, *Rack Focus* ao vivo em planos Z, mesa física 2.5D com Polaroids e documentos, carimbos (`100% LEGAL`, `£1`) e blueprints técnicos com callouts `[ TEXTO ]`.
+   - **Recortes (`StudioCutout`):** PNG transparente (`rembg`) com *rim-light* radial em `div` (evitar duplo `drop-shadow` pesado) e máscara gradiente suave na base.
+   - **Grão de Filme:** Usar `grain_tile.png` estático leve (nunca SVG `feTurbulence` em CPU).
+2. **Estabilidade de Frame Obrigatória (`Anti-Tremor` — Lição do EP01 `4:11`):**
+   - Após renderizar qualquer cena Remotion (`150 frames`, `30fps`, `CRF 18`), rodar checagem automática de diferença pixel-a-pixel nos frames `70, 71, 72`:
+     - Se `d(70,71) > 2.5` e `d(70,72) < 1.0` (alternância par/ímpar de render paralelo no Chromium), **re-renderizar imediatamente com `--concurrency=1`** até `d(70,71) < 0.8`.
+
+### Fase 5 — Montagem Frame-Locked & Tarjas PT-BR
+1. **Sincronia com Drift Zero (`0,000s`):**
+   - Calcular para cada take o número exato de frames inteiros: `n_frames = round(end_s * 30) - round(start_s * 30)`.
+   - Passar `-frames:v <n_frames>` no FFmpeg em 100% dos takes, converter para MPEG-TS (`h264_mp4toannexb`) e concatenar com `-bsf:v h264_metadata=aud=insert -movflags +faststart`.
+2. **Tarjas Editoriais PT-BR (`Lower-Third`):**
+   - Barra lateral vermelha F1 (`#D92329`, `6px`), caixa preta translúcida (`0.82`) com **largura dinâmica** proporcional ao texto (`min(1760, max(540, len(label)*16 + 76))`) e texto creme `#EFE9DC`.
+   - **Regra FFmpeg `drawtext`:** Nunca colocar `%` sem escape no texto da tarja (o FFmpeg trata `%` como variável de expansão e apaga o texto).
+
+---
+
+## 3. Checklist Obrigatório de QA (Portão de Aprovação Antes do Upload)
+
+Nenhum vídeo é marcado como pronto ou entregue no Drive sem passar nos **10 itens** abaixo:
+
+- [ ] **1. Zero Repetições (`assert` em código):** 0 fotos repetidas, 0 cenas Remotion repetidas, 0 clipes de vídeo repetidos.
+- [ ] **2. Coerência Visual 100%:** Cada equipe/piloto/carro na tela corresponde exatamente ao que está sendo falado naquele segundo.
+- [ ] **3. Sincronia Whisper (`0,000s` drift):** `duracao_video == duracao_audio` (`±0,05s`) e capítulos do `seo_and_chapters.md` batendo exatamente com os cortes dos atos.
+- [ ] **4. Zero Logos F1 & Zero Wipes de Replay:** Todos os clipes `vid` recortados (`>= 1.21x`, `y=0`) e inspecionados **de 1 em 1 segundo** (sem logo F1 nos cantos e sem vinheta de replay no meio do clipe).
+- [ ] **5. Zero Textos em Inglês:** Nenhum card/legenda em inglês visível em clipes de transmissão ou pódios.
+- [ ] **6. Zero Rostos Cortados:** Grade completa de QA (`epXX_all_shots_qa.jpg`) inspecionada visualmente com 100% de cabeças/olhos inteiros.
+- [ ] **7. Zero Tremor no Remotion:** Verificação automatizada `max_diff < 1.2` em todas as cenas Remotion no MP4 final.
+- [ ] **8. Áudio PT-BR Limpo (`Algenib`):** Zero picotes mid-speech, timbre uniforme, pronúncia PT-BR correta, `-14 LUFS` / `-1,3 dBTP`.
+- [ ] **9. Tarjas & Paleta:** Todas as tarjas PT-BR legíveis dentro da caixa preta (zero corte lateral, zero bug de `%`) e paleta F1 coerente (zero fundo azul fora de contexto).
+- [ ] **10. Higienização & Sync:** `0` sessões ativas no Google Colab (`colab ls`), arquivos finais atualizados no Google Drive (`04_entregaveis_16x9/` + grade QA em `03_assets_e_qa/`) e scripts/QA commitados no GitHub (`origin/main`).
