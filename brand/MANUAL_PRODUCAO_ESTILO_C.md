@@ -46,11 +46,12 @@ Cada episódio longo (`6–10 min`, ritmo médio de **1 corte a cada 7–10 segu
 1. **Vídeos reais de corrida (`yt-dlp` no Colab):**
    - Usar `colab exec -s <sessao> -f script.py` + `colab download` (o IP do Colab baixa 720p/1080p sem bloqueio 403/SABR).
    - **OBRIGATÓRIO:** Envolver sempre com `trap 'colab stop -s <sessao>' EXIT` e verificar `colab ls` = `0 sessões ativas` logo após o download.
-2. **Inspeção de 1 em 1 segundo (`Anti-Logo de Replay` — Lição do EP01 `3:41`):**
-   - Antes de cortar qualquer trecho de vídeo (`vid`), gerar uma tira de frames **a cada `1,0s`** do intervalo escolhido (`ss` até `ss + dur`).
+2. **Inspeção Obrigatória Início-ao-Fim (`Anti-Logo de Replay` & `Anti-Outro de Canal` — Lições EP01 `3:41` e EP02 `5:25`):**
+   - **Trava em código (`assert` obrigatório):** **NUNCA** usar os primeiros `4s` nem os **últimos `12s`** de qualquer vídeo baixado do YouTube (`ss + dur <= src_dur - 12.0`), onde ficam vinhetas de abertura e telas de `"SUBSCRIBE FOR MORE"` / outros canais.
+   - **Auditoria visual obrigatória de 5 pontos (`2%, 25%, 50%, 78%, 97%`) em 100% dos clipes `vid`** (gerar e inspecionar visualmente `all_vids_5pt_audit.jpg` antes do upload — **jamais** inspecionar apenas o frame central!).
    - **Rejeitar ou cortar fora** qualquer segundo que contenha:
-     - **Vinheta/wipe de replay com logo da Fórmula 1** passando no meio do clipe (ex.: transição de replay no minuto `3:41` do EP01);
-     - **Intro/outro de canal** (ex.: cofre F1, tela vermelha `SUBSCRIBE`);
+     - **Tela final/outro de outro canal** (ex.: `"SUBSCRIBE FOR MORE"`, `@handle`, cards finais);
+     - **Vinheta/wipe de replay com logo da Fórmula 1** passando no meio do clipe;
      - **Texto em inglês** na tela (se for cena indispensável como pódio, aplicar zoom `>= 1.45x` ancorado nos sujeitos cortando 100% da barra de texto).
 3. **Recorte Anti-Logo Padrão em Todos os Clipes de Corrida (`vid`):**
    - Aplicar `scale=2320:1306:force_original_aspect_ratio=increase,crop=1920:1080:(iw-1920)/2:0` (zoom `1,21x` ancorado no topo `y=0`), eliminando os `17,3%` inferiores onde ficam o logo `F1` e o badge do GP (`BRAZIL 2009`, `AUSTRALIA 2009`).

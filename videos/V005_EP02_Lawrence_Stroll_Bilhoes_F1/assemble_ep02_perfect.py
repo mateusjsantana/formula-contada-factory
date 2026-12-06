@@ -200,7 +200,7 @@ SHOTS = [
 
     # ATO 5: A VIRADA BILIONARIA & CTA (306.22 -> 399.71)
     (306.22,319.58,"photo", PH / "18_aston_martin_amr24_stroll.jpg", "LANCE STROLL NA PISTA  ALVO CONSTANTE DE CRITICAS", "out"),
-    (319.58,333.50,"vid",   VB / "aston_track.mp4", 72.00, "ASTON MARTIN AMR23  VALORIZACAO EXPLOSIVA NA F1"),
+    (319.58,333.50,"photo", PH / "17_aston_martin_amr23_alonso.jpg", "ASTON MARTIN AMR23  VALORIZACAO EXPLOSIVA NA F1", "in"),
     (333.50,346.36,"vid",   VB / "newey_stroll.mp4", 188.00, "INVESTIDORES INJETAM 632 MILHOES DE LIBRAS EM 2024"),
     (346.36,362.98,"rem",   REM / "e09_valuation_32b.mp4", None, None),
     (362.98,375.84,"vid",   VB / "faith_yacht.mp4", 136.00, "PATRIMONIO DE STROLL SALTA PARA US 3,8 BILHOES"),
@@ -210,13 +210,16 @@ SHOTS = [
 
 
 def main():
-    # Hard audit: ZERO duplicate photos, ZERO duplicate Remotion scenes, ZERO gaps!
+    # Hard audit: ZERO duplicate photos, ZERO duplicate Remotion scenes, ZERO channel outros (12s tail margin), ZERO gaps!
     seen_photos, seen_rems = set(), set()
     for i, (s, e, k, src, a, b) in enumerate(SHOTS):
         assert e > s, f"Shot {i} invalid range"
         if i > 0:
             assert abs(s - SHOTS[i - 1][1]) < 1e-6, f"Gap/overlap before shot {i}"
         assert src.exists(), f"Missing asset for shot {i}: {src}"
+        if k == "vid":
+            src_dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(src)]).decode().strip())
+            assert float(a) + (e - s) <= src_dur - 12.0, f"ANTI-OUTRO FAIL on shot {i}: {src.name} ends too close to channel outro!"
         if k == "photo":
             assert src not in seen_photos, f"DUPLICATE PHOTO DETECTED: {src}"
             seen_photos.add(src)
