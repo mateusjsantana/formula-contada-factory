@@ -7,7 +7,7 @@
 
 ## 1. Estrutura Visual Oficial (`Estilo C` — Fórmula de 3 Camadas)
 
-Cada episódio longo (`6–10 min`, ritmo médio de **1 corte a cada 7–10 segundos**, cerca de **38 a 50 takes únicos**) combina exatamente **3 camadas visuais** — **sem nenhuma repetição de asset**:
+Cada episódio longo (**`8m 15s – 9m 30s`**, ideal para desbloquear anúncios *mid-roll* no YouTube e igualar a faixa de maior retenção dos outliers do nicho, com ritmo médio de **1 corte a cada 9–12 segundos**, cerca de **42 a 50 takes únicos**) combina exatamente **3 camadas visuais** — **sem nenhuma repetição de asset**:
 
 | Camada | Proporção Alvo | Função Narrativa | Padrão Técnico Obrigatório |
 | :--- | :---: | :--- | :--- |
