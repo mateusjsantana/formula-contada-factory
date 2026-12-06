@@ -79,12 +79,29 @@ def process_shot(args):
         ], check=True, stderr=subprocess.DEVNULL)
 
     elif kind == "vid":
-        # Real 2009 Brawn GP video slice (1.09x crop removes corner F1/Brazil broadcast tags cleanly!)
-        ss, label = extra_a, extra_b
-        vf = "scale=2092:1178:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,eq=contrast=1.06:saturation=0.96,vignette=PI/5"
+        # Real 2009 Brawn GP video slice:
+        # Top-anchored 1.21x crop removes bottom 17.3% (100% eliminates corner F1 logo + 'BRAZIL 2009' badge!)
+        # Special 'podium_zoom' mode for Monza 2009 (ss='podium:4.60') zooms 1.48x onto the 3 podium drivers in 1.38x slow-mo, removing 100% of English text!
+        ss_spec, label = extra_a, extra_b
+        if isinstance(ss_spec, str) and ss_spec.startswith("podium:"):
+            ss = float(ss_spec.split(":")[1])
+            vf = (
+                "setpts=1.42*PTS,"
+                "scale=2840:1598:force_original_aspect_ratio=increase,"
+                "crop=1920:1080:290:0,"
+                "fps=30,eq=contrast=1.06:saturation=0.96,vignette=PI/5"
+            )
+        else:
+            ss = float(ss_spec)
+            vf = (
+                "scale=2320:1306:force_original_aspect_ratio=increase,"
+                "crop=1920:1080:(iw-1920)/2:0,"
+                "fps=30,eq=contrast=1.06:saturation=0.96,vignette=PI/5"
+            )
         if label:
             safe = label.replace(":", "\\:").replace("'", "")
-            vf += f",drawbox=x=72:y=978:w=660:h=52:color=black@0.78:t=fill,drawbox=x=72:y=978:w=6:h=52:color=0xD92329:t=fill,drawtext=text='{safe}':x=94:y=992:fontsize=25:fontcolor=0xEFE9DC"
+            box_w = min(1760, max(540, len(label) * 16 + 76))
+            vf += f",drawbox=x=72:y=978:w={box_w}:h=52:color=black@0.82:t=fill,drawbox=x=72:y=978:w=6:h=52:color=0xD92329:t=fill,drawtext=text='{safe}':x=94:y=992:fontsize=25:fontcolor=0xEFE9DC"
         subprocess.run([
             "ffmpeg", "-y", "-ss", f"{ss:.2f}", "-i", str(src), "-an",
             "-vf", vf, "-frames:v", str(n_frames),
@@ -221,18 +238,18 @@ SHOTS = [
     # [30] 276.18 -> 288.26: "Em agosto, Valência, Rubinho quebra jejum de 5 anos e conquista 100ª vitória do Brasil."
     (276.18,288.26,"rem",   REM / "s09_barrichello_100.mp4", None, None),
     # [31] 288.26 -> 295.86: "Semanas depois, em Monza, na casa da Ferrari, Barrichello venceu de novo!"
-    (288.26,295.86,"vid",   V2009 / "monza_2009.mp4", 0.50, "MONZA 2009  RUBENS BARRICHELLO VENCE NA ITALIA"),
+    (288.26,295.86,"vid",   V2009 / "monza_2009.mp4", "podium:4.60", "MONZA 2009  RUBENS BARRICHELLO VENCE NA ITALIA"),
     # [32] 295.86 -> 305.22: "Tudo foi decidido na penúltima etapa: Interlagos, no Brasil. Tempestade histórica..."
     (295.86,305.22,"photo", P2009 / "17_barrichello_monaco.jpg", "TORCIDA BRASILEIRA EMPURRA RUBINHO EM 2009", "out"),
     # [33] 305.22 -> 315.96: "Barrichello crava pole épica, Button em 14º. No domingo, furo de pneu..."
     (305.22,315.96,"rem",   REM / "s10_interlagos_rackfocus.mp4", None, None),
     # [34] 315.96 -> 325.80: "Enquanto isso, Button faz escalada agressiva até o 5º lugar em Interlagos!"
-    (315.96,325.80,"vid",   V2009 / "interlagos_2009.mp4", 12.0, "INTERLAGOS 2009  ESCALADA DE BUTTON NO S DO SENNA"),
+    (315.96,325.80,"vid",   V2009 / "interlagos_2009.mp4", 33.50, "INTERLAGOS 2009  ESCALADA DE BUTTON NA PISTA"),
 
     # [35] 325.80 -> 334.00: "A conta final parece roteiro de cinema..."
-    (325.80,334.00,"vid",   V2009 / "interlagos_2009.mp4", 55.0, "JENSON BUTTON E BRAWN GP CAMPEOES EM INTERLAGOS"),
+    (325.80,334.00,"vid",   V2009 / "interlagos_2009.mp4", 67.50, "ROSS BRAWN E A EQUIPE COMEMORAM O TITULO"),
     # [36] 334.00 -> 343.14: "...8 vitórias, 172 pontos e 100% de aproveitamento em campeonatos."
-    (334.00,343.14,"vid",   V2009 / "interlagos_2009.mp4", 98.0, "100% DE TITULOS  BUTTON E BARRICHELLO NO BRASIL"),
+    (334.00,343.14,"vid",   V2009 / "interlagos_2009.mp4", 99.50, "TITULO CONQUISTADO  BUTTON E BARRICHELLO NO BRASIL"),
     # [37] 343.14 -> 356.06: "Em 16 de novembro de 2009, Mercedes-Benz e Aabar compram 75,1% por £110 milhões."
     (343.14,356.06,"rem",   REM / "s11_payoff_110m.mp4", None, None),
     # [38] 356.06 -> 364.88: "Em 10 meses, £1 gerou quase £100M de lucro e deu origem à Mercedes."

@@ -103,4 +103,12 @@ Estrutura padronizada em 5 subpastas por vídeo:
    - Passar todo roteiro pelo **dicionário fonético PT-BR** antes do TTS (`padóque`, `carga aerodinâmica`, nomes estrangeiros adaptados) para evitar *code-switching* para inglês.
 4. **Paleta Coerente com F1:**
    - Priorizar **Vermelho F1 + Carbono Preto**, **Noir Obsidiana + Âmbar** e **Creme/Arquivo** (evitar fundos azuis chapados fora de contexto).
+5. **Zero Repetição & Zero B-roll Fora de Contexto:**
+   - Trava obrigatória em código (`assert`): **nenhuma foto**, **nenhuma animação Remotion** e **nenhum trecho de vídeo** pode ser repetido no mesmo episódio.
+   - Sempre usar imagens e vídeos reais da equipe/temporada narrada (baixados via `yt-dlp` no Google Colab quando necessário, encerrando a sessão imediatamente após o download).
+6. **Limpeza de Transmissão (`ZERO logo F1 / ZERO texto em inglês`):**
+   - Todo clipe de corrida/arquivo de transmissão deve receber recorte superior (`scale >= 1.21x` ancorado em `y=0`) removendo os `~17%` inferiores (logo `F1`, badges de GP e barras de texto em inglês). Em planos com legendas maiores (ex.: pódio), aplicar zoom focado (`>= 1.45x`) nos sujeitos principais.
+   - Evitar cortes consecutivos no mesmo cenário/ângulo de câmera — alternar pista aberta, pit wall/boxes, onboard e comemoração/pódio.
+7. **Estabilidade de Frame no Remotion (`ZERO tremor/flicker`):**
+   - Checar automaticamente `mean(abs(f[t] - f[t+1]))` em todos os clipes Remotion gerados (se `d(t, t+1) > 2.5` enquanto `d(t, t+2) < 1.0`, indica alternância par/ímpar de render paralelo — re-renderizar imediatamente com `--concurrency=1`).
 
