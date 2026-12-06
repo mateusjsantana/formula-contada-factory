@@ -64,7 +64,7 @@ Cada episódio longo (`6–10 min`, ritmo médio de **1 corte a cada 7–10 segu
 1. **Composições Oficiais & Paleta:**
    - **Editorial de Dados / Colagem (`F1RedCarbonBg`):** Fundo Vermelho F1 + Carbono Preto (`#B8141B` → `#52090D` → `#0B0809`) com retícula sutil — **zero fundos azuis chapados** fora de contexto.
    - **Noir 2.5D (`Ref-01`):** Obsidiana `#07080A` + luz quente âmbar `#D89A4B` + vermelho `#D92329`, *Rack Focus* ao vivo em planos Z, mesa física 2.5D com Polaroids e documentos, carimbos (`100% LEGAL`, `£1`) e blueprints técnicos com callouts `[ TEXTO ]`.
-   - **Recortes (`StudioCutout`):** PNG transparente (`rembg`) com *rim-light* radial em `div` (evitar duplo `drop-shadow` pesado) e máscara gradiente suave na base.
+   - **Imagens & Recortes (`ZERO recorte fatiado amador`):** Nunca usar recortes com ombro/cabeça/orelha cortados na reta flutuando sobre fundo liso. Preferir **imagens editoriais full-bleed `16:9` de estúdio** (sujeito 100% inteiro no terço esquerdo + área escura limpa à direita) com os títulos e números animados do Remotion aplicados **diretamente sobre a imagem** com zoom Ken Burns suave.
    - **Grão de Filme:** Usar `grain_tile.png` estático leve (nunca SVG `feTurbulence` em CPU).
 2. **Estabilidade de Frame Obrigatória (`Anti-Tremor` — Lição do EP01 `4:11`):**
    - Após renderizar qualquer cena Remotion (`150 frames`, `30fps`, `CRF 18`), rodar checagem automática de diferença pixel-a-pixel nos frames `70, 71, 72`:

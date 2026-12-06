@@ -251,19 +251,18 @@ const E01Hook: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 13, stiffness: 120 } });
+  const z = interpolate(frame, [0, 120], [1.0, 1.05], clamp);
   return (
     <AbsoluteFill style={{ background: C.obsidian }}>
-      <div
-        style={{
-          position: 'absolute',
-          inset: 0,
-          background:
-            'radial-gradient(ellipse at 25% 40%, rgba(216,154,75,0.34) 0%, rgba(0,111,98,0.18) 52%, rgba(7,8,10,0.98) 100%)',
-        }}
+      <Img
+        src={staticFile('ep02_stroll/lawrence_editorial_bg.jpg')}
+        style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})` }}
       />
-      <StudioCutout
-        src="ep02_stroll/lawrence_stroll_cutout.png"
-        style={{ left: 90, bottom: 20, width: 620, zIndex: 20 }}
+      <AbsoluteFill
+        style={{
+          background:
+            'linear-gradient(90deg, rgba(7,8,10,0.08) 0%, rgba(7,8,10,0.28) 42%, rgba(7,8,10,0.78) 100%)',
+        }}
       />
       <div style={{ position: 'absolute', right: 110, top: 155, width: 1020, textAlign: 'right', zIndex: 30 }}>
         <div
@@ -273,6 +272,7 @@ const E01Hook: React.FC = () => {
             color: C.amber,
             letterSpacing: '0.14em',
             marginBottom: 18,
+            textShadow: '0 4px 16px rgba(0,0,0,0.9)',
           }}
         >
           DA APOSTA AO IMPÉRIO BILIONÁRIO
@@ -285,6 +285,7 @@ const E01Hook: React.FC = () => {
             lineHeight: 0.96,
             color: C.cream,
             transform: `scale(${0.9 + 0.1 * pop})`,
+            textShadow: '0 10px 30px rgba(0,0,0,0.85)',
           }}
         >
           US$ 80M <span style={{ color: C.yellow }}>→</span>
@@ -297,6 +298,7 @@ const E01Hook: React.FC = () => {
             lineHeight: 0.96,
             color: C.yellow,
             marginTop: 8,
+            textShadow: '0 12px 34px rgba(0,0,0,0.9)',
           }}
         >
           US$ 3,2 BI
@@ -313,16 +315,20 @@ const E02FashionFortune: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame, fps, config: { damping: 14, stiffness: 120 } });
+  const z = interpolate(frame, [0, 120], [1.04, 1.0], clamp);
   return (
-    <AbsoluteFill>
-      <F1RedCarbonBg />
-      <StudioCutout
-        src="ep02_stroll/lawrence_stroll_cutout.png"
-        noir={false}
-        rimColor="rgba(255,212,0,0.55)"
-        style={{ left: 100, bottom: 0, width: 590, zIndex: 20 }}
+    <AbsoluteFill style={{ background: C.obsidian }}>
+      <Img
+        src={staticFile('ep02_stroll/lawrence_editorial_bg.jpg')}
+        style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`, filter: 'contrast(1.08) saturate(1.1)' }}
       />
-      <div style={{ position: 'absolute', right: 110, top: 140, width: 1020, textAlign: 'right', zIndex: 30 }}>
+      <AbsoluteFill
+        style={{
+          background:
+            'linear-gradient(90deg, rgba(140,14,20,0.18) 0%, rgba(7,8,10,0.42) 45%, rgba(7,8,10,0.84) 100%)',
+        }}
+      />
+      <div style={{ position: 'absolute', right: 110, top: 135, width: 1020, textAlign: 'right', zIndex: 30 }}>
         <div
           style={{
             fontFamily: "'Archivo', sans-serif",
@@ -331,6 +337,7 @@ const E02FashionFortune: React.FC = () => {
             lineHeight: 0.95,
             color: C.yellow,
             transform: `scale(${0.9 + 0.1 * s})`,
+            textShadow: '0 10px 30px rgba(0,0,0,0.9)',
           }}
         >
           US$ 3,8 BI
@@ -339,12 +346,13 @@ const E02FashionFortune: React.FC = () => {
           style={{
             marginTop: 22,
             display: 'inline-block',
-            background: C.obsidian,
+            background: 'rgba(7,8,10,0.88)',
+            borderLeft: `6px solid ${C.crimson}`,
             color: C.cream,
             padding: '14px 28px',
             fontFamily: "'Plus Jakarta Sans', sans-serif",
             fontWeight: 800,
-            fontSize: 36,
+            fontSize: 34,
           }}
         >
           TOMMY HILFIGER • MICHAEL KORS • ASTON MARTIN
@@ -353,7 +361,7 @@ const E02FashionFortune: React.FC = () => {
       <Polaroid src="ep02_stroll/06_ferrari_250_gto.jpg" caption="FERRARI 250 GTO" width={360} rotate={-4} style={{ right: 490, bottom: 185, zIndex: 25 }} />
       <Polaroid src="ep02_stroll/07_faith_superyacht.jpg" caption="SUPERYACHT FAITH" width={360} rotate={4} style={{ right: 110, bottom: 185, zIndex: 26 }} />
       <LowerCaption text="A ORIGEM DA FORTUNA BILIONÁRIA NA MODA GLOBAL" accent={C.yellow} />
-      <FilmOverlay noir={false} />
+      <FilmOverlay noir />
     </AbsoluteFill>
   );
 };
@@ -385,26 +393,55 @@ const E04Lance80m: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame, fps, config: { damping: 13, stiffness: 125 } });
+  const z = interpolate(frame, [0, 120], [1.0, 1.05], clamp);
   return (
-    <AbsoluteFill>
-      <F1RedCarbonBg />
-      <StudioCutout
-        src="ep02_stroll/lance_stroll_cutout.png"
-        noir={false}
-        rimColor="rgba(255,212,0,0.55)"
-        style={{ left: 90, bottom: 0, width: 640, zIndex: 20 }}
+    <AbsoluteFill style={{ background: C.obsidian }}>
+      <Img
+        src={staticFile('ep02_stroll/lance_editorial_bg.jpg')}
+        style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})` }}
       />
-      <div style={{ position: 'absolute', right: 105, top: 165, width: 980, textAlign: 'right', zIndex: 30 }}>
-        <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 28, color: C.cream }}>INVESTIMENTO NA BASE + WILLIAMS (2017–2018)</div>
-        <div style={{ fontFamily: "'Archivo', sans-serif", fontWeight: 900, fontSize: 185, color: C.yellow, lineHeight: 0.92, marginTop: 14, transform: `scale(${0.88 + 0.12 * s})` }}>
+      <AbsoluteFill
+        style={{
+          background:
+            'linear-gradient(90deg, rgba(7,8,10,0.06) 0%, rgba(7,8,10,0.34) 44%, rgba(7,8,10,0.82) 100%)',
+        }}
+      />
+      <div style={{ position: 'absolute', right: 105, top: 155, width: 980, textAlign: 'right', zIndex: 30 }}>
+        <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 28, color: C.cream, textShadow: '0 4px 16px rgba(0,0,0,0.9)' }}>
+          INVESTIMENTO NA BASE + WILLIAMS (2017–2018)
+        </div>
+        <div
+          style={{
+            fontFamily: "'Archivo', sans-serif",
+            fontWeight: 900,
+            fontSize: 185,
+            color: C.yellow,
+            lineHeight: 0.92,
+            marginTop: 14,
+            transform: `scale(${0.88 + 0.12 * s})`,
+            textShadow: '0 12px 34px rgba(0,0,0,0.9)',
+          }}
+        >
           US$ 80M
         </div>
-        <div style={{ marginTop: 24, display: 'inline-block', background: C.obsidian, color: C.cream, padding: '14px 30px', fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 800, fontSize: 36 }}>
+        <div
+          style={{
+            marginTop: 24,
+            display: 'inline-block',
+            background: 'rgba(7,8,10,0.88)',
+            borderLeft: `6px solid ${C.crimson}`,
+            color: C.cream,
+            padding: '14px 30px',
+            fontFamily: "'Plus Jakarta Sans', sans-serif",
+            fontWeight: 800,
+            fontSize: 34,
+          }}
+        >
           PREMA F3 • TESTES PRIVADOS • ESTREIA AOS 18 ANOS
         </div>
       </div>
       <LowerCaption text="A CONTA MILIONÁRIA PARA COLOCAR LANCE STROLL NO GRID" accent={C.yellow} />
-      <FilmOverlay noir={false} />
+      <FilmOverlay noir />
     </AbsoluteFill>
   );
 };
@@ -611,30 +648,37 @@ const E10OutroCta: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame, fps, config: { damping: 14, stiffness: 120 } });
+  const z = interpolate(frame, [0, 120], [1.0, 1.04], clamp);
   return (
     <AbsoluteFill style={{ background: C.obsidian }}>
-      <AstonGreenNoirBg />
-      <StudioCutout src="ep02_stroll/lawrence_stroll_cutout.png" noir={false} style={{ left: 90, bottom: 0, width: 470, zIndex: 20 }} />
-      <StudioCutout src="ep02_stroll/fernando_alonso_cutout.png" noir={false} style={{ right: 90, bottom: 0, width: 470, zIndex: 20 }} />
-      <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', zIndex: 35, paddingBottom: 60 }}>
-        <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 28, color: C.yellow, letterSpacing: '0.18em', marginBottom: 18 }}>
+      <Img
+        src={staticFile('ep02_stroll/lawrence_editorial_bg.jpg')}
+        style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`, filter: 'brightness(0.85)' }}
+      />
+      <AbsoluteFill
+        style={{
+          background:
+            'linear-gradient(90deg, rgba(7,8,10,0.12) 0%, rgba(7,8,10,0.52) 45%, rgba(7,8,10,0.88) 100%)',
+        }}
+      />
+      <div style={{ position: 'absolute', right: 110, top: 210, width: 980, textAlign: 'right', zIndex: 35 }}>
+        <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 28, color: C.yellow, letterSpacing: '0.18em', marginBottom: 20 }}>
           SOB A VISEIRA • FÓRMULA 1
         </div>
         <div
           style={{
             fontFamily: "'Archivo', sans-serif",
             fontWeight: 900,
-            fontSize: 78,
+            fontSize: 82,
             color: C.cream,
-            textAlign: 'center',
-            maxWidth: 880,
             lineHeight: 1.04,
             transform: `scale(${0.92 + 0.08 * s})`,
+            textShadow: '0 10px 28px rgba(0,0,0,0.9)',
           }}
         >
           ASTON MARTIN VAI SER CAMPEÃ COM NEWEY?
         </div>
-        <div style={{ marginTop: 34, background: C.crimson, color: C.cream, padding: '16px 40px', fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 800, fontSize: 34 }}>
+        <div style={{ marginTop: 36, display: 'inline-block', background: C.crimson, color: C.cream, padding: '16px 40px', fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 800, fontSize: 34 }}>
           COMENTE E INSCREVA-SE NO CANAL
         </div>
       </div>
