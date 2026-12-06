@@ -16,6 +16,7 @@ import { EditorialCollage } from './compositions/EditorialCollage';
 import { HookEP01_16x9 } from './compositions/HookEP01_16x9';
 import { NoirDiorama9x16 } from './compositions/NoirDiorama9x16';
 import { EP01BrawnGP16x9 } from './compositions/EP01BrawnGP16x9';
+import { EP02Stroll16x9 } from './compositions/EP02Stroll16x9';
 
 const DEFAULT_TELEMETRIA_PROPS: TelemetriaFastF1Props = {
   title: 'VERSTAPPEN vs PÉREZ • TELEMETRIA',
@@ -250,6 +251,15 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ sceneId: 's01_hook_noir' as const }}
+      />
+      <Composition
+        id="EP02-Stroll-16x9"
+        component={EP02Stroll16x9}
+        durationInFrames={120}
+        fps={VIDEO_FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ sceneId: 'e01_hook_80m_32b' as const }}
       />
     </>
   );
