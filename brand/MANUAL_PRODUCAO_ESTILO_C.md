@@ -94,3 +94,21 @@ Nenhum vídeo é marcado como pronto ou entregue no Drive sem passar nos **10 it
 - [ ] **8. Áudio PT-BR Limpo (`Algenib`):** Zero picotes mid-speech, timbre uniforme, pronúncia PT-BR correta, `-14 LUFS` / `-1,3 dBTP`.
 - [ ] **9. Tarjas & Paleta:** Todas as tarjas PT-BR legíveis dentro da caixa preta (zero corte lateral, zero bug de `%`) e paleta F1 coerente (zero fundo azul fora de contexto).
 - [ ] **10. Higienização & Sync:** `0` sessões ativas no Google Colab (`colab ls`), arquivos finais atualizados no Google Drive (`04_entregaveis_16x9/` + grade QA em `03_assets_e_qa/`) e scripts/QA commitados no GitHub (`origin/main`).
+
+---
+
+## 4. Padrão Obrigatório para Shorts (`9:16`) — Validação com Skills (`SEMPRE`)
+
+**PROIBIDO** cortar trechos soltos do meio do vídeo longo sem contexto (*"sem pé nem cabeça"*). Todo Short do canal **deve** passar obrigatoriamente pelas 3 skills antes de qualquer renderização:
+
+1. **`yt-shorts` (Seleção & Autonomia Narrativa):**
+   - O Short precisa **sobreviver 100% sozinho** para quem nunca viu o vídeo longo: **Início autocontido** (quem, quando e qual o conflito) → **Virada/Prova** → **Fechamento com Loop** (a última frase prepara a primeira).
+   - **OBRIGATÓRIO escrever uma NOVA primeira frase** (hook dedicado ao espectador frio do feed de Shorts) — jamais aproveitar uma frase do meio do vídeo que depende do minuto anterior.
+   - Gerar narração contínua própria em **`Algenib` PT-BR** (com dicionário fonético e `faster-whisper`) para o roteiro autocontido do Short, garantindo início, meio, fim e loop sem emendas artificiais.
+2. **`yt-script` (`hookscore.py`):**
+   - Testar opções de abertura no `skills/youtube-agent-skill/skills/yt-script/hookscore.py` (abertura com pergunta/lacuna de curiosidade, endereço direto `você`, número concreto e zero spoiler da resposta).
+3. **`yt-package` (`title.py`):**
+   - Validar o par **Título (`<= 40 caracteres`, meta `100/100`) + Texto de Tela (`0–2s`, máx. 3 palavras, palavras diferentes do título e da fala)** via `skills/youtube-agent-skill/skills/yt-package/title.py`.
+4. **Gate de Aprovação Antes do Render:**
+   - Apresentar os roteiros validados (hook, texto de tela, corpo, loop e scores) ao criador para aprovação (**aprovar ou ajustar**) antes de renderizar e subir na pasta `05_shorts_9x16/`.
+
