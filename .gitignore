@@ -44,3 +44,9 @@ projects/*/out/stills/
 projects/*/assets/audio/*.pcm
 templates/remotion/public/ferrari_lambo/*.wav
 templates/remotion/public/ep01_hook/*.wav
+
+# OAuth credentials & YouTube API tokens (NEVER commit!)
+secrets/
+*client_secret*.json
+*yt_*token*.json
+token*.json
