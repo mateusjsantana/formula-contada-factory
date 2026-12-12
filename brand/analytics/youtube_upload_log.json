@@ -1,0 +1,77 @@
+{
+  "ep01_fixed": true,
+  "uploads": {
+    "ep02_master_16x9": {
+      "video_id": "uzp-n11jz0A",
+      "url": "https://studio.youtube.com/video/uzp-n11jz0A/edit",
+      "title": "Quanto o Pai de Stroll Gastou na F1?",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-12T21:00:00Z",
+      "brt_label": "Sábado 12/12 às 18:00 BRT",
+      "thumbnail": "ok"
+    },
+    "ep03_master_16x9": {
+      "video_id": "lRTAjhC0izU",
+      "url": "https://studio.youtube.com/video/lRTAjhC0izU/edit",
+      "title": "Como Verstappen Gasta R$ 400M por Ano",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T21:00:00Z",
+      "brt_label": "Domingo 13/12 às 18:00 BRT",
+      "thumbnail": "ok"
+    },
+    "ep02_short01": {
+      "video_id": "3gGFBzlYHeA",
+      "url": "https://studio.youtube.com/video/3gGFBzlYHeA/edit",
+      "title": "Quanto Custou Colocar Stroll na F1?",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-12T15:00:00Z",
+      "brt_label": "Sábado 12/12 às 12:00 BRT",
+      "thumbnail": "none"
+    },
+    "ep02_short02": {
+      "video_id": "76KrC3Hh92E",
+      "url": "https://studio.youtube.com/video/76KrC3Hh92E/edit",
+      "title": "O Iate de US$ 200M do Dono da Aston",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-12T23:30:00Z",
+      "brt_label": "Sábado 12/12 às 20:30 BRT",
+      "thumbnail": "none"
+    },
+    "ep02_short03": {
+      "video_id": "_xTocZYHVNY",
+      "url": "https://studio.youtube.com/video/_xTocZYHVNY/edit",
+      "title": "Como £90M Viraram US$ 3,2 Bi na F1",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T14:00:00Z",
+      "brt_label": "Domingo 13/12 às 11:00 BRT",
+      "thumbnail": "none"
+    },
+    "ep03_short01": {
+      "video_id": "jzj_90bepao",
+      "url": "https://studio.youtube.com/video/jzj_90bepao/edit",
+      "title": "O Jato de US$ 50M de Max Verstappen",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T18:00:00Z",
+      "brt_label": "Domingo 13/12 às 15:00 BRT",
+      "thumbnail": "none"
+    },
+    "ep03_short02": {
+      "video_id": "-GXHKfDBgPw",
+      "url": "https://studio.youtube.com/video/-GXHKfDBgPw/edit",
+      "title": "Por Que Verstappen Paga 0% de Imposto",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T23:30:00Z",
+      "brt_label": "Domingo 13/12 às 20:30 BRT",
+      "thumbnail": "none"
+    },
+    "ep03_short03": {
+      "video_id": "X2wGrT_EHMI",
+      "url": "https://studio.youtube.com/video/X2wGrT_EHMI/edit",
+      "title": "Em 2012, Jos Deixou Max num Posto",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-14T15:00:00Z",
+      "brt_label": "Segunda 14/12 às 12:00 BRT",
+      "thumbnail": "none"
+    }
+  }
+}
