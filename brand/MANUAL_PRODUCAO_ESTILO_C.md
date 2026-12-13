@@ -38,7 +38,8 @@ Cada episódio longo (**`8m 15s – 9m 30s`**, ideal para desbloquear anúncios 
    - **Estrutura narrativa (6 atos):** Gancho + Entrada Imediata (`0:00–0:30`) → Setup/Crise → Segredo Técnico/Financeiro → Choque na Pista/Bastidores → Virada Humana → Payoff + CTA (`Últimos 10–15s`).
 2. **Dicionário Fonético PT-BR obrigatório antes do TTS:** Substituir termos que induzem sotaque inglês no TTS (`paddock` → `padóque`, `downforce` → `carga aerodinâmica`, `Brawn GP` → `Bráun Gê Pê`, `Ross Brawn` → `Róss Bráun`, `Jenson Button` → `Jênson Bâton`, `Vettel` → `Fétel`, `Brackley` → `Brécli`, etc.).
 3. **Síntese Vocal (`models/gemini-3.8-flash-tts` — voz `Algenib`):**
-   - Gerar em **poucos blocos contínuos longos** (3 a 5 blocos para um vídeo de 8–10 min) para travar o timbre e evitar oscilações entre frases.
+   - **REGRA CRÍTICA GEMINI 3.8 TTS:** Enviar **APENAS o texto puro falado em PT-BR** dentro de `contents` (jamais colar prompt de direção como *"Narre em português..."* dentro de `parts[0].text`, pois o 3.8 lê o prompt em voz alta, e ele rejeita `systemInstruction`). Sempre rodar `assert` no Whisper verificando zero vazamento de instrução!
+   - Gerar em **poucos blocos contínuos longos** (3 a 5 blocos) para travar o timbre e evitar oscilações entre frases.
    - **PROIBIDO** usar `silenceremove=stop_periods=-1` no meio da fala (causa voz picotada). Cortar apenas silêncio inicial/final em `-50 dB`.
    - Nivelar cada bloco individualmente em `-16 LUFS` antes da concatenação com respiro natural (`0,25–0,40s` entre atos).
 4. **Masterização Final:** BGM em 3 atos com *sidechain ducking* suave sob a voz → normalização final **`-14 LUFS` (±0,3)**, **`-1,3 dBTP`**, **`LRA <= 4,5 LU`**, `48 kHz` (`AAC 192k` no MP4).
