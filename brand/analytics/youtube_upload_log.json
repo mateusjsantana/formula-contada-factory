@@ -72,6 +72,30 @@
       "publishAt": "2026-12-14T15:00:00Z",
       "brt_label": "Segunda 14/12 às 12:00 BRT",
       "thumbnail": "none"
+    },
+    "ep01_short01": {
+      "video_id": "0Tx8__Dz5s4",
+      "url": "https://studio.youtube.com/video/0Tx8__Dz5s4/edit",
+      "title": "A Brecha de 2 Linhas Que Humilhou a F1",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-14T21:00:00Z",
+      "brt_label": "Segunda 14/12 às 18:00 BRT"
+    },
+    "ep01_short02": {
+      "video_id": "oc1Td3L74ro",
+      "url": "https://studio.youtube.com/video/oc1Td3L74ro/edit",
+      "title": "O Dia em que a Ferrari Tentou Banir a Brawn",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-15T15:00:00Z",
+      "brt_label": "Terça 15/12 às 12:00 BRT"
+    },
+    "ep01_short03": {
+      "video_id": "B77DM-xiNZU",
+      "url": "https://studio.youtube.com/video/B77DM-xiNZU/edit",
+      "title": "Como 1 Libra Virou £110 Milhões na F1",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-15T21:00:00Z",
+      "brt_label": "Terça 15/12 às 18:00 BRT"
     }
   }
 }

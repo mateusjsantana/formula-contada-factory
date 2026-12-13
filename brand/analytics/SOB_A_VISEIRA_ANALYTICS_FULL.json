@@ -1,0 +1,1346 @@
+{
+  "synced_at_utc": "2026-12-13T13:35:54.529821+00:00",
+  "channel": {
+    "viewCount": "415",
+    "subscriberCount": "1",
+    "hiddenSubscriberCount": false,
+    "videoCount": "4"
+  },
+  "videos": [
+    {
+      "id": "76KrC3Hh92E",
+      "title": "O Iate de US$ 200M do Dono da Aston",
+      "publishedAt": "2026-12-12T23:30:37Z",
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT43S",
+      "views": 1155,
+      "likes": 30,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "uzp-n11jz0A",
+      "title": "Quanto o Pai de Stroll Gastou na F1?",
+      "publishedAt": "2026-12-12T20:00:27Z",
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT6M40S",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "3gGFBzlYHeA",
+      "title": "Quanto Custou Colocar Stroll na F1?",
+      "publishedAt": "2026-12-12T15:00:12Z",
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT37S",
+      "views": 857,
+      "likes": 11,
+      "comments": 1,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "X2wGrT_EHMI",
+      "title": "Em 2012, Jos Deixou Max num Posto",
+      "publishedAt": "2026-12-12T02:43:29Z",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-14T15:00:00Z",
+      "duration": "PT45S",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "-GXHKfDBgPw",
+      "title": "Por Que Verstappen Paga 0% de Imposto",
+      "publishedAt": "2026-12-12T02:43:26Z",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T23:30:00Z",
+      "duration": "PT40S",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "jzj_90bepao",
+      "title": "O Jato de US$ 50M de Max Verstappen",
+      "publishedAt": "2026-12-12T02:43:22Z",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T18:00:00Z",
+      "duration": "PT50S",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "_xTocZYHVNY",
+      "title": "Como £90M Viraram US$ 3,2 Bi na F1",
+      "publishedAt": "2026-12-12T02:43:19Z",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T14:00:00Z",
+      "duration": "PT50S",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "lRTAjhC0izU",
+      "title": "Como Verstappen Gasta R$ 400M por Ano",
+      "publishedAt": "2026-12-12T02:43:00Z",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T21:00:00Z",
+      "duration": "PT8M30S",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    },
+    {
+      "id": "BvkkoIGXLZQ",
+      "title": "Por Que Este Carro Genial de 2009 Foi Banido",
+      "publishedAt": "2026-12-06T15:30:12Z",
+      "privacyStatus": "public",
+      "publishAt": null,
+      "duration": "PT6M16S",
+      "views": 115,
+      "likes": 1,
+      "comments": 0,
+      "defaultLanguage": "pt-BR",
+      "defaultAudioLanguage": "pt-BR"
+    }
+  ],
+  "overview": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewDuration",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewPercentage",
+        "columnType": "METRIC",
+        "dataType": "FLOAT"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersLost",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "likes",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "shares",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "comments",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        111,
+        49,
+        115,
+        30.79,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "by_video": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "video",
+        "columnType": "DIMENSION",
+        "dataType": "STRING"
+      },
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewDuration",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewPercentage",
+        "columnType": "METRIC",
+        "dataType": "FLOAT"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "likes",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "comments",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "shares",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        "BvkkoIGXLZQ",
+        111,
+        49,
+        115,
+        30.79,
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "by_day": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "day",
+        "columnType": "DIMENSION",
+        "dataType": "STRING"
+      },
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        "2026-11-29",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-11-30",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-01",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-02",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-03",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-04",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-05",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-06",
+        11,
+        27,
+        0
+      ],
+      [
+        "2026-12-07",
+        31,
+        8,
+        0
+      ],
+      [
+        "2026-12-08",
+        30,
+        2,
+        0
+      ],
+      [
+        "2026-12-09",
+        31,
+        11,
+        0
+      ],
+      [
+        "2026-12-10",
+        8,
+        0,
+        0
+      ]
+    ]
+  },
+  "by_country": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "country",
+        "columnType": "DIMENSION",
+        "dataType": "STRING"
+      },
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewPercentage",
+        "columnType": "METRIC",
+        "dataType": "FLOAT"
+      }
+    ],
+    "rows": []
+  },
+  "by_device": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "deviceType",
+        "columnType": "DIMENSION",
+        "dataType": "STRING"
+      },
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewPercentage",
+        "columnType": "METRIC",
+        "dataType": "FLOAT"
+      }
+    ],
+    "rows": [
+      [
+        "MOBILE",
+        74,
+        23,
+        34.25
+      ],
+      [
+        "DESKTOP",
+        29,
+        5,
+        14.96
+      ],
+      [
+        "TV",
+        7,
+        19,
+        41.92
+      ],
+      [
+        "TABLET",
+        1,
+        1,
+        19.63
+      ]
+    ]
+  },
+  "traffic_all": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "insightTrafficSourceType",
+        "columnType": "DIMENSION",
+        "dataType": "STRING"
+      },
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        "SUBSCRIBER",
+        99,
+        21
+      ],
+      [
+        "RELATED_VIDEO",
+        12,
+        28
+      ],
+      [
+        "NO_LINK_OTHER",
+        0,
+        0
+      ]
+    ]
+  },
+  "per_video_details": {
+    "76KrC3Hh92E": {
+      "title": "O Iate de US$ 200M do Dono da Aston",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": []
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": []
+      }
+    },
+    "uzp-n11jz0A": {
+      "title": "Quanto o Pai de Stroll Gastou na F1?",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": []
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": []
+      }
+    },
+    "3gGFBzlYHeA": {
+      "title": "Quanto Custou Colocar Stroll na F1?",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": []
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": []
+      }
+    },
+    "-GXHKfDBgPw": {
+      "title": "Por Que Verstappen Paga 0% de Imposto",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": []
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": []
+      }
+    },
+    "jzj_90bepao": {
+      "title": "O Jato de US$ 50M de Max Verstappen",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": []
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": []
+      }
+    },
+    "_xTocZYHVNY": {
+      "title": "Como £90M Viraram US$ 3,2 Bi na F1",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": []
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": []
+      }
+    },
+    "lRTAjhC0izU": {
+      "title": "Como Verstappen Gasta R$ 400M por Ano",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": []
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": []
+      }
+    },
+    "BvkkoIGXLZQ": {
+      "title": "Por Que Este Carro Genial de 2009 Foi Banido",
+      "retention": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "elapsedVideoTimeRatio",
+            "columnType": "DIMENSION",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "audienceWatchRatio",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          },
+          {
+            "name": "relativeRetentionPerformance",
+            "columnType": "METRIC",
+            "dataType": "FLOAT"
+          }
+        ],
+        "rows": [
+          [
+            0.01,
+            1,
+            0.2279
+          ],
+          [
+            0.02,
+            0.9523999999999999,
+            0.16485
+          ],
+          [
+            0.03,
+            0.9048,
+            0.12475000000000003
+          ],
+          [
+            0.04,
+            0.9048,
+            0.11090000000000005
+          ],
+          [
+            0.05,
+            0.7619,
+            0.10229999999999995
+          ],
+          [
+            0.06,
+            0.7143,
+            0.09615000000000001
+          ],
+          [
+            0.07,
+            0.619,
+            0.09255000000000002
+          ],
+          [
+            0.08,
+            0.5238,
+            0.09000000000000002
+          ],
+          [
+            0.09,
+            0.4286,
+            0.08814999999999995
+          ],
+          [
+            0.1,
+            0.4286,
+            0.0872
+          ],
+          [
+            0.11,
+            0.381,
+            0.08740000000000003
+          ],
+          [
+            0.12,
+            0.381,
+            0.08875
+          ],
+          [
+            0.13,
+            0.4286,
+            0.09145000000000003
+          ],
+          [
+            0.14,
+            0.381,
+            0.09560000000000002
+          ],
+          [
+            0.15,
+            0.381,
+            0.10115000000000002
+          ],
+          [
+            0.16,
+            0.381,
+            0.10830000000000001
+          ],
+          [
+            0.17,
+            0.3333,
+            0.1175
+          ],
+          [
+            0.18,
+            0.3333,
+            0.1291
+          ],
+          [
+            0.19,
+            0.3333,
+            0.14415
+          ],
+          [
+            0.2,
+            0.3333,
+            0.16485
+          ],
+          [
+            0.21,
+            0.2857,
+            0.19030000000000002
+          ],
+          [
+            0.22,
+            0.2857,
+            0.2167
+          ],
+          [
+            0.23,
+            0.2857,
+            0.24420000000000003
+          ],
+          [
+            0.24,
+            0.2857,
+            0.275
+          ],
+          [
+            0.25,
+            0.2857,
+            0.30920000000000003
+          ],
+          [
+            0.26,
+            0.2857,
+            0.34509999999999996
+          ],
+          [
+            0.27,
+            0.2857,
+            0.38115
+          ],
+          [
+            0.28,
+            0.2857,
+            0.4154
+          ],
+          [
+            0.29,
+            0.2857,
+            0.4454
+          ],
+          [
+            0.3,
+            0.2857,
+            0.4692
+          ],
+          [
+            0.31,
+            0.2857,
+            0.48615
+          ],
+          [
+            0.32,
+            0.2857,
+            0.4959
+          ],
+          [
+            0.33,
+            0.2857,
+            0.49955
+          ],
+          [
+            0.34,
+            0.2857,
+            0.5003
+          ],
+          [
+            0.35,
+            0.2857,
+            0.5004
+          ],
+          [
+            0.36,
+            0.2857,
+            0.5004
+          ],
+          [
+            0.37,
+            0.2857,
+            0.5004
+          ],
+          [
+            0.38,
+            0.2857,
+            0.50025
+          ],
+          [
+            0.39,
+            0.3333,
+            0.4993
+          ],
+          [
+            0.4,
+            0.3333,
+            0.4947
+          ],
+          [
+            0.41,
+            0.3333,
+            0.4825
+          ],
+          [
+            0.42,
+            0.3333,
+            0.46155
+          ],
+          [
+            0.43,
+            0.3333,
+            0.4317
+          ],
+          [
+            0.44,
+            0.3333,
+            0.39435
+          ],
+          [
+            0.45,
+            0.3333,
+            0.3527
+          ],
+          [
+            0.46,
+            0.2857,
+            0.31005
+          ],
+          [
+            0.47,
+            0.2857,
+            0.26995
+          ],
+          [
+            0.48,
+            0.2857,
+            0.23575000000000002
+          ],
+          [
+            0.49,
+            0.2857,
+            0.2087
+          ],
+          [
+            0.5,
+            0.2857,
+            0.1885
+          ],
+          [
+            0.51,
+            0.2857,
+            0.17454999999999998
+          ],
+          [
+            0.52,
+            0.2857,
+            0.16625
+          ],
+          [
+            0.53,
+            0.2857,
+            0.16295000000000004
+          ],
+          [
+            0.54,
+            0.23809999999999998,
+            0.16450000000000004
+          ],
+          [
+            0.55,
+            0.23809999999999998,
+            0.17060000000000003
+          ],
+          [
+            0.56,
+            0.23809999999999998,
+            0.18105
+          ],
+          [
+            0.57,
+            0.23809999999999998,
+            0.19579999999999997
+          ],
+          [
+            0.58,
+            0.23809999999999998,
+            0.21484999999999999
+          ],
+          [
+            0.59,
+            0.23809999999999998,
+            0.23804999999999998
+          ],
+          [
+            0.6,
+            0.23809999999999998,
+            0.2649
+          ],
+          [
+            0.61,
+            0.23809999999999998,
+            0.29410000000000003
+          ],
+          [
+            0.62,
+            0.23809999999999998,
+            0.3234
+          ],
+          [
+            0.63,
+            0.23809999999999998,
+            0.3509
+          ],
+          [
+            0.64,
+            0.23809999999999998,
+            0.37565
+          ],
+          [
+            0.65,
+            0.23809999999999998,
+            0.39715
+          ],
+          [
+            0.66,
+            0.23809999999999998,
+            0.4153
+          ],
+          [
+            0.67,
+            0.23809999999999998,
+            0.4306
+          ],
+          [
+            0.68,
+            0.23809999999999998,
+            0.4451
+          ],
+          [
+            0.69,
+            0.23809999999999998,
+            0.4589
+          ],
+          [
+            0.7,
+            0.23809999999999998,
+            0.4684
+          ],
+          [
+            0.71,
+            0.23809999999999998,
+            0.47395
+          ],
+          [
+            0.72,
+            0.23809999999999998,
+            0.4777
+          ],
+          [
+            0.73,
+            0.23809999999999998,
+            0.4803
+          ],
+          [
+            0.74,
+            0.23809999999999998,
+            0.48195
+          ],
+          [
+            0.75,
+            0.23809999999999998,
+            0.48295
+          ],
+          [
+            0.76,
+            0.23809999999999998,
+            0.4833
+          ],
+          [
+            0.77,
+            0.23809999999999998,
+            0.4831
+          ],
+          [
+            0.78,
+            0.23809999999999998,
+            0.48215
+          ],
+          [
+            0.79,
+            0.23809999999999998,
+            0.48045
+          ],
+          [
+            0.8,
+            0.23809999999999998,
+            0.4779
+          ],
+          [
+            0.81,
+            0.23809999999999998,
+            0.4742
+          ],
+          [
+            0.82,
+            0.23809999999999998,
+            0.4691
+          ],
+          [
+            0.83,
+            0.23809999999999998,
+            0.4621
+          ],
+          [
+            0.84,
+            0.23809999999999998,
+            0.4522
+          ],
+          [
+            0.85,
+            0.23809999999999998,
+            0.43875
+          ],
+          [
+            0.86,
+            0.23809999999999998,
+            0.42095
+          ],
+          [
+            0.87,
+            0.23809999999999998,
+            0.39825
+          ],
+          [
+            0.88,
+            0.23809999999999998,
+            0.37065000000000003
+          ],
+          [
+            0.89,
+            0.23809999999999998,
+            0.3389
+          ],
+          [
+            0.9,
+            0.23809999999999998,
+            0.30484999999999995
+          ],
+          [
+            0.91,
+            0.23809999999999998,
+            0.27115
+          ],
+          [
+            0.92,
+            0.23809999999999998,
+            0.24019999999999997
+          ],
+          [
+            0.93,
+            0.23809999999999998,
+            0.2133
+          ],
+          [
+            0.94,
+            0.23809999999999998,
+            0.19055
+          ],
+          [
+            0.95,
+            0.23809999999999998,
+            0.17149999999999999
+          ],
+          [
+            0.96,
+            0.23809999999999998,
+            0.1558
+          ],
+          [
+            0.97,
+            0.23809999999999998,
+            0.14315
+          ],
+          [
+            0.98,
+            0.1905,
+            0.1331
+          ],
+          [
+            0.99,
+            0.1429,
+            0.12520000000000003
+          ],
+          [
+            1,
+            0.1429,
+            0.11995
+          ]
+        ]
+      },
+      "traffic": {
+        "kind": "youtubeAnalytics#resultTable",
+        "columnHeaders": [
+          {
+            "name": "insightTrafficSourceType",
+            "columnType": "DIMENSION",
+            "dataType": "STRING"
+          },
+          {
+            "name": "views",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          },
+          {
+            "name": "estimatedMinutesWatched",
+            "columnType": "METRIC",
+            "dataType": "INTEGER"
+          }
+        ],
+        "rows": [
+          [
+            "SUBSCRIBER",
+            99,
+            21
+          ],
+          [
+            "RELATED_VIDEO",
+            12,
+            28
+          ],
+          [
+            "NO_LINK_OTHER",
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

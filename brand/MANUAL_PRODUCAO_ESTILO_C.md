@@ -30,11 +30,15 @@ Cada episódio longo (**`8m 15s – 9m 30s`**, ideal para desbloquear anúncios 
    - **Thumbnail `1280x720` PNG:** Pessoa real protagonista (sem confundir o rosto!) + carro/elemento técnico + logo da equipe quando relevante + **no máximo 2–3 palavras** complementares que **não** repitam o título.
 4. Criar a pasta isolada do episódio (`videos/V00X_<Slug>/`) com as 5 subpastas padrão (`01_brief_e_fontes`, `02_roteiro_e_audio`, `03_assets_e_qa`, `04_entregaveis_16x9`, `05_shorts_9x16`) localmente e no Google Drive.
 
-### Fase 2 — Roteiro, Dicionário Fonético & Áudio Master (`Algenib`)
-1. **Estrutura narrativa (6 atos):** Hook & Promessa (`0:00–0:35`) → Crise/Setup → Segredo Técnico/Engenharia → Choque na Pista/Política → Virada/Protagonismo Humano → Payoff Financeiro/Legado + CTA (`Últimos 10–15s`).
+### Fase 2 — Roteiro, Dicionário Fonético & Áudio Master (`Gemini 3.8 Flash TTS`)
+1. **Regra dos 30s Anti-Hook-Leak (OBRIGATÓRIA — Lição Analytics EP01):**
+   - **PROIBIDO** usar sumário/índice no início (*"Nos próximos minutos, você vai ver X, Y e Z..."*) — isso gerou queda de `47,6%` nos primeiros 30s do EP01.
+   - `0:00–0:12`: gancho direto + número/conflito chocante; **`0:12` em diante: entrar imediatamente dentro da história real**.
+   - **Ritmo visual nos primeiros 30s:** cortes a cada **3–4 segundos** (jamais segurar 1 única cena Remotion parada por 10–16s na abertura).
+   - **Estrutura narrativa (6 atos):** Gancho + Entrada Imediata (`0:00–0:30`) → Setup/Crise → Segredo Técnico/Financeiro → Choque na Pista/Bastidores → Virada Humana → Payoff + CTA (`Últimos 10–15s`).
 2. **Dicionário Fonético PT-BR obrigatório antes do TTS:** Substituir termos que induzem sotaque inglês no TTS (`paddock` → `padóque`, `downforce` → `carga aerodinâmica`, `Brawn GP` → `Bráun Gê Pê`, `Ross Brawn` → `Róss Bráun`, `Jenson Button` → `Jênson Bâton`, `Vettel` → `Fétel`, `Brackley` → `Brécli`, etc.).
-3. **Síntese Vocal (`Gemini 2.5 Flash TTS — Algenib`):**
-   - Gerar em **poucos blocos contínuos longos** (3 a 5 blocos para um vídeo de 6–10 min) para travar o timbre e evitar oscilações entre frases.
+3. **Síntese Vocal (`models/gemini-3.8-flash-tts` — voz `Algenib`):**
+   - Gerar em **poucos blocos contínuos longos** (3 a 5 blocos para um vídeo de 8–10 min) para travar o timbre e evitar oscilações entre frases.
    - **PROIBIDO** usar `silenceremove=stop_periods=-1` no meio da fala (causa voz picotada). Cortar apenas silêncio inicial/final em `-50 dB`.
    - Nivelar cada bloco individualmente em `-16 LUFS` antes da concatenação com respiro natural (`0,25–0,40s` entre atos).
 4. **Masterização Final:** BGM em 3 atos com *sidechain ducking* suave sob a voz → normalização final **`-14 LUFS` (±0,3)**, **`-1,3 dBTP`**, **`LRA <= 4,5 LU`**, `48 kHz` (`AAC 192k` no MP4).
@@ -68,16 +72,15 @@ Cada episódio longo (**`8m 15s – 9m 30s`**, ideal para desbloquear anúncios 
    - **Imagens & Recortes (`ZERO recorte fatiado amador`):** Nunca usar recortes com ombro/cabeça/orelha cortados na reta flutuando sobre fundo liso. Preferir **imagens editoriais full-bleed `16:9` de estúdio** (sujeito 100% inteiro no terço esquerdo + área escura limpa à direita) com os títulos e números animados do Remotion aplicados **diretamente sobre a imagem** com zoom Ken Burns suave.
    - **Grão de Filme:** Usar `grain_tile.png` estático leve (nunca SVG `feTurbulence` em CPU).
 2. **Estabilidade de Frame Obrigatória (`Anti-Tremor` — Lição do EP01 `4:11`):**
-   - Após renderizar qualquer cena Remotion (`150 frames`, `30fps`, `CRF 18`), rodar checagem automática de diferença pixel-a-pixel nos frames `70, 71, 72`:
-     - Se `d(70,71) > 2.5` e `d(70,72) < 1.0` (alternância par/ímpar de render paralelo no Chromium), **re-renderizar imediatamente com `--concurrency=1`** até `d(70,71) < 0.8`.
+   - Renderizar sempre com `--concurrency=1 --port=3111` e rodar checagem automática de diferença pixel-a-pixel nos frames `60, 61, 62` (`d12 < 2.5`).
 
-### Fase 5 — Montagem Frame-Locked & Tarjas PT-BR
+### Fase 5 — Montagem Frame-Locked & Visual Limpo (SEM Legendas nos Vídeos Longos)
 1. **Sincronia com Drift Zero (`0,000s`):**
    - Calcular para cada take o número exato de frames inteiros: `n_frames = round(end_s * 30) - round(start_s * 30)`.
-   - Passar `-frames:v <n_frames>` no FFmpeg em 100% dos takes, converter para MPEG-TS (`h264_mp4toannexb`) e concatenar com `-bsf:v h264_metadata=aud=insert -movflags +faststart`.
-2. **Tarjas Editoriais PT-BR (`Lower-Third`):**
-   - Barra lateral vermelha F1 (`#D92329`, `6px`), caixa preta translúcida (`0.82`) com **largura dinâmica** proporcional ao texto (`min(1760, max(540, len(label)*16 + 76))`) e texto creme `#EFE9DC`.
-   - **Regra FFmpeg `drawtext`:** Nunca colocar `%` sem escape no texto da tarja (o FFmpeg trata `%` como variável de expansão e apaga o texto).
+   - Passar `-frames:v <n_frames>` no FFmpeg em 100% dos takes, converter para MPEG-TS (`h264_mp4toannexb`) e concatenar com `-movflags +faststart`.
+2. **Vídeos Longos (`16:9`) 100% LIMPOS — SEM Legendas / Tarjas Inferiores (Decisão Permanente):**
+   - **NÃO colocar legendas nem tarjas de texto (`Lower-Third` / `LowerCaption`) sobre fotos e B-rolls nos vídeos longos `16:9`** — elas poluem e atrapalham a imersão documental.
+   - Manter a tela limpa, cinematográfica e respiro visual; textos/números aparecem **apenas integrados ao design das cenas Remotion de estúdio** (quando agregam dados concretos).
 
 ---
 
@@ -86,30 +89,33 @@ Cada episódio longo (**`8m 15s – 9m 30s`**, ideal para desbloquear anúncios 
 Nenhum vídeo é marcado como pronto ou entregue no Drive sem passar nos **10 itens** abaixo:
 
 - [ ] **1. Zero Repetições (`assert` em código):** 0 fotos repetidas, 0 cenas Remotion repetidas, 0 clipes de vídeo repetidos.
-- [ ] **2. Coerência Visual 100%:** Cada equipe/piloto/carro na tela corresponde exatamente ao que está sendo falado naquele segundo.
+- [ ] **2. Abertura Anti-Hook-Leak (0–30s):** Zero sumário (*"nos próximos minutos..."*), entrada direta na história aos `0:12`, cortes visuais a cada `3–4s`.
 - [ ] **3. Sincronia Whisper (`0,000s` drift):** `duracao_video == duracao_audio` (`±0,05s`) e capítulos do `seo_and_chapters.md` batendo exatamente com os cortes dos atos.
-- [ ] **4. Zero Logos F1 & Zero Wipes de Replay:** Todos os clipes `vid` recortados (`>= 1.21x`, `y=0`) e inspecionados **de 1 em 1 segundo** (sem logo F1 nos cantos e sem vinheta de replay no meio do clipe).
-- [ ] **5. Zero Textos em Inglês:** Nenhum card/legenda em inglês visível em clipes de transmissão ou pódios.
-- [ ] **6. Zero Rostos Cortados:** Grade completa de QA (`epXX_all_shots_qa.jpg`) inspecionada visualmente com 100% de cabeças/olhos inteiros.
-- [ ] **7. Zero Tremor no Remotion:** Verificação automatizada `max_diff < 1.2` em todas as cenas Remotion no MP4 final.
-- [ ] **8. Áudio PT-BR Limpo (`Algenib`):** Zero picotes mid-speech, timbre uniforme, pronúncia PT-BR correta, `-14 LUFS` / `-1,3 dBTP`.
-- [ ] **9. Tarjas & Paleta:** Todas as tarjas PT-BR legíveis dentro da caixa preta (zero corte lateral, zero bug de `%`) e paleta F1 coerente (zero fundo azul fora de contexto).
-- [ ] **10. Higienização & Sync:** `0` sessões ativas no Google Colab (`colab ls`), arquivos finais atualizados no Google Drive (`04_entregaveis_16x9/` + grade QA em `03_assets_e_qa/`) e scripts/QA commitados no GitHub (`origin/main`).
+- [ ] **4. Zero Logos F1, Zero Outros & Auditoria 5-Pontos:** Todos os clipes `vid` respeitam `ss >= 4s` e `ss + dur <= src_dur - 12s`, crop `1.21x` (`y=0`) e auditoria visual `all_vids_5pt_audit.jpg` (`2%, 25%, 50%, 78%, 97%`).
+- [ ] **5. Zero Textos em Inglês & Zero Recortes Amadores:** Nenhum texto em inglês em B-rolls; todas as cenas Remotion em full-bleed de estúdio.
+- [ ] **6. Vídeos Longos `16:9` Sem Legendas/Tarjas:** Tela cinematográfica limpa em 100% das fotos e B-rolls.
+- [ ] **7. Zero Tremor no Remotion:** Verificação automatizada `d12 < 2.5` em todas as cenas Remotion no MP4 final.
+- [ ] **8. Áudio PT-BR Limpo (`Gemini 3.8 Flash TTS`):** Zero picotes mid-speech, timbre uniforme, pronúncia PT-BR correta, `-14 LUFS` / `-1,3 dBTP`.
+- [ ] **9. Shorts `9:16` na Zona Segura Elevada:** Legendas cinéticas em `y = 1230` (mínimo `550px` acima da borda inferior) e CTA em `y = 1430` — zero corte pela UI do YouTube Shorts no celular.
+- [ ] **10. Higienização & Sync:** `0` sessões ativas no Google Colab (`colab ls`), idioma `pt-BR` (áudio e texto) no YouTube Studio, arquivos no Drive e scripts commitados no GitHub.
 
 ---
 
 ## 4. Padrão Obrigatório para Shorts (`9:16`) — Validação com Skills (`SEMPRE`)
 
-**PROIBIDO** cortar trechos soltos do meio do vídeo longo sem contexto (*"sem pé nem cabeça"*). Todo Short do canal **deve** passar obrigatoriamente pelas 3 skills antes de qualquer renderização:
+**PROIBIDO** cortar trechos soltos do meio do vídeo longo sem contexto. Todo Short do canal **deve** passar obrigatoriamente pelas 3 skills antes de qualquer renderização:
 
 1. **`yt-shorts` (Seleção & Autonomia Narrativa):**
-   - O Short precisa **sobreviver 100% sozinho** para quem nunca viu o vídeo longo: **Início autocontido** (quem, quando e qual o conflito) → **Virada/Prova** → **Fechamento com Loop** (a última frase prepara a primeira).
-   - **OBRIGATÓRIO escrever uma NOVA primeira frase** (hook dedicado ao espectador frio do feed de Shorts) — jamais aproveitar uma frase do meio do vídeo que depende do minuto anterior.
-   - Gerar narração contínua própria em **`Algenib` PT-BR** (com dicionário fonético e `faster-whisper`) para o roteiro autocontido do Short, garantindo início, meio, fim e loop sem emendas artificiais.
+   - O Short precisa **sobreviver 100% sozinho** para quem nunca viu o vídeo longo: **Início autocontido** → **Virada/Prova** → **Fechamento com Loop**.
+   - **OBRIGATÓRIO escrever uma NOVA primeira frase** (hook dedicado ao espectador frio do feed de Shorts) e gerar narração contínua própria em **`Gemini 3.8 Flash TTS` (`Algenib` PT-BR)**.
 2. **`yt-script` (`hookscore.py`):**
-   - Testar opções de abertura no `skills/youtube-agent-skill/skills/yt-script/hookscore.py` (abertura com pergunta/lacuna de curiosidade, endereço direto `você`, número concreto e zero spoiler da resposta).
+   - Testar opções de abertura (pergunta/lacuna de curiosidade, endereço direto `você`, número concreto e zero spoiler).
 3. **`yt-package` (`title.py`):**
-   - Validar o par **Título (`<= 40 caracteres`, meta `100/100`) + Texto de Tela (`0–2s`, máx. 3 palavras, palavras diferentes do título e da fala)** via `skills/youtube-agent-skill/skills/yt-package/title.py`.
-4. **Gate de Aprovação Antes do Render:**
-   - Apresentar os roteiros validados (hook, texto de tela, corpo, loop e scores) ao criador para aprovação (**aprovar ou ajustar**) antes de renderizar e subir na pasta `05_shorts_9x16/`.
+   - Validar o par **Título (`<= 40 caracteres`, meta `100/100`) + Texto de Tela (`0–2,8s`, palavras diferentes do título)**.
+4. **Zona Segura Mobile (`1080x1920`) — OBRIGATÓRIA:**
+   - Janela visual (`seg`/`photo`): `y = 395..1215` (`820px`); Remotion (`rem`): `y = 500..1108` (`608px`).
+   - **Legendas cinéticas:** **`y = 1230`** (nunca abaixo de `1250` — garante `>= 550px` livres acima do rodapé da UI do YouTube Shorts).
+   - **CTA final:** **`y = 1430`** (`>= 400px` acima do rodapé).
+   - **Sempre** revisar a tira visual de QA antes do upload.
+
 

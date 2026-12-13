@@ -452,13 +452,13 @@ def render_short_video(args):
         # 2) Adaptive Center Cinema Window
         if b_kind == "rem":
             fg = cv2.resize(src, (W, 608), interpolation=cv2.INTER_AREA)
-            y_fg, fh = 580, 608
+            y_fg, fh = 500, 608
         else:
             # Crop bottom 115px on seg/photo so ZERO 16:9 lower-thirds or F1 logos ever appear!
             cw = 1240
             x0 = (1920 - cw) // 2
-            fg = cv2.resize(src[0:965, x0:x0 + cw], (W, 840), interpolation=cv2.INTER_AREA)
-            y_fg, fh = 455, 840
+            fg = cv2.resize(src[0:965, x0:x0 + cw], (W, 820), interpolation=cv2.INTER_AREA)
+            y_fg, fh = 395, 820
 
         bg[y_fg:y_fg + fh, :, :] = fg
         bg[y_fg - 3:y_fg, :, :] = (41, 35, 217)
@@ -468,7 +468,7 @@ def render_short_video(args):
         tbgr, ta = top_hook if rel_t < 2.8 else top_kick
         alpha_blend(bg, tbgr, ta, 0)
 
-        # 4) Kinetic Word-by-Word PT-BR Captions
+        # 4) Kinetic Word-by-Word PT-BR Captions (raised safe-zone y=1230 -> 550px above bottom!)
         active_chunk = None
         for ci, ch in enumerate(chunks):
             if ch["start"] <= rel_t <= ch["end"]:
@@ -484,11 +484,11 @@ def render_short_video(args):
             if key != cap_cache_key:
                 cap_cache_key = key
                 cap_cache_val = render_caption_overlay(ch, rel_t)
-            alpha_blend(bg, cap_cache_val[0], cap_cache_val[1], 1375)
+            alpha_blend(bg, cap_cache_val[0], cap_cache_val[1], 1230)
 
-        # 5) Last 3.8s CTA pill
+        # 5) Last 3.8s CTA pill (raised safe-zone y=1430)
         if rel_t >= dur - 3.8:
-            alpha_blend(bg, cta_ov[0], cta_ov[1], 1640)
+            alpha_blend(bg, cta_ov[0], cta_ov[1], 1430)
 
         if f_idx in qa_targets:
             qa_frames[f_idx] = bg.copy()
