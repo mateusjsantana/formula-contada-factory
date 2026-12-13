@@ -96,6 +96,42 @@
       "privacyStatus": "private",
       "publishAt": "2026-12-15T21:00:00Z",
       "brt_label": "Terça 15/12 às 18:00 BRT"
+    },
+    "ep03_v2_master_16x9": {
+      "video_id": "VXr5RRyiPlM",
+      "url": "https://studio.youtube.com/video/VXr5RRyiPlM/edit",
+      "title": "Como Verstappen Gasta R$ 400M por Ano",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T21:00:00Z",
+      "brt_label": "Hoje, Domingo 13/12 às 18:00 BRT",
+      "thumbnail": "ok"
+    },
+    "ep03_v2_short01": {
+      "video_id": "Q9ldHUigjXw",
+      "url": "https://studio.youtube.com/video/Q9ldHUigjXw/edit",
+      "title": "O Jato de US$ 50M de Max Verstappen",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-13T23:30:00Z",
+      "brt_label": "Hoje, Domingo 13/12 às 20:30 BRT",
+      "thumbnail": "none"
+    },
+    "ep03_v2_short02": {
+      "video_id": "wIL0wAO81pQ",
+      "url": "https://studio.youtube.com/video/wIL0wAO81pQ/edit",
+      "title": "Por Que Verstappen Paga 0% de Imposto",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-14T15:00:00Z",
+      "brt_label": "Segunda 14/12 às 12:00 BRT",
+      "thumbnail": "none"
+    },
+    "ep03_v2_short03": {
+      "video_id": "YLLV9w1LamU",
+      "url": "https://studio.youtube.com/video/YLLV9w1LamU/edit",
+      "title": "Em 2012, Jos Deixou Max num Posto",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-16T15:00:00Z",
+      "brt_label": "Quarta 16/12 às 12:00 BRT",
+      "thumbnail": "none"
     }
   }
 }
