@@ -15,8 +15,9 @@ Cada episódio longo (**`8m 15s – 9m 30s`**, ideal para desbloquear anúncios 
 | **2. Vídeos Reais de Corrida / Paddock** | **~30%** (10–14 trechos) | Largadas, ultrapassagens, onboard, pit wall, boxes, pódios e comemorações reais da temporada/equipe narrada | Baixados via `yt-dlp` no **Google Colab** (`colab exec -f`), recorte superior `>= 1.21x` (zero logo F1), **varredura obrigatória de 1 em 1s** (zero wipes de replay com logo F1 / zero texto em inglês) |
 | **3. Fotos Reais de Arquivo (`16:9` HD)** | **~40%** (15–20 fotos) | Contexto histórico da fábrica, carros específicos do ano narrado, chefes de equipe, pilotos e rivais citados na frase exata | Fotos reais `16:9` horizontais do ano/equipe corretos, OpenCV Ken Burns sub-pixel suave, enquadramento superior (`bias=0.0` em retratos/rostos), vinheta cinema e tarja PT-BR limpa |
 
-### Regra de Ouro de Coerência Narrativa
+### Regra de Ouro de Coerência Narrativa & Personalidades
 - **100% de aderência visual à frase falada:** Se o narrador cita a **Honda (2008)**, entra foto/vídeo real da **Honda 2008** (jamais B-roll genérico de outra equipe). Se cita **Red Bull / Vettel**, entra **Red Bull 2009**. Se cita **Mercedes**, entra **Mercedes 2010**.
+- **REGRA INEGOCIÁVEL DE PERSONALIDADES (ZERO PREGUIÇA):** Toda vez que o roteiro citar **qualquer pessoa pelo nome** (piloto, pai, namorada/esposa, chefe de equipe, engenheiro, bilionário — ex.: *Kelly Piquet, Jos Verstappen, Nelson Piquet, Richard Branson, Lando Norris, Daniel Ricciardo, Adrian Newey*), **É OBRIGATÓRIO buscar e exibir uma foto real reconhecível do rosto/pessoa dela no segundo exato em que ela é mencionada** (em full-bleed `16:9` ou em Polaroid editorial VOX se o retrato for vertical). **PROIBIDO** substituir uma personalidade citada por uma foto genérica de carro antigo!
 - **Trava automática em código (`assert`):** O script de montagem (`assemble_*.py`) **deve** abortar a execução se qualquer foto, cena Remotion ou trecho de vídeo aparecer mais de 1 vez no mesmo episódio.
 
 ---

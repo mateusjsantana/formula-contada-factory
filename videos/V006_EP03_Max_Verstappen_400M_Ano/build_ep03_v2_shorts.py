@@ -97,7 +97,7 @@ SHORTS = [
         "beats": [
             (0.00, 0.26, "rem",   REM / "vx11_cookbook_printcutaway_sarno.mp4"),
             (0.26, 0.46, "photo", PH / "22_karting_race_italy.jpg"),
-            (0.46, 0.64, "photo", PH / "23_jos_verstappen.jpg"),
+            (0.46, 0.64, "photo", BASE / "03_assets_e_qa/real_photos_people/jos_commons_2.jpg"),
             (0.64, 0.82, "photo", PH / "24_verstappen_toro_rosso.jpg"),
             (0.82, 1.00, "rem",   REM / "vx02_cookbook_titlestack.mp4"),
         ],
