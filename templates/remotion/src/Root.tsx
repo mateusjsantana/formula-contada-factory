@@ -19,6 +19,7 @@ import { EP01BrawnGP16x9 } from './compositions/EP01BrawnGP16x9';
 import { EP02Stroll16x9 } from './compositions/EP02Stroll16x9';
 import { EP03Verstappen16x9 } from './compositions/EP03Verstappen16x9';
 import { EP03VerstappenVoxV2 } from './compositions/EP03VerstappenVoxV2';
+import { EP04HamiltonVox } from './compositions/EP04HamiltonVox';
 
 const DEFAULT_TELEMETRIA_PROPS: TelemetriaFastF1Props = {
   title: 'VERSTAPPEN vs PÉREZ • TELEMETRIA',
@@ -280,6 +281,15 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ sceneId: 'vx01_vox_paper_hook' as const }}
+      />
+      <Composition
+        id="EP04-Hamilton-VOX"
+        component={EP04HamiltonVox}
+        durationInFrames={120}
+        fps={VIDEO_FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ sceneId: 'h01_vox_paper_7bi' as const }}
       />
     </>
   );

@@ -1,0 +1,18 @@
+{
+  "video_id": "V007_EP04_Hamilton_Ferrari_100M",
+  "episode": "EP04",
+  "channel": "Sob a Viseira",
+  "title": "Por Que a Ferrari Pagou US$ 100M a Hamilton",
+  "thumbnail_text": "+US$ 7 BILHÕES",
+  "language": "pt-BR",
+  "voice": "gemini-3.8-flash-tts:Algenib",
+  "style": "VOX Documentary + Naomi Cookbook + Heavy 1080p Racing B-Roll",
+  "drive_folders": {
+    "root": "1zoyBWnC3sLO_ecRyy-R0g1vF5S63ICNJ",
+    "01_brief_e_fontes": "1MZbSM3967N58Ul3uHL3OyQtFNLVtBLBX",
+    "02_roteiro_e_audio": "1zAsWzqZ22sE9OW6nZBX7hHsLKTHrvgbW",
+    "03_assets_e_qa": "16c9Z1x7rlvfjal8d8YEKN8V69dmEt-MQ",
+    "04_entregaveis_16x9": "1Oj5hWDkg0fUjIqNR0PUi556JNoxENYls",
+    "05_shorts_9x16": "15Ce9LFu-9x3JQwzzKx_PIupbkCtTARDM"
+  }
+}
