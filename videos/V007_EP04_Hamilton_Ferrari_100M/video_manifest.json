@@ -7,6 +7,8 @@
   "language": "pt-BR",
   "voice": "gemini-3.8-flash-tts:Algenib",
   "style": "VOX Documentary + Naomi Cookbook + Heavy 1080p Racing B-Roll",
+  "status": "APPROVED_HOLD_FOR_EP03_24H_ANALYTICS",
+  "publish_hold_note": "Aprovado pelo usuário em 2026-12-13. Aguardar 24h da publicação do EP03 (VXr5RRyiPlM) para puxar YouTube Analytics e aplicar eventuais ajustes de packaging/retenção antes de subir o EP04.",
   "drive_folders": {
     "root": "1zoyBWnC3sLO_ecRyy-R0g1vF5S63ICNJ",
     "01_brief_e_fontes": "1MZbSM3967N58Ul3uHL3OyQtFNLVtBLBX",
