@@ -210,10 +210,10 @@ const Scene03VasseurRecord: React.FC = () => {
         }}
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `6px solid ${INK}`, paddingBottom: 20 }}>
-          <div style={{ fontFamily: FONT_HEAD, fontSize: 70, color: INK, letterSpacing: 1 }}>
+          <div style={{ fontFamily: FONT_HEAD, fontSize: 52, color: INK, letterSpacing: 1, whiteSpace: 'nowrap' }}>
             BALANÇO FRÉDÉRIC VASSEUR • 2023–2026
           </div>
-          <div style={{ backgroundColor: FERRARI_RED, color: '#FFF', fontFamily: FONT_MONO, fontSize: 24, fontWeight: 900, padding: '10px 20px' }}>
+          <div style={{ backgroundColor: FERRARI_RED, color: '#FFF', fontFamily: FONT_MONO, fontSize: 24, fontWeight: 900, padding: '10px 20px', whiteSpace: 'nowrap' }}>
             ENCERRADO
           </div>
         </div>
@@ -321,7 +321,7 @@ const Scene06TodtVsModern: React.FC = () => {
         <div style={{ fontFamily: FONT_MONO, fontSize: 26, color: VOX_YELLOW, fontWeight: 800, letterSpacing: 3 }}>
           O ÚNICO MODELO QUE FUNCIONOU EM MARANELLO
         </div>
-        <div style={{ fontFamily: FONT_HEAD, fontSize: 74, color: '#FFF', marginTop: 6, whiteSpace: 'nowrap' }}>
+        <div style={{ fontFamily: FONT_HEAD, fontSize: 62, color: '#FFF', marginTop: 6, whiteSpace: 'nowrap' }}>
           JEAN TODT TEVE 14 ANOS DE PODER ABSOLUTO
         </div>
       </div>
@@ -366,7 +366,7 @@ const Scene07HornerVeto: React.FC = () => {
         <div style={{ backgroundColor: VOX_YELLOW, color: INK, fontFamily: FONT_MONO, fontSize: 26, fontWeight: 900, padding: '8px 22px', display: 'inline-block' }}>
           BASTIDORES • MOTORSPORT.COM ITÁLIA
         </div>
-        <div style={{ fontFamily: FONT_HEAD, fontSize: 74, color: '#FFF', marginTop: 12, whiteSpace: 'nowrap' }}>
+        <div style={{ fontFamily: FONT_HEAD, fontSize: 64, color: '#FFF', marginTop: 12, whiteSpace: 'nowrap' }}>
           POR QUE MARANELLO DESCARTOU HORNER
         </div>
       </div>
@@ -376,17 +376,18 @@ const Scene07HornerVeto: React.FC = () => {
           <div
             style={{
               position: 'absolute',
-              top: 190,
-              left: 36,
-              right: 36,
+              top: 195,
+              left: 20,
+              right: 20,
               textAlign: 'center',
-              border: `10px solid ${FERRARI_RED}`,
+              border: `8px solid ${FERRARI_RED}`,
               color: FERRARI_RED,
               backgroundColor: 'rgba(255,255,255,0.92)',
               fontFamily: FONT_HEAD,
-              fontSize: 64,
-              transform: `rotate(-10deg) scale(${stamp})`,
+              fontSize: 42,
+              transform: `rotate(-8deg) scale(${stamp})`,
               padding: '6px 0',
+              whiteSpace: 'nowrap',
             }}
           >
             DESCARTADO

@@ -330,16 +330,16 @@ const TimelineAct03FullZoomOut: React.FC = () => {
     <AbsoluteFill style={{ overflow: 'hidden' }}>
       <KraftBg dark />
       <AbsoluteFill style={{ transform: `scale(${zoom})`, padding: '58px 75px' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 24 }}>
           <div>
             <div style={{ fontFamily: FONT_MONO, fontSize: 24, color: VOX_YELLOW, fontWeight: 900, letterSpacing: 3 }}>
               LINHA DO TEMPO COMPLETA • MARANELLO
             </div>
-            <div style={{ fontFamily: FONT_HEAD, fontSize: 72, color: '#FFF', lineHeight: 1.0 }}>
+            <div style={{ fontFamily: FONT_HEAD, fontSize: 54, color: '#FFF', lineHeight: 1.05, whiteSpace: 'nowrap', marginTop: 4 }}>
               18 ANOS • 6 EXECUTIVOS • 0 TÍTULOS
             </div>
           </div>
-          <div style={{ backgroundColor: FERRARI_RED, color: '#FFF', fontFamily: FONT_HEAD, fontSize: 44, padding: '12px 28px', transform: 'rotate(2deg)' }}>
+          <div style={{ backgroundColor: FERRARI_RED, color: '#FFF', fontFamily: FONT_HEAD, fontSize: 30, padding: '12px 24px', transform: 'rotate(2deg)', whiteSpace: 'nowrap' }}>
             + CEO INTERINO (2026)
           </div>
         </div>
