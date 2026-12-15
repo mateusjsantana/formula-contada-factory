@@ -98,10 +98,10 @@ const PhotoSequenceScene: React.FC<{
       {/* Top VOX Editorial Header */}
       <div style={{ position: 'absolute', top: 44, left: 86, right: 86, display: 'flex', justifyContent: 'space-between', alignItems: 'center', zIndex: 5 }}>
         <div>
-          <div style={{ display: 'inline-block', backgroundColor: FERRARI_RED, color: '#FFF', fontFamily: FONT_MONO, fontSize: 22, fontWeight: 900, padding: '6px 18px', letterSpacing: 3 }}>
+          <div style={{ display: 'inline-block', backgroundColor: FERRARI_RED, color: '#FFF', fontFamily: FONT_MONO, fontSize: 21, fontWeight: 900, padding: '6px 18px', letterSpacing: 3 }}>
             {badge}
           </div>
-          <div style={{ fontFamily: FONT_HEAD, fontSize: 64, color: '#FFF', marginTop: 6, letterSpacing: 1 }}>
+          <div style={{ fontFamily: FONT_HEAD, fontSize: 50, color: '#FFF', marginTop: 10, letterSpacing: 1, whiteSpace: 'nowrap' }}>
             {headline}
           </div>
         </div>
@@ -125,10 +125,10 @@ const PhotoSequenceScene: React.FC<{
       <div
         style={{
           position: 'absolute',
-          top: 196,
+          top: 204,
           left: 140,
           right: 140,
-          bottom: 108,
+          bottom: 98,
           display: 'flex',
           justifyContent: 'center',
           alignItems: 'center',
@@ -158,37 +158,38 @@ const PhotoSequenceScene: React.FC<{
                 transform: `scale(${zoom})`,
               }}
             />
-            {/* Editorial Caption Pill */}
+            {/* Photographer / Press Credit — Clean Top-Right Corner (ZERO collision with bottom caption!) */}
             <div
               style={{
                 position: 'absolute',
-                left: 24,
-                bottom: 24,
-                backgroundColor: 'rgba(10,11,15,0.88)',
-                borderLeft: `8px solid ${VOX_YELLOW}`,
-                padding: '14px 26px',
-              }}
-            >
-              <div style={{ fontFamily: FONT_HEAD, fontSize: 38, color: '#FFF', letterSpacing: 1 }}>
-                {active.caption}
-              </div>
-            </div>
-            {/* Photographer / Press Credit (Mandatory Premise!) */}
-            <div
-              style={{
-                position: 'absolute',
-                right: 22,
-                bottom: 24,
+                right: 20,
+                top: 20,
                 backgroundColor: 'rgba(0,0,0,0.78)',
-                padding: '8px 16px',
+                padding: '7px 15px',
                 borderRadius: 6,
                 fontFamily: FONT_MONO,
-                fontSize: 18,
+                fontSize: 16,
                 fontWeight: 700,
-                color: '#CBD5E1',
+                color: '#E2E8F0',
               }}
             >
               {active.credit}
+            </div>
+            {/* Editorial Caption Pill — Compact & Crisp Bottom-Left */}
+            <div
+              style={{
+                position: 'absolute',
+                left: 22,
+                bottom: 22,
+                maxWidth: '72%',
+                backgroundColor: 'rgba(10,11,15,0.90)',
+                borderLeft: `7px solid ${VOX_YELLOW}`,
+                padding: '11px 22px',
+              }}
+            >
+              <div style={{ fontFamily: FONT_HEAD, fontSize: 28, color: '#FFF', letterSpacing: 1, whiteSpace: 'nowrap' }}>
+                {active.caption}
+              </div>
             </div>
           </div>
           {/* Camera Shutter Flash */}
