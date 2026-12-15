@@ -1,0 +1,19 @@
+{
+  "video_id": "V008_EP05_Ferrari_Queda_Vasseur_Horner",
+  "episode": "EP05",
+  "channel": "Sob a Viseira",
+  "title": "Por Que Ninguém Sobrevive no Comando da Ferrari",
+  "thumbnail_text": "6º EM 18 ANOS",
+  "thumbnail_format": "#49 The Center Headline (Playbook F1 2026)",
+  "language": "pt-BR",
+  "voice": "gemini-3.8-flash-tts:Algenib",
+  "style": "VOX Documentary + Naomi Cookbook + Heavy 1080p Racing B-Roll + Shorts V3 Full-Screen",
+  "drive_folders": {
+    "root": "1rMM4LSG_q4KcoImEufEd1gSMSeNGj0By",
+    "01_brief_e_fontes": "1atKkSti1XnRDtRz_LiMu6Yad7O5WQKvj",
+    "02_roteiro_e_audio": "1OZy0HZZuMxOESScttg-7TaReulWP2muU",
+    "03_assets_e_qa": "1RnIDgcXIIQuHBTTEXQV4EsyLQCHLKqDi",
+    "04_entregaveis_16x9": "1BC5mDLJjJPPHunOgqLK2AdPkwcnv61l9",
+    "05_shorts_9x16": "16lonJSZF7rno-A00HJYByF4GDAl5nxp1"
+  }
+}
