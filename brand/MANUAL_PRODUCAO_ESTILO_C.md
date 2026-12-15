@@ -121,3 +121,20 @@ Nenhum vídeo é marcado como pronto ou entregue no Drive sem passar nos **10 it
    - **Sempre** revisar a tira visual de QA antes do upload.
 
 
+
+---
+
+## 13. Premissas Permanentes V5.3 (Consolidado no EP05 V3 — 15 Dez 2026)
+
+1. **Sequência Editorial de 3 Fotos Reais em Fundo Preto para Batidas / Incidentes / Momentos-Chave (OBRIGATÓRIO):**
+   - Sempre que o roteiro citar um incidente, batida ou momento específico de corrida (ex.: *colisão Hamilton vs. Leclerc no México e em Las Vegas*), **NUNCA** usar foto genérica da cidade ou B-roll aleatório.
+   - Baixar **3 fotos editoriais reais do acontecimento** (imprensa oficial/agências), auditá-las visualmente e montar em **Remotion VOX sobre fundo preto/dark kraft** com efeito flash fotográfico, zoom suave, legenda editorial e **crédito visível ao fotógrafo/fonte** no canto inferior direito (seguro contra copyright e com cara de documentário de cinema).
+2. **ZERO Polaroids Estáticas em Python — 100% Animações VOX Sincronizadas no Segundo Exato do Whisper:**
+   - Toda aparição de personalidade ou linha do tempo histórica deve ser animada em **Remotion VOX** (`18fps` stepped, `wiggle1D`, `computeVoxCamera`, marca-texto amarelo varrendo em tempo real, linha SVG desenhando na tela).
+   - **Sincronia semântica obrigatória:** Cada card, carimbo ou segundo personagem dentro de uma cena longa deve disparar exatamente no `frame` correspondente ao timestamp da palavra em `whisper_*_words.json` — nunca antecipar 8–10 segundos antes do narrador falar!
+3. **Coerência Absoluta de Equipe no B-Roll:**
+   - Em um documentário focado na Ferrari, **ZERO imagens de Red Bull** (nem de pit stops ou fábricas de outras equipes) fora de um comparativo explícito — manter `100%` de coerência visual com a equipe protagonista.
+4. **Playbook Oficial de Thumbnails (`brand/THUMBNAIL_PLAYBOOK_F1.md`):**
+   - Escolher sempre um dos **12 formatos campeões de 2026** (ex.: `#49 The Center Headline`, `#44 Cutaway + One Word`, `#11 Low to Big Number`, `#12 Red to Green`) e executar no **Nano Banana Pro (`models/gemini-3-pro-image`)**.
+5. **Shorts V3 Tela Cheia `9:16` (`25s – 32s`):**
+   - Vídeos de corrida/onboard e fotos preenchendo `100%` da tela vertical `9:16`, duração enxuta (`25–32s`), abertura de choque em `0.0s`, pergunta polarizadora nos últimos `3s` e legendas cinéticas em zona segura elevada (`y=1260`, CTA `y=1430`).

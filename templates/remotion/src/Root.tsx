@@ -22,6 +22,7 @@ import { EP03VerstappenVoxV2 } from './compositions/EP03VerstappenVoxV2';
 import { EP04HamiltonVox } from './compositions/EP04HamiltonVox';
 import { EP05FerrariVasseurVox } from './compositions/EP05FerrariVasseurVox';
 import { EP05VoxAnimationsV2 } from './compositions/EP05VoxAnimationsV2';
+import { EP05VoxSyncV3 } from './compositions/EP05VoxSyncV3';
 
 const DEFAULT_TELEMETRIA_PROPS: TelemetriaFastF1Props = {
   title: 'VERSTAPPEN vs PÉREZ • TELEMETRIA',
@@ -310,6 +311,24 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ sceneId: 'v2_tl_01_domenicali_2008' as const }}
+      />
+      <Composition
+        id="EP05-VOX-V3"
+        component={EP05VoxSyncV3}
+        durationInFrames={555}
+        fps={VIDEO_FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ sceneId: 'v3_seq_mexico_clash' as const }}
+        calculateMetadata={({ props }) => {
+          const map: Record<string, number> = {
+            v3_seq_mexico_clash: 555,
+            v3_seq_vegas_clash: 540,
+            v3_tl_01_domenicali_sync: 531,
+            v3_tl_02_arrivabene_binotto_sync: 660,
+          };
+          return { durationInFrames: map[props.sceneId] ?? 540 };
+        }}
       />
     </>
   );
