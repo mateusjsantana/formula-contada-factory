@@ -88,28 +88,67 @@ def fit_photo_bgr(path: Path) -> np.ndarray:
 
 
 def render_ken_burns(src_bgr: np.ndarray, n_frames: int, out_mp4: Path, zoom_in: bool):
+    """Jitter-free floating-point sub-pixel Ken Burns via cv2.warpAffine (float64, INTER_CUBIC)."""
     CW, CH = src_bgr.shape[1], src_bgr.shape[0]
+    base_scale = W / float(CW)
     proc = subprocess.Popen([
         "ffmpeg", "-y", "-loglevel", "error", "-nostats",
         "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p",
         str(out_mp4),
     ], stdin=subprocess.PIPE)
     for fi in range(n_frames):
-        t = fi / max(1, n_frames - 1)
-        sc = (1.00 + 0.07 * t) if zoom_in else (1.07 - 0.07 * t)
-        vw, vh = int(W / sc), int(H / sc)
-        cx = int(CW * (0.49 + 0.02 * t))
-        cy = int(CH * 0.49)
-        x0 = max(0, min(CW - vw, cx - vw // 2))
-        y0 = max(0, min(CH - vh, cy - vh // 2))
-        fr = cv2.resize(src_bgr[y0:y0 + vh, x0:x0 + vw], (W, H), interpolation=cv2.INTER_LINEAR)
+        t = fi / float(max(1, n_frames - 1))
+        z = (1.00 + 0.06 * t) if zoom_in else (1.06 - 0.06 * t)
+        s = base_scale * z
+        cx_src = CW * (0.495 + 0.01 * t)
+        cy_src = CH * 0.50
+        tx = W * 0.5 - s * cx_src
+        ty = H * 0.5 - s * cy_src
+        M = np.array([[s, 0.0, tx], [0.0, s, ty]], dtype=np.float64)
+        fr = cv2.warpAffine(
+            src_bgr,
+            M,
+            (W, H),
+            flags=cv2.INTER_CUBIC,
+            borderMode=cv2.BORDER_REFLECT_101,
+        )
         fr = ((fr.astype(np.uint16) * VIG_3.astype(np.uint16)) >> 8).astype(np.uint8)
         proc.stdin.write(fr.tobytes())
     proc.stdin.close()
     proc.wait()
     if proc.returncode != 0:
         raise RuntimeError(f"KB encode failed: {out_mp4}")
+
+
+def audit_img_jitter(mp4: Path):
+    """Verify every img shot has smooth sub-pixel motion (dx_rev == 0 and jitter_ratio < 0.20)."""
+    cap = cv2.VideoCapture(str(mp4))
+    failed = []
+    print("\n[ANTI-TREMOR AUDIT — IMG SHOTS]", flush=True)
+    for idx, (s_s, e_s, kind, fname, _) in enumerate(SHOTS):
+        if kind != "img":
+            continue
+        mid_f = max(int(s_s * FPS) + 15, int(((s_s + e_s) * 0.5) * FPS) - 15)
+        cap.set(cv2.CAP_PROP_POS_FRAMES, mid_f)
+        frs = []
+        for _ in range(30):
+            ok, fr = cap.read()
+            if not ok:
+                break
+            frs.append(cv2.cvtColor(cv2.resize(fr, (480, 270)), cv2.COLOR_BGR2GRAY).astype(np.float32))
+        d1 = [float(np.mean(np.abs(frs[i + 1] - frs[i]))) for i in range(len(frs) - 1)]
+        dxs = [float(cv2.phaseCorrelate(frs[i], frs[i + 1])[0][0]) for i in range(len(frs) - 1)]
+        dx_rev = sum(1 for i in range(len(dxs) - 1) if abs(dxs[i]) > 0.05 and abs(dxs[i + 1]) > 0.05 and dxs[i] * dxs[i + 1] < 0)
+        mean_d1 = float(np.mean(d1))
+        jr = float(np.std(d1) / (mean_d1 + 1e-6))
+        max_d1 = float(np.max(d1))
+        status = "PASS" if (dx_rev == 0 and jr < 0.20) else "FAIL"
+        if status == "FAIL":
+            failed.append((idx, fname, jr, dx_rev))
+        print(f"  #{idx:02d} {fname:26s} | mean_d1={mean_d1:.3f} max_d1={max_d1:.3f} jr={jr:.3f} dx_rev={dx_rev} | {status}", flush=True)
+    cap.release()
+    assert not failed, f"Anti-tremor audit FAILED on img shots: {failed}"
 
 
 def ffprobe_dur(p: Path) -> float:
@@ -208,6 +247,7 @@ def main():
     size_mb = OUT.stat().st_size / (1024 * 1024)
     drift = abs(vid_dur - audio_dur)
     print(f"\n[MASTER FINAL] {OUT} | dur={vid_dur:.2f}s (audio={audio_dur:.2f}s, drift={drift:.3f}s) | size={size_mb:.1f} MB", flush=True)
+    audit_img_jitter(OUT)
 
     save_sheet(all_thumbs, QA_DIR / "ep06_all_shots_qa_sheet.jpg", cols=4, cw=320, ch=204)
     save_sheet(rem_thumbs[:28], QA_DIR / "ep06_remotion_text_qa_sheet.jpg", cols=4, cw=320, ch=204)

@@ -423,9 +423,7 @@ const Scene02Andretti: React.FC = () => {
 // ============================================================================
 const Scene05CompaniesHouse: React.FC = () => {
   const frame = useCurrentFrame();
-  const pf12 = posterizeFrame(frame, 30, 12);
-  const wx = wiggle1D(pf12 / 30, 0.8, 3.0, 7);
-  const push = interpolate(frame, [0, 1097], [1.0, 1.035], clamp);
+  const imgZoom = interpolate(frame, [0, 1097], [1.0, 1.03], clamp);
 
   // Exact Whisper cues: s05 starts at 82.54s
   // 86.88s (f=130): 67% TWG / 30% GM / 3% Towriss
@@ -437,7 +435,7 @@ const Scene05CompaniesHouse: React.FC = () => {
   const circ = 2 * Math.PI * 195;
 
   return (
-    <AbsoluteFill style={{ overflow: 'hidden', transform: `scale(${push})` }}>
+    <AbsoluteFill style={{ overflow: 'hidden' }}>
       <GridPaperBg />
       <div style={{ position: 'absolute', top: 46, left: 82, right: 82, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <TagPill text="ESTIMATIVA IMPRENSA + REGISTRO OFICIAL UK" bg={INK} color={VOX_YELLOW} />
@@ -465,10 +463,10 @@ const Scene05CompaniesHouse: React.FC = () => {
         </div>
       </div>
 
-      {/* Halftone B&W portraits with blue pen ring on Mark Walter */}
+      {/* Halftone B&W portraits with blue pen ring on Mark Walter — zero shake */}
       <div style={{ position: 'absolute', top: 385, left: 82, right: 82, bottom: 70, display: 'flex', gap: 70, alignItems: 'center', justifyContent: 'center' }}>
         {/* Mark Walter */}
-        <div style={{ position: 'relative', width: 420, height: 500, transform: `translateX(${wx}px)` }}>
+        <div style={{ position: 'relative', width: 420, height: 500 }}>
           <div style={{ width: '100%', height: '100%', borderRadius: 18, overflow: 'hidden', border: `5px solid ${INK}`, backgroundColor: '#222', boxShadow: '12px 14px 0 rgba(17,19,24,0.85)' }}>
             <Img
               src={staticFile('ep06_assets/people/mark_walter.jpg')}
@@ -477,6 +475,7 @@ const Scene05CompaniesHouse: React.FC = () => {
                 height: '100%',
                 objectFit: 'cover',
                 objectPosition: '50% 0%',
+                transform: `scale(${imgZoom}) translateZ(0)`,
                 filter: showWalter ? 'grayscale(100%) contrast(1.35)' : 'grayscale(100%) contrast(1.1) opacity(0.55)',
               }}
             />
@@ -502,7 +501,7 @@ const Scene05CompaniesHouse: React.FC = () => {
         </div>
 
         {/* Dan Towriss */}
-        <div style={{ position: 'relative', width: 520, height: 420, transform: `translateX(${-wx}px)` }}>
+        <div style={{ position: 'relative', width: 520, height: 420 }}>
           <div style={{ width: '100%', height: '100%', borderRadius: 18, overflow: 'hidden', border: `5px solid ${INK}`, backgroundColor: '#222', boxShadow: '12px 14px 0 rgba(17,19,24,0.85)' }}>
             <Img
               src={staticFile('ep06_assets/people/dan_towriss.jpg')}
@@ -511,6 +510,7 @@ const Scene05CompaniesHouse: React.FC = () => {
                 height: '100%',
                 objectFit: 'cover',
                 objectPosition: '50% 0%',
+                transform: `scale(${imgZoom}) translateZ(0)`,
                 filter: showTowriss ? 'grayscale(100%) contrast(1.3)' : 'grayscale(100%) contrast(1.05) opacity(0.45)',
               }}
             />
@@ -836,8 +836,7 @@ const Scene11WalterFlips: React.FC = () => {
 // ============================================================================
 const Scene13DojLetter: React.FC = () => {
   const frame = useCurrentFrame();
-  const pf12 = posterizeFrame(frame, 30, 12);
-  const wx = wiggle1D(pf12 / 30, 0.7, 2.5, 3);
+  const dojZoom = interpolate(frame, [0, 955], [1.0, 1.03], clamp);
   const hl1 = interpolate(frame, [420, 480], [0, 100], clamp);
   const hl2 = interpolate(frame, [520, 580], [0, 100], clamp);
   const hl3 = interpolate(frame, [660, 720], [0, 100], clamp);
@@ -851,11 +850,11 @@ const Scene13DojLetter: React.FC = () => {
         </div>
       </div>
 
-      {/* Left: DOJ Building halftone photo */}
-      <div style={{ position: 'absolute', top: 150, left: 82, width: 520, height: 780, borderRadius: 16, overflow: 'hidden', border: `5px solid ${INK}`, boxShadow: '14px 14px 0 rgba(17,19,24,0.85)', transform: `translateY(${wx}px)` }}>
+      {/* Left: DOJ Building halftone photo — zero stepped shake */}
+      <div style={{ position: 'absolute', top: 150, left: 82, width: 520, height: 780, borderRadius: 16, overflow: 'hidden', border: `5px solid ${INK}`, boxShadow: '14px 14px 0 rgba(17,19,24,0.85)' }}>
         <Img
           src={staticFile('ep06_assets/photos/doj_building.jpg')}
-          style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'grayscale(100%) contrast(1.35)' }}
+          style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${dojZoom}) translateZ(0)`, filter: 'grayscale(100%) contrast(1.35)' }}
         />
         <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: INK, color: '#FFF', padding: '16px 20px', fontFamily: FONT_MONO, fontSize: 22, fontWeight: 800 }}>
           US ATTORNEY · SDNY

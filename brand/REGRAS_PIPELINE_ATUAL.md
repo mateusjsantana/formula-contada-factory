@@ -52,6 +52,7 @@ Documento-mestre consolidado até o **EP05 V3** (Dez/2026). Todo chat novo deve 
     `/home/antigravity/f1-channel-factory/.venv/bin/python3 <script.py>`
   - **Re-render rápido de ajuste:** Deletar apenas os `.ts` afetados em `/tmp/ep05_v3_ts/` e re-executar `assemble_*_v3_vox.py` (~15s).
   - **B-roll real de corridas/onboard:** Baixar em 1080p via offload no Google Colab (`scripts/colab_render_offload.ipynb`), encerrando a sessão ao terminar.
+- **Anti-tremor obrigatório (Lição EP06 0:20):** **Proibido** Ken Burns por slice inteiro (`src[y0:y0+vh, x0:x0+vw]`) e `wiggle1D`/posterização 12fps em cards ou retratos com zoom — usar obrigatoriamente `cv2.warpAffine` sub-pixel (`np.float64`, `INTER_CUBIC`/`INTER_LINEAR`, `BORDER_REFLECT_101`), render Remotion `--concurrency=1` quando houver interpolação fina e teste automático `dx_rev == 0` e `jitter_ratio < 0.20` em todos os shots `img`.
 
 ---
 
