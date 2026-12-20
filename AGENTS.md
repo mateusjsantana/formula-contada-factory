@@ -42,6 +42,8 @@ Carregue apenas as skills da fase atual (nunca todas juntas) e **sempre declare 
   `npx remotion render ... --log=error > /tmp/remotion.log 2>&1; echo "exit=$?"; tail -n 30 /tmp/remotion.log`
 - **FFmpeg e scripts Python:** Use `-loglevel error -nostats` no FFmpeg. Em `assemble_*.py` e `publish_*.py`, redirecione logs para `/tmp/job.log` e imprima apenas resumo final, IDs ou erros (`grep -niE "error|exception|traceback|fail" /tmp/job.log | tail -n 30`).
 - **Comandos gerais:** Prefira modos silenciosos (`npm ci --silent`, `git diff --stat`, `pytest -q -x`).
+- **Token YouTube Analytics ausente:** Se `secrets/yt_sob_a_viseira_token.json` não existir na VM, **não faça buscas repetidas** no Drive/sistema — use métricas públicas via `yt-dlp` ou avise em 1 linha.
+- **Sintaxe padrão do Drive CLI:** Nesta VM, use diretamente `gdrive readonly search --name-contains "<termo>" --json` e `gdrive readonly ls <folder_id> --json` (não testar flags com `--help`).
 
 # 4. QA Visual Sem Inchar o Contexto
 - **Proibido acumular frames full-res no chat principal:** Nunca rode `view_file` em dezenas de PNGs/JPGs individuais nesta conversa.
