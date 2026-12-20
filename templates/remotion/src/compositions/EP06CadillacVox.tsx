@@ -624,24 +624,43 @@ const TopImagesStrip: React.FC<{
         {images.map((im, i) => {
           const active = frame >= (im.revealF ?? 0);
           return (
-            <div key={i} style={{ flex: 1, position: 'relative', overflow: 'hidden', borderRadius: 12, backgroundColor: '#161920' }}>
+            <div key={i} style={{ flex: 1, position: 'relative', overflow: 'hidden', borderRadius: 12, backgroundColor: '#101218' }}>
+              {/* Blurred zoomed ambient backdrop */}
               <Img
                 src={staticFile(im.src)}
                 style={{
+                  position: 'absolute',
+                  inset: 0,
                   width: '100%',
                   height: '100%',
                   objectFit: 'cover',
-                  objectPosition: '50% 0%',
-                  filter: active ? 'contrast(1.06)' : 'grayscale(100%) brightness(0.45)',
+                  objectPosition: 'center center',
+                  filter: active ? 'blur(26px) brightness(0.32) saturate(0.8)' : 'grayscale(100%) blur(26px) brightness(0.22)',
+                  transform: 'scale(1.18)',
                 }}
               />
-              <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(11,13,16,0.92) 0%, transparent 45%)' }} />
+              {/* Full uncropped foreground portrait — ZERO face/cap/chin crop */}
+              <Img
+                src={staticFile(im.src)}
+                style={{
+                  position: 'relative',
+                  width: '100%',
+                  height: 'calc(100% - 62px)',
+                  objectFit: 'contain',
+                  objectPosition: 'center bottom',
+                  paddingTop: 14,
+                  boxSizing: 'border-box',
+                  filter: active ? 'contrast(1.06)' : 'grayscale(100%) brightness(0.55)',
+                  zIndex: 2,
+                }}
+              />
+              <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 78, background: 'linear-gradient(to top, rgba(11,13,16,0.96) 0%, rgba(11,13,16,0.65) 70%, transparent 100%)', zIndex: 3 }} />
               {im.badge && active && (
-                <div style={{ position: 'absolute', top: 20, right: 20, backgroundColor: im.badgeColor || RED, color: '#FFF', fontFamily: FONT_MONO, fontSize: 22, fontWeight: 900, padding: '6px 14px', letterSpacing: 1 }}>
+                <div style={{ position: 'absolute', top: 18, right: 18, backgroundColor: im.badgeColor || RED, color: '#FFF', fontFamily: FONT_MONO, fontSize: 22, fontWeight: 900, padding: '6px 14px', letterSpacing: 1, zIndex: 4, borderRadius: 6 }}>
                   {im.badge}
                 </div>
               )}
-              <div style={{ position: 'absolute', bottom: 14, left: 16, right: 16, backgroundColor: 'rgba(11,13,16,0.88)', padding: '6px 14px', borderRadius: 6, fontFamily: FONT_MONO, fontSize: 24, fontWeight: 900, color: active ? VOX_YELLOW : '#CBD5E1', letterSpacing: 1, whiteSpace: 'nowrap', textAlign: 'center' }}>
+              <div style={{ position: 'absolute', bottom: 12, left: 16, right: 16, backgroundColor: 'rgba(11,13,16,0.92)', border: '1px solid rgba(255,255,255,0.16)', padding: '6px 14px', borderRadius: 6, fontFamily: FONT_MONO, fontSize: 23, fontWeight: 900, color: active ? VOX_YELLOW : '#CBD5E1', letterSpacing: 1, whiteSpace: 'nowrap', textAlign: 'center', zIndex: 4 }}>
                 {im.label}
               </div>
             </div>
@@ -951,8 +970,8 @@ export const EP06CadillacVox: React.FC<EP06CadillacVoxProps> = ({ sceneId }) => 
           headline="MÉXICO 2026 & 10 ABANDONOS DE BOTTAS"
           beats={[
             { src: 'ep06_assets/photos/seq2_mexico_track.jpg', caption: 'Autódromo Hermanos Rodríguez · GP do México', credit: 'Wikimedia Commons', angle: -1.2, startFrame: 0 },
-            { src: 'ep06_assets/photos/seq2_mexico_race.jpg', caption: 'Autódromo Hermanos Rodríguez · 6 abandonos até agosto', credit: 'Wikimedia Commons', angle: 1.1, startFrame: 115 },
-            { src: 'ep06_assets/photos/seq2_f1_pit_crisis.jpg', caption: 'Programa de corrida Cadillac · 10 abandonos de Bottas em 2026', credit: 'Wikimedia Commons / Cadillac', angle: -0.7, startFrame: 225 },
+            { src: 'ep06_assets/photos/seq2_mexico_race.jpg', caption: 'Cadillac F1 2026 · 6 abandonos de Bottas até agosto', credit: 'Formula1.com / Cadillac F1', angle: 1.1, startFrame: 115 },
+            { src: 'ep06_assets/photos/seq2_f1_pit_crisis.jpg', caption: 'Cadillac F1 2026 · 10 abandonos de Bottas na temporada', credit: 'Formula1.com / Cadillac F1', angle: -0.7, startFrame: 225 },
           ]}
         />
       );
