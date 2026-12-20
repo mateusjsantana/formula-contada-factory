@@ -16,13 +16,14 @@ description: Regras de fidelidade operacional e economia de tokens do canal Sob 
 Carregue apenas as skills da fase atual (nunca todas juntas) e **sempre declare no topo da entrega quais skills/scripts foram consultados** (Gate de Evidência):
 
 - **Fase 1 — Pesquisa & Pauta:** Consultar `sob-a-viseira-yt-research` + `trend-report` ou `video-ideation` (e `niche-validator` quando testar subtema novo) antes de fechar o tema com `scripts/yt_research.py`.
-- **Fase 2 — Roteiro, Gancho & Retenção:** Consultar `yt-script` e `yt-retention`. Obrigatório rodar `~/.gemini/skills/yt-script/hookscore.py` nos candidatos de abertura (3 primeiros segundos/30s) e `~/.gemini/skills/yt-retention/retention.py` no roteiro antes de aprovar.
+- **Fase 2 — Roteiro & Gancho (Pré-produção):** Consultar `yt-script`. Obrigatório rodar `~/.gemini/skills/yt-script/hookscore.py` nos candidatos de abertura (3 primeiros segundos/30s) e auditoria Python pré-produção de ritmo, densidade numérica e clichês antes de aprovar.
 - **Fase 3 — Título, Thumbnail & SEO (Cruzamento Obrigatório):**
   - *Títulos:* Consultar `title-formulas` para gerar candidatos **e cruzar** rodando `~/.gemini/skills/yt-package/title.py` (skill `yt-package`) para pontuar e justificar o vencedor.
   - *Thumbnail:* Consultar `thumbnail-concepts` em conjunto com `brand/THUMBNAIL_PLAYBOOK_F1.md` antes de gerar a imagem.
   - *SEO e Capítulos:* Consultar `yt-seo` e rodar `~/.gemini/skills/yt-chapters/chapters.py` para capítulos.
 - **Fase 4 — Planejamento Visual & Remotion (Cookbook):** Antes de codar novas cenas, consultar o **Catálogo do Cookbook** abaixo, selecionar os 2 a 4 efeitos adequados às cenas do episódio e abrir `./skills/cookbook/<efeito>/SKILL.md` **apenas dos efeitos selecionados** (além de `videos/V008_EP05_Ferrari_Queda_Vasseur_Horner/` como referência V5.3+).
 - **Fase 5 — Shorts & Cortes:** Consultar `yt-shorts`, rodar `~/.gemini/skills/yt-viral/swipe.py` (`yt-viral`) para validar gancho de swipe e consultar `./skills/cookbook/midcaptions/SKILL.md` (respeitando `y=1260`).
+- **Revisão Pós-Publicação (Analytics):** Consultar `yt-retention` e rodar `~/.gemini/skills/yt-retention/retention.py` somente sobre o CSV exportado do YouTube Studio (`retention.csv`).
 
 ### Catálogo do Cookbook (`./skills/cookbook/<nome>/SKILL.md`)
 - `bigwords`: Palavras gigantes sincronizadas à fala (até 3 por vez) preenchendo o quadro com margens iguais.

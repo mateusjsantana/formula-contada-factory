@@ -18,16 +18,16 @@
 - **Manuais & Playbooks:**
   - `brand/MANUAL_PRODUCAO_ESTILO_C.md` (regras V5.3 permanentes)
   - `brand/THUMBNAIL_PLAYBOOK_F1.md` (playbook de thumbnails F1)
-- **Templates Remotion VOX:** `templates/remotion/src/compositions/EP05FerrariVasseurVox.tsx`, `EP05VoxAnimationsV2.tsx`, `EP05VoxSyncV3.tsx` (componentes reutilizáveis: `PhotoSequenceScene`, timelines animadas em 3 atos, highlighters VOX).
+- **Templates Remotion VOX:** `EP05FerrariVasseurVox.tsx`, `EP05VoxAnimationsV2.tsx`, `EP05VoxSyncV3.tsx`, `EP06CadillacVox.tsx` (Cookbook: `titlestack`, `bigwords`, `printcutaway`, `topimages` + `PhotoSequenceScene`).
 - **Scripts de Publicação YouTube:** `scripts/publish_ep04_batch.py`, `scripts/publish_ep05_batch.py`.
 - **Episódios Publicados / Agendados (BRT — Zero Colisões):**
   - **EP01–EP03:** Publicados (`BvkkoIGXLZQ` Brawn GP, `uzp-n11jz0A` Stroll, `VXr5RRyiPlM` Verstappen).
-  - **EP05** (`videos/V008_EP05_Ferrari_Queda_Vasseur_Horner`, *Por Que Ninguém Sobrevive no Comando da Ferrari*): **PUBLICADO** Ter 15/12 18:30 (`6a6Gy6MLiCo`) + Shorts `px-MGqQKks8` (15/12 20h), `933AnLY4S6Q` (16/12 12h), `Tsob1OT4Otk` (17/12 12h).
-  - **EP04** (`videos/V007_EP04_Hamilton_Ferrari_100M`, *Por Que a Ferrari Pagou US$ 100M a Hamilton*): **AGENDADO** Sex 18/12 18:00 (`bpsfyIGAVbQ`) + Shorts `0uI5kdP5HyM` (18/12 20h), `UBWVMFaN6Zs` (19/12 18h), `edNlpCbcbMg` (20/12 18h).
-  - **Short avulso pendente:** `B77DM-xiNZU` (EP01 #3, agendado Qui 17/12 18:00).
+  - **EP05** (`videos/V008_EP05_Ferrari_Queda_Vasseur_Horner`, *Por Que Ninguém Sobrevive no Comando da Ferrari*): **PUBLICADO** Ter 15/12 18:30 (`6a6Gy6MLiCo`, 542 views em 20/12) + Shorts `px-MGqQKks8` (1.374), `933AnLY4S6Q` (718), `Tsob1OT4Otk` (1.153).
+  - **EP04** (`videos/V007_EP04_Hamilton_Ferrari_100M`, *Por Que a Ferrari Pagou US$ 100M a Hamilton*): **PUBLICADO** Sex 18/12 18:00 (`bpsfyIGAVbQ`, 60 views em 20/12) + Shorts `0uI5kdP5HyM`, `UBWVMFaN6Zs`, `edNlpCbcbMg`.
+  - **EP06** (`videos/V009_EP06_Cadillac_F1_450M_Colapso_2026`, *O Erro de US$ 450M? Como a Cadillac Afundou em 2026*): **FASE 4 PRONTA — NO DRIVE PARA REVISÃO** (pasta `1J39GqX39la4wbo-vIiiNFFVlNRY7l1PE`; vídeo `390,67s`, `-14,02 LUFS`, drift `0,012s`, `130 MB`, 12/12 fotos reais, 3 `PhotoSequenceScene`, Thumbnail Conceito A `0 PTS → 3 BI?`, QA Visual subagente **5/5 PASS**). **NÃO publicado no YouTube.**
 
 ## 4. Pendente Agora & Pontos em Aberto
-- **Ação manual no YouTube Studio:** Vincular o campo **"Vídeo relacionado"** nos 3 Shorts do EP05 (`px-MGqQKks8`, `933AnLY4S6Q`, `Tsob1OT4Otk`) → `6a6Gy6MLiCo` e nos 3 Shorts do EP04 → `bpsfyIGAVbQ` (a API v3 não expõe esse campo).
-- **Analytics (48h do EP05):** A partir de **17/12 noite / 18/12**, puxar YouTube Analytics (`yt-analytics.readonly`) do EP05 para validar se o formato VOX V3 + tema quente furou o *cold start* dos vídeos longos (EP02/EP03 tiveram ~0 impressões iniciais; Shorts já passaram de 7.8k views totais).
-- **Próximo episódio (EP06):** Pesquisar novos outliers de F1 das últimas 48h com `scripts/yt_research.py` (`sob-a-viseira-yt-research`) para o ciclo da próxima semana.
-- **Higiene de Tokens:** Existem 15+ skills de YouTube/TubeLab globais em `~/.gemini/skills/` (~222 KB) que não usamos (sem TubeLab MCP); desabilitar ou limpar as não usadas reduz o contexto fixo em novos chats.
+- **EP06 — Aguardando revisão do usuário no Google Drive:** Após aprovação, seguir para **Fase 5** (3 Shorts `9:16` em `y=1260`, SEO/capítulos com `yt-seo` + `chapters.py` e agendamento somente após ordem explícita).
+- **Nota menor não bloqueante EP06:** `S14 [A]` e `S14 [B]` usam duas vistas aéreas muito parecidas do Foro Sol.
+- **Ação manual no YouTube Studio:** Vincular **"Vídeo relacionado"** nos 3 Shorts do EP05 → `6a6Gy6MLiCo` e do EP04 → `bpsfyIGAVbQ` (a API v3 não expõe esse campo).
+- **Analytics privado (OAuth):** `secrets/yt_sob_a_viseira_token.json` ausente nesta VM; usar `yt-dlp` para métricas públicas ou reautenticar via `scripts/yt_auth.py` se precisar de CTR/retenção.

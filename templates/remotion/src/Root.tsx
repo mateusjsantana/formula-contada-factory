@@ -23,6 +23,7 @@ import { EP04HamiltonVox } from './compositions/EP04HamiltonVox';
 import { EP05FerrariVasseurVox } from './compositions/EP05FerrariVasseurVox';
 import { EP05VoxAnimationsV2 } from './compositions/EP05VoxAnimationsV2';
 import { EP05VoxSyncV3 } from './compositions/EP05VoxSyncV3';
+import { EP06CadillacVox, EP06_SCENE_FRAMES } from './compositions/EP06CadillacVox';
 
 const DEFAULT_TELEMETRIA_PROPS: TelemetriaFastF1Props = {
   title: 'VERSTAPPEN vs PÉREZ • TELEMETRIA',
@@ -329,6 +330,18 @@ export const RemotionRoot: React.FC = () => {
           };
           return { durationInFrames: map[props.sceneId] ?? 540 };
         }}
+      />
+      <Composition
+        id="EP06-Cadillac-VOX"
+        component={EP06CadillacVox}
+        durationInFrames={345}
+        fps={VIDEO_FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ sceneId: 'ep06_s01_hook_titlestack' as const }}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: EP06_SCENE_FRAMES[props.sceneId] ?? 300,
+        })}
       />
     </>
   );
