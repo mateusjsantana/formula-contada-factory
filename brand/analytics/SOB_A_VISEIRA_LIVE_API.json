@@ -1,0 +1,541 @@
+{
+  "overview": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewDuration",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewPercentage",
+        "columnType": "METRIC",
+        "dataType": "FLOAT"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersLost",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "likes",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "comments",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "shares",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        17701,
+        5307,
+        34,
+        75.39,
+        22,
+        3,
+        310,
+        1,
+        2
+      ]
+    ]
+  },
+  "traffic": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "insightTrafficSourceType",
+        "columnType": "DIMENSION",
+        "dataType": "STRING"
+      },
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewPercentage",
+        "columnType": "METRIC",
+        "dataType": "FLOAT"
+      }
+    ],
+    "rows": [
+      [
+        "SHORTS",
+        16545,
+        4517,
+        83.34
+      ],
+      [
+        "SUBSCRIBER",
+        691,
+        313,
+        38.97
+      ],
+      [
+        "YT_SEARCH",
+        202,
+        32,
+        51.6
+      ],
+      [
+        "YT_OTHER_PAGE",
+        129,
+        41,
+        56.02
+      ],
+      [
+        "RELATED_VIDEO",
+        101,
+        385,
+        56.60000000000001
+      ],
+      [
+        "YT_CHANNEL",
+        19,
+        4,
+        25.27
+      ],
+      [
+        "SHORTS_CONTENT_LINKS",
+        5,
+        2,
+        6.819999999999999
+      ],
+      [
+        "NO_LINK_OTHER",
+        4,
+        7,
+        36.78
+      ],
+      [
+        "EXT_URL",
+        2,
+        0,
+        57.03
+      ],
+      [
+        "SOUND_PAGE",
+        2,
+        0,
+        112.61000000000001
+      ],
+      [
+        "NOTIFICATION",
+        1,
+        0,
+        11.15
+      ]
+    ]
+  },
+  "by_video": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "video",
+        "columnType": "DIMENSION",
+        "dataType": "STRING"
+      },
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewDuration",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewPercentage",
+        "columnType": "METRIC",
+        "dataType": "FLOAT"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "likes",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "comments",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "shares",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        "Q9ldHUigjXw",
+        3936,
+        38,
+        84.76,
+        5,
+        67,
+        0,
+        1
+      ],
+      [
+        "0uI5kdP5HyM",
+        1627,
+        26,
+        89.04,
+        2,
+        24,
+        0,
+        0
+      ],
+      [
+        "76KrC3Hh92E",
+        1477,
+        39,
+        91.65,
+        2,
+        31,
+        0,
+        0
+      ],
+      [
+        "px-MGqQKks8",
+        1374,
+        24,
+        87.4,
+        1,
+        18,
+        0,
+        0
+      ],
+      [
+        "UBWVMFaN6Zs",
+        1334,
+        36,
+        120.76,
+        1,
+        9,
+        0,
+        0
+      ],
+      [
+        "oc1Td3L74ro",
+        1306,
+        23,
+        62.519999999999996,
+        2,
+        31,
+        0,
+        0
+      ],
+      [
+        "3gGFBzlYHeA",
+        1290,
+        25,
+        68.18,
+        0,
+        15,
+        1,
+        0
+      ],
+      [
+        "Tsob1OT4Otk",
+        1157,
+        15,
+        60.760000000000005,
+        2,
+        22,
+        0,
+        0
+      ],
+      [
+        "YLLV9w1LamU",
+        736,
+        38,
+        87.08,
+        1,
+        27,
+        0,
+        0
+      ],
+      [
+        "933AnLY4S6Q",
+        718,
+        19,
+        74.08,
+        1,
+        20,
+        0,
+        0
+      ],
+      [
+        "0Tx8__Dz5s4",
+        662,
+        24,
+        65.58,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        "wIL0wAO81pQ",
+        579,
+        31,
+        75.6,
+        2,
+        15,
+        0,
+        1
+      ],
+      [
+        "_xTocZYHVNY",
+        567,
+        41,
+        83.7,
+        1,
+        10,
+        0,
+        0
+      ],
+      [
+        "6a6Gy6MLiCo",
+        543,
+        152,
+        37.84,
+        1,
+        5,
+        0,
+        0
+      ],
+      [
+        "B77DM-xiNZU",
+        145,
+        26,
+        62.27,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        "BvkkoIGXLZQ",
+        127,
+        143,
+        38.28,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "bpsfyIGAVbQ",
+        60,
+        246,
+        53.98,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        "VXr5RRyiPlM",
+        59,
+        269,
+        63.019999999999996,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "edNlpCbcbMg",
+        1,
+        15,
+        49.75,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "meta": {
+    "fRg4a9tNmQA": {
+      "title": "Por Que Toto Wolff Detonou a Cadillac na F1",
+      "dur": "PT27S",
+      "pub": "2026-12-21",
+      "views": 366
+    },
+    "kKunEqtBEqQ": {
+      "title": "A Cadillac Pagou US$ 450M Pra Fazer Zero Pontos na F1",
+      "dur": "PT32S",
+      "pub": "2026-12-21",
+      "views": 1357
+    },
+    "8H_KQST4-Ek": {
+      "title": "O Erro de US$ 450M? Como a Cadillac Afundou em 2026",
+      "dur": "PT6M31S",
+      "pub": "2026-12-21",
+      "views": 6
+    },
+    "e5jV1gUl9yw": {
+      "title": "10 Abandonos e 3 Chefes Fora: O Desastre da Cadillac",
+      "dur": "PT30S",
+      "pub": "2026-12-21",
+      "views": 0
+    },
+    "edNlpCbcbMg": {
+      "title": "O 1º Piloto de US$ 100 Milhões na História da F1",
+      "dur": "PT32S",
+      "pub": "2026-12-20",
+      "views": 1402
+    },
+    "UBWVMFaN6Zs": {
+      "title": "Por Que Hamilton Vendeu Todos os Seus Carros",
+      "dur": "PT30S",
+      "pub": "2026-12-19",
+      "views": 1974
+    },
+    "0uI5kdP5HyM": {
+      "title": "Como Hamilton Deu US$ 7 Bi à Ferrari em 1 Dia",
+      "dur": "PT30S",
+      "pub": "2026-12-18",
+      "views": 1730
+    },
+    "bpsfyIGAVbQ": {
+      "title": "Por Que a Ferrari Pagou US$ 100M a Hamilton",
+      "dur": "PT7M36S",
+      "pub": "2026-12-18",
+      "views": 2348
+    },
+    "B77DM-xiNZU": {
+      "title": "Como 1 Libra Virou £110 Milhões na F1",
+      "dur": "PT42S",
+      "pub": "2026-12-17",
+      "views": 145
+    },
+    "Tsob1OT4Otk": {
+      "title": "A Guerra Hamilton vs. Leclerc Que Derrubou Vasseur",
+      "dur": "PT25S",
+      "pub": "2026-12-17",
+      "views": 1172
+    },
+    "YLLV9w1LamU": {
+      "title": "Em 2012, Jos Deixou Max num Posto",
+      "dur": "PT44S",
+      "pub": "2026-12-16",
+      "views": 747
+    },
+    "933AnLY4S6Q": {
+      "title": "Por Que a Ferrari Descartou Christian Horner",
+      "dur": "PT26S",
+      "pub": "2026-12-16",
+      "views": 721
+    },
+    "px-MGqQKks8": {
+      "title": "Por Que Vasseur Saiu da Ferrari? 6º Chefe em 18 Anos",
+      "dur": "PT28S",
+      "pub": "2026-12-15",
+      "views": 1375
+    },
+    "6a6Gy6MLiCo": {
+      "title": "Por Que Ninguém Sobrevive no Comando da Ferrari",
+      "dur": "PT6M42S",
+      "pub": "2026-12-15",
+      "views": 575
+    },
+    "oc1Td3L74ro": {
+      "title": "O Dia em que a Ferrari Tentou Banir a Brawn",
+      "dur": "PT38S",
+      "pub": "2026-12-15",
+      "views": 1306
+    },
+    "0Tx8__Dz5s4": {
+      "title": "A Brecha de 2 Linhas Que Humilhou a F1",
+      "dur": "PT37S",
+      "pub": "2026-12-14",
+      "views": 662
+    },
+    "wIL0wAO81pQ": {
+      "title": "Por Que Verstappen Paga 0% de Imposto",
+      "dur": "PT42S",
+      "pub": "2026-12-14",
+      "views": 579
+    },
+    "Q9ldHUigjXw": {
+      "title": "O Jato de US$ 50M de Max Verstappen",
+      "dur": "PT46S",
+      "pub": "2026-12-13",
+      "views": 3948
+    },
+    "VXr5RRyiPlM": {
+      "title": "Como Verstappen Gasta R$ 400M por Ano",
+      "dur": "PT7M7S",
+      "pub": "2026-12-13",
+      "views": 118
+    },
+    "_xTocZYHVNY": {
+      "title": "Como £90M Viraram US$ 3,2 Bi na F1",
+      "dur": "PT50S",
+      "pub": "2026-12-13",
+      "views": 567
+    },
+    "76KrC3Hh92E": {
+      "title": "O Iate de US$ 200M do Dono da Aston",
+      "dur": "PT43S",
+      "pub": "2026-12-12",
+      "views": 1477
+    },
+    "uzp-n11jz0A": {
+      "title": "Quanto o Pai de Stroll Gastou na F1?",
+      "dur": "PT6M40S",
+      "pub": "2026-12-12",
+      "views": 8
+    },
+    "3gGFBzlYHeA": {
+      "title": "Quanto Custou Colocar Stroll na F1?",
+      "dur": "PT37S",
+      "pub": "2026-12-12",
+      "views": 1290
+    },
+    "BvkkoIGXLZQ": {
+      "title": "Por Que Este Carro Genial de 2009 Foi Banido",
+      "dur": "PT6M16S",
+      "pub": "2026-12-06",
+      "views": 133
+    }
+  }
+}

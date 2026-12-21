@@ -1,0 +1,42 @@
+{
+  "episode_id": "EP07",
+  "uploaded_at_utc": "2026-12-21T21:47:43.115702+00:00",
+  "playlist_id": "PLZbkwsVUF_38",
+  "long": {
+    "video_id": "ZsmyyxZNQLU",
+    "url": "https://www.youtube.com/watch?v=ZsmyyxZNQLU",
+    "title": "Onde os Pilotos da F1 Passam o Fim de Ano (E o Custo)",
+    "publish_at_utc": "2026-12-23T00:30:00Z",
+    "publish_at_brt": "Ter 22/12 21:30 BRT",
+    "thumbnail": "04_entregaveis_16x9/ep07_thumb_c_santa_grid_1280x720.jpg"
+  },
+  "shorts": [
+    {
+      "id": "ep07_short01_monaco_0ir",
+      "video_id": "FHCo2UMouPI",
+      "url": "https://www.youtube.com/shorts/FHCo2UMouPI",
+      "title": "Por Que 14 Pilotos da F1 Não Saem de Mônaco?",
+      "publish_at_utc": "2026-12-23T15:00:00Z",
+      "publish_at_brt": "Qua 23/12 12:00 BRT",
+      "pinned_comment": "Você toparia morar 183 dias por ano em Mônaco para zerar o imposto — ou preferiria pagar mais imposto e viver onde quiser? Comenta SIM ou NÃO 👇"
+    },
+    {
+      "id": "ep07_short02_falcon_14k",
+      "video_id": "W1lWg44yjkc",
+      "url": "https://www.youtube.com/shorts/W1lWg44yjkc",
+      "title": "US$ 14 Mil por Hora: Como Pilotos da F1 Viajam",
+      "publish_at_utc": "2026-12-23T22:00:00Z",
+      "publish_at_brt": "Qua 23/12 19:00 BRT",
+      "pinned_comment": "Com dinheiro de campeão de F1, qual você compraria primeiro: JATO de US$ 50M ou IATE de US$ 15M? 👇"
+    },
+    {
+      "id": "ep07_short03_contratos_proibidos",
+      "video_id": "NXpqC_8VTDs",
+      "url": "https://www.youtube.com/shorts/NXpqC_8VTDs",
+      "title": "O Que os Contratos da F1 Proíbem nas Férias",
+      "publish_at_utc": "2026-12-24T15:00:00Z",
+      "publish_at_brt": "Qui 24/12 12:00 BRT",
+      "pinned_comment": "As equipes estão certas em proibir bicicleta, esqui e esportes radicais em contratos milionários? Comenta SIM ou NÃO 👇"
+    }
+  ]
+}
