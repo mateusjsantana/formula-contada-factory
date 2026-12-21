@@ -24,6 +24,7 @@ import { EP05FerrariVasseurVox } from './compositions/EP05FerrariVasseurVox';
 import { EP05VoxAnimationsV2 } from './compositions/EP05VoxAnimationsV2';
 import { EP05VoxSyncV3 } from './compositions/EP05VoxSyncV3';
 import { EP06CadillacVox, EP06_SCENE_FRAMES } from './compositions/EP06CadillacVox';
+import { VoxEpisodeEngine, VoxSceneProps } from './compositions/VoxEpisodeEngine';
 
 const DEFAULT_TELEMETRIA_PROPS: TelemetriaFastF1Props = {
   title: 'VERSTAPPEN vs PÉREZ • TELEMETRIA',
@@ -341,6 +342,30 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{ sceneId: 'ep06_s01_hook_titlestack' as const }}
         calculateMetadata={({ props }) => ({
           durationInFrames: EP06_SCENE_FRAMES[props.sceneId] ?? 300,
+        })}
+      />
+      <Composition
+        id="VoxEpisodeEngine"
+        component={VoxEpisodeEngine as unknown as React.FC<Record<string, unknown>>}
+        durationInFrames={300}
+        fps={VIDEO_FPS}
+        width={SAFE_16X9.width}
+        height={SAFE_16X9.height}
+        defaultProps={
+          {
+            scene_id: 's01_sample_titlestack',
+            template_id: 'titlestack',
+            duration_sec: 10,
+            eyebrow: 'SOB A VISEIRA',
+            title: 'EP07 DOSSIÊ',
+            subtitle: 'DATA-DRIVEN ENGINE',
+            bg_mode: 'dark',
+            accent_color: '#E10600',
+          } satisfies VoxSceneProps
+        }
+        calculateMetadata={({ props }) => ({
+          durationInFrames: calcDurationInFrames(Number(props.duration_sec ?? 10), 10),
+          fps: VIDEO_FPS,
         })}
       />
     </>

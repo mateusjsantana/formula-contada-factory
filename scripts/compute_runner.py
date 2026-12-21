@@ -276,6 +276,71 @@ def _default_colab_tasks(episode_id: str) -> list[dict[str, Any]]:
     ]
 
 
+def offload_t4(
+    episode_id: str,
+    gpu: str = "T4",
+    remote_cmd: str | None = None,
+    manifest_out: str | Path | None = None,
+    strict_t4: bool = False,
+) -> dict[str, Any]:
+    """Dispatch heavy work to Colab T4/L4 via colab_gpu_render.sh, or export a Drive manifest fallback."""
+    colab_bin = shutil.which("colab") or str(Path.home() / ".local" / "bin" / "colab")
+    ssh_pub = Path(os.environ.get("SSH_PUB", str(Path.home() / ".ssh" / "id_ed25519.pub")))
+    runner_sh = FACTORY_ROOT / "scripts" / "colab_gpu_render.sh"
+
+    colab_ready = Path(colab_bin).is_file() and os.access(colab_bin, os.X_OK) and ssh_pub.is_file()
+
+    if colab_ready and runner_sh.is_file():
+        cmd = ["bash", str(runner_sh), episode_id, gpu]
+        if remote_cmd:
+            cmd.append(remote_cmd)
+        env = os.environ.copy()
+        env["COLAB_BIN"] = colab_bin
+        env["SSH_PUB"] = str(ssh_pub)
+        proc = subprocess.run(cmd, env=env, check=False)
+        return {
+            "ok": proc.returncode == 0,
+            "mode": "colab_ssh",
+            "gpu": gpu,
+            "episode_id": episode_id,
+            "returncode": proc.returncode,
+        }
+
+    reasons: list[str] = []
+    if not (Path(colab_bin).is_file() and os.access(colab_bin, os.X_OK)):
+        reasons.append(f"colab CLI not found ({colab_bin})")
+    if not ssh_pub.is_file():
+        reasons.append(f"SSH public key not found ({ssh_pub})")
+
+    if strict_t4:
+        return {
+            "ok": False,
+            "mode": "unavailable",
+            "episode_id": episode_id,
+            "reasons": reasons,
+        }
+
+    target_manifest = (
+        Path(manifest_out)
+        if manifest_out
+        else FACTORY_ROOT / "tmp" / "colab_manifests" / f"{episode_id}_colab_manifest.json"
+    )
+    written = export_colab_manifest(
+        episode_id=episode_id,
+        tasks=_default_colab_tasks(episode_id),
+        out_path=target_manifest,
+    )
+    return {
+        "ok": True,
+        "mode": "drive_manifest_fallback",
+        "episode_id": episode_id,
+        "gpu": gpu,
+        "reasons": reasons,
+        "manifest_path": str(written),
+        "notebook": "scripts/colab_render_offload.ipynb",
+    }
+
+
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Compute environment inspector, resource guard, and Colab offload helper."
@@ -289,9 +354,35 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         help="Write a Colab offload job manifest JSON to PATH.",
     )
     parser.add_argument(
+        "--offload-t4",
+        action="store_true",
+        help="Offload episode work to Colab T4/L4 via SSH if available, else emit Drive manifest fallback.",
+    )
+    parser.add_argument(
+        "--gpu",
+        default="T4",
+        choices=("T4", "L4", "A100"),
+        help="GPU tier for --offload-t4 (default: T4).",
+    )
+    parser.add_argument(
+        "--remote-cmd",
+        default=None,
+        help="Optional shell command to run inside the repo on Colab.",
+    )
+    parser.add_argument(
+        "--manifest-out",
+        default=None,
+        help="Custom output path for Drive fallback manifest during --offload-t4.",
+    )
+    parser.add_argument(
+        "--strict-t4",
+        action="store_true",
+        help="Fail with non-zero exit code if Colab SSH is unavailable instead of falling back.",
+    )
+    parser.add_argument(
         "--episode",
-        default="EP01",
-        help="Episode ID for --export-colab-manifest (default: EP01).",
+        default="EP07",
+        help="Episode ID for --export-colab-manifest / --offload-t4 (default: EP07).",
     )
     return parser.parse_args(argv)
 
@@ -299,8 +390,30 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(sys.argv[1:] if argv is None else argv)
 
-    if not (args.info or args.check or args.export_colab_manifest):
+    if not (args.info or args.check or args.export_colab_manifest or args.offload_t4):
         args.info = True
+
+    if args.offload_t4:
+        res = offload_t4(
+            episode_id=args.episode,
+            gpu=args.gpu,
+            remote_cmd=args.remote_cmd,
+            manifest_out=args.manifest_out,
+            strict_t4=args.strict_t4,
+        )
+        if args.json_output:
+            print(json.dumps(res, indent=2))
+        elif res["mode"] == "colab_ssh":
+            status = "OK" if res["ok"] else "FAIL"
+            print(f"[{status}] Colab {res['gpu']} SSH offload finished for {res['episode_id']} (exit={res['returncode']})")
+        elif res["mode"] == "drive_manifest_fallback":
+            print(
+                f"[FALLBACK] Colab SSH unavailable ({'; '.join(res['reasons'])}); "
+                f"exported manifest to {res['manifest_path']} for {res['notebook']}."
+            )
+        else:
+            print(f"[ERR] Colab SSH unavailable: {'; '.join(res['reasons'])}", file=sys.stderr)
+        return 0 if res["ok"] else 1
 
     if args.export_colab_manifest:
         written = export_colab_manifest(

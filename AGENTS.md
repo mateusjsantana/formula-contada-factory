@@ -21,7 +21,9 @@ Carregue apenas as skills da fase atual (nunca todas juntas) e **sempre declare 
   - *Títulos:* Consultar `title-formulas` para gerar candidatos **e cruzar** rodando `~/.gemini/skills/yt-package/title.py` (skill `yt-package`) para pontuar e justificar o vencedor.
   - *Thumbnail:* Consultar `thumbnail-concepts` em conjunto com `brand/THUMBNAIL_PLAYBOOK_F1.md` antes de gerar a imagem.
   - *SEO e Capítulos:* Consultar `yt-seo` e rodar `~/.gemini/skills/yt-chapters/chapters.py` para capítulos.
-- **Fase 4 — Planejamento Visual & Remotion (Cookbook):** Antes de codar novas cenas, consultar o **Catálogo do Cookbook** abaixo, selecionar os 2 a 4 efeitos adequados às cenas do episódio e abrir `./skills/cookbook/<efeito>/SKILL.md` **apenas dos efeitos selecionados** (além de `videos/V008_EP05_Ferrari_Queda_Vasseur_Horner/` como referência V5.3+).
+- **Fase 4 — Planejamento Visual & Remotion (Data-Driven + T4 Obrigatório a partir do EP07):**
+  - **Proibido criar `.tsx` novo por episódio:** usar a composição única **`VoxEpisodeEngine`** (`templates/remotion/src/compositions/VoxEpisodeEngine.tsx`) alimentada por `scene_plan.json` (suporta `titlestack`, `bigwords`, `printcutaway`, `topimages`, `photo_sequence`, `card_financeiro`, `timeline`). Consultar `./skills/cookbook/<efeito>/SKILL.md` apenas para ajustar parâmetros do efeito.
+  - **Offload Colab T4 obrigatório** para Whisper GPU, Remotion pesado e FFmpeg NVENC: rodar `python3 scripts/compute_runner.py --offload-t4 --episode EPXX` (usa `scripts/colab_gpu_render.sh` via SSH se `colab` + `~/.ssh/id_ed25519.pub` existirem; senão gera `colab_manifest.json` para fallback no Drive com `scripts/colab_render_offload.ipynb`).
 - **Fase 5 — Shorts & Cortes:** Consultar `yt-shorts`, rodar `~/.gemini/skills/yt-viral/swipe.py` (`yt-viral`) para validar gancho de swipe e consultar `./skills/cookbook/midcaptions/SKILL.md` (respeitando `y=1260`).
 - **Revisão Pós-Publicação (Analytics):** Consultar `yt-retention` e rodar `~/.gemini/skills/yt-retention/retention.py` somente sobre o CSV exportado do YouTube Studio (`retention.csv`).
 
@@ -46,9 +48,10 @@ Carregue apenas as skills da fase atual (nunca todas juntas) e **sempre declare 
 - **Token YouTube Analytics ausente:** Se `secrets/yt_sob_a_viseira_token.json` não existir na VM, **não faça buscas repetidas** no Drive/sistema — use métricas públicas via `yt-dlp` ou avise em 1 linha.
 - **Sintaxe padrão do Drive CLI:** Nesta VM, use diretamente `gdrive readonly search --name-contains "<termo>" --json` e `gdrive readonly ls <folder_id> --json` (não testar flags com `--help`).
 
-# 4. QA Visual Sem Inchar o Contexto
+# 4. QA Visual Sem Inchar o Contexto (0 Tokens Antes da Visão)
+- **Gate Python obrigatório antes de abrir imagem:** Rode `python3 scripts/pre_qa_gate.py --scene-plan <scene_plan.json> --video <master.mp4> --check-jitter --contact-sheet /tmp/qa_sheet.jpg` (valida schema, drift `<= 0.05s`, anti-tremor `dx_rev == 0`/`jitter < 0.20`, safe zone `y=1260` em Shorts e gera 1 contact sheet JPEG `<=1280px`).
 - **Proibido acumular frames full-res no chat principal:** Nunca rode `view_file` em dezenas de PNGs/JPGs individuais nesta conversa.
-- **Delegue QA visual para subagente:** Use `invoke_subagent` para inspecionar renders, grids e thumbnails em contexto descartável, retornando à conversa principal apenas um relatório textual curto (shot, defeito e correção). Quando precisar revisar aqui, gere no máximo 1 contact sheet JPEG comprimido (largura máxima 1280px, qualidade 75).
+- **Delegue QA visual para subagente:** Use `invoke_subagent` para inspecionar `/tmp/qa_sheet.jpg` e thumbnails em contexto descartável, retornando apenas um relatório textual curto (shot, defeito e correção).
 
 # 5. Leitura e Edição Cirúrgica de Código
 - **Localize antes de ler:** Antes de abrir `.tsx` ou `.py` longos, rode `wc -l` e `rg -n` para achar a cena/função exata. Leia só o trecho necessário e edite com `replace_file_content`.
