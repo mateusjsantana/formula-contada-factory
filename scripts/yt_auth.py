@@ -27,7 +27,7 @@ from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
-ROOT = Path("/home/antigravity/f1-channel-factory")
+ROOT = Path(__file__).resolve().parent.parent
 SECRETS_PATH = ROOT / "secrets/client_secret.json"
 TOKEN_PATH = ROOT / "secrets/yt_sob_a_viseira_token.json"
 PKCE_STATE = ROOT / "secrets/.oauth_pkce_state.json"
