@@ -8,6 +8,8 @@
       "id": "ep07_short01_monaco_0ir",
       "output": "05_shorts_9x16/EP07_Short01_Monaco_0_Imposto_9x16.mp4",
       "hook_banner": "0% IMPOSTO EM MÔNACO",
+      "cta_prompt": "VOCÊ TOPARIA? COMENTA SIM OU NÃO",
+      "cta_tail_sec": 3.8,
       "start_sec": 138.2,
       "end_sec": 168.0,
       "bgm_offset_sec": 15.0,
@@ -21,8 +23,32 @@
           "focus_y": 0.45
         },
         {
+          "path": "03_assets_e_qa/real_photos/larvotto_monaco.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/verstappen.jpg",
+          "focus_y": 0.08
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/leclerc.jpg",
+          "focus_y": 0.12
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/hamilton.jpg",
+          "focus_y": 0.12
+        },
+        {
           "path": "03_assets_e_qa/real_photos/gasly.jpg",
           "focus_y": 0.04
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/bortoleto.png",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/monaco_gp_track.png",
+          "focus_y": 0.45
         },
         {
           "path": "03_assets_e_qa/real_photos/port_hercule.jpg",
@@ -34,6 +60,8 @@
       "id": "ep07_short02_falcon_14k",
       "output": "05_shorts_9x16/EP07_Short02_Jato_50M_Iate_15M_9x16.mp4",
       "hook_banner": "US$ 14.000 POR HORA",
+      "cta_prompt": "JATO US$ 50M OU IATE US$ 15M?",
+      "cta_tail_sec": 3.8,
       "start_sec": 199.68,
       "end_sec": 229.04,
       "bgm_offset_sec": 92.0,
@@ -51,6 +79,26 @@
           "focus_y": 0.45
         },
         {
+          "path": "03_assets_e_qa/real_photos/dubai_desert.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/dolomites.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/brazil_rio.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/australia_melb.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/yas_marina.png",
+          "focus_y": 0.45
+        },
+        {
           "path": "03_assets_e_qa/real_photos/cap_dail.jpg",
           "focus_y": 0.45
         }
@@ -60,10 +108,16 @@
       "id": "ep07_short03_contratos_proibidos",
       "output": "05_shorts_9x16/EP07_Short03_Acidentes_Ferias_F1_9x16.mp4",
       "hook_banner": "PROIBIDO NAS FÉRIAS",
+      "cta_prompt": "EQUIPE CERTA? COMENTA SIM OU NÃO",
+      "cta_tail_sec": 3.8,
       "start_sec": 291.72,
-      "end_sec": 321.5,
+      "end_sec": 325.3,
       "bgm_offset_sec": 185.0,
       "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/dolomites.jpg",
+          "focus_y": 0.45
+        },
         {
           "path": "03_assets_e_qa/real_photos/schumacher.jpg",
           "focus_y": 0.08
@@ -73,12 +127,24 @@
           "focus_y": 0.08
         },
         {
+          "path": "03_assets_e_qa/real_photos/lugano.jpg",
+          "focus_y": 0.45
+        },
+        {
           "path": "03_assets_e_qa/real_photos/stroll.jpg",
           "focus_y": 0.08
         },
         {
+          "path": "03_assets_e_qa/real_photos/bahrain_photo.jpg",
+          "focus_y": 0.45
+        },
+        {
           "path": "03_assets_e_qa/real_photos/wolff.jpg",
           "focus_y": 0.08
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/road_cycling.jpg",
+          "focus_y": 0.42
         }
       ]
     }

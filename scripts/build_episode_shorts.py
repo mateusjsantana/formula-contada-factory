@@ -156,6 +156,9 @@ def render_short(spec: dict[str, Any], words_all: list[dict[str, Any]], base_dir
     font_hdr = find_font(40, bold=True)
     font_wm = find_font(28, bold=True)
     hook_text = spec.get("hook_banner", "").upper()
+    cta_text = spec.get("cta_prompt", "").upper()
+    cta_start_t = max(0.0, aud_dur - float(spec.get("cta_tail_sec", 3.8)))
+    font_cta = find_font(34, bold=True)
 
     ff_cmd = [
         "ffmpeg", "-y", "-loglevel", "error", "-nostats", "-threads", "2",
@@ -191,6 +194,11 @@ def render_short(spec: dict[str, Any], words_all: list[dict[str, Any]], base_dir
         )
         frame = cv2.warpAffine(cards[c_idx], M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
 
+        # Subtle 2-frame white flash on cuts for snappy retention pacing
+        if c_idx > 0 and local_f < 2:
+            flash_a = 0.22 if local_f == 0 else 0.10
+            frame = np.clip(frame.astype(np.float32) * (1.0 - flash_a) + 255.0 * flash_a, 0, 255).astype(np.uint8)
+
         # Overlay typography cleanly with PIL RGBA
         pil_f = Image.fromarray(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
         draw = ImageDraw.Draw(pil_f, "RGBA")
@@ -204,6 +212,15 @@ def render_short(spec: dict[str, Any], words_all: list[dict[str, Any]], base_dir
             draw.text((W // 2, 166), hook_text, font=font_hdr, fill=(255, 255, 255, 255), anchor="mm")
 
         draw.text((W // 2, 236), "@SOBAVISEIRA", font=font_wm, fill=(240, 240, 245, 215), anchor="mm")
+
+        # Polarizing comment CTA pill in final ~3.8s, strictly above y=1260 captions
+        if cta_text and t >= cta_start_t:
+            cbb = draw.textbbox((0, 0), cta_text, font=font_cta)
+            ctw = cbb[2] - cbb[0]
+            cx0 = (W - ctw) // 2 - 30
+            cx1 = (W + ctw) // 2 + 30
+            draw.rounded_rectangle([cx0, 1068, cx1, 1136], radius=14, fill=(212, 175, 55, 245), outline=(0, 0, 0, 220), width=3)
+            draw.text((W // 2, 1102), cta_text, font=font_cta, fill=(10, 12, 16, 255), anchor="mm")
 
         # Active midcaption strictly at safe zone y=1260 with dark pill scrim + thick stroke
         while g_idx < len(groups) - 1 and t > groups[g_idx][1]:
@@ -227,7 +244,7 @@ def render_short(spec: dict[str, Any], words_all: list[dict[str, Any]], base_dir
     rc = proc.wait()
     if rc != 0:
         raise RuntimeError(f"FFmpeg failed for Short {sid} (exit={rc})")
-    print(f"[SHORT OK] {out_mp4} | {aud_dur:.2f}s | {total_frames}f | caption_y={CAPTION_Y}")
+    print(f"[SHORT OK] {out_mp4} | {aud_dur:.2f}s | {total_frames}f | cuts={len(cards)} | caption_y={CAPTION_Y}")
 
 
 def main() -> int:
