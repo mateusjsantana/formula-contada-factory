@@ -1,0 +1,23 @@
+{
+  "voice": "Algenib",
+  "models": [
+    "block_01:gemini-3.8-flash-tts(85.14s)",
+    "block_02:gemini-3.8-flash-tts(78.63s)",
+    "block_03:gemini-3.8-flash-tts(82.45s)",
+    "block_04:gemini-3.8-flash-tts(118.48s)"
+  ],
+  "voice_dur_sec": 364.702,
+  "act_cuts_sec": [
+    85.143,
+    163.768,
+    246.219
+  ],
+  "loudnorm": {
+    "input_i": "-13.99",
+    "input_tp": "-1.48",
+    "input_lra": "3.30"
+  },
+  "voice_clean": "videos/V010_EP07_Fim_De_Ano_Pilotos_F1_2026/02_roteiro_e_audio/ep07_voice_clean.wav",
+  "bgm_bed": "videos/V010_EP07_Fim_De_Ano_Pilotos_F1_2026/02_roteiro_e_audio/ep07_bgm_bed.wav",
+  "master_mix": "videos/V010_EP07_Fim_De_Ano_Pilotos_F1_2026/02_roteiro_e_audio/ep07_master_mix.wav"
+}

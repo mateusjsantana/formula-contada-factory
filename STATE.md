@@ -25,8 +25,10 @@
   - **EP05** (`videos/V008_EP05_Ferrari_Queda_Vasseur_Horner`, *Por Que Ninguém Sobrevive no Comando da Ferrari*): **PUBLICADO** Ter 15/12 18:30 (`6a6Gy6MLiCo`, 542 views em 20/12) + Shorts `px-MGqQKks8` (1.374), `933AnLY4S6Q` (718), `Tsob1OT4Otk` (1.153).
   - **EP04** (`videos/V007_EP04_Hamilton_Ferrari_100M`, *Por Que a Ferrari Pagou US$ 100M a Hamilton*): **PUBLICADO** Sex 18/12 18:00 (`bpsfyIGAVbQ`, 60 views em 20/12) + Shorts `0uI5kdP5HyM`, `UBWVMFaN6Zs`, `edNlpCbcbMg`.
   - **EP06** (`videos/V009_EP06_Cadillac_F1_450M_Colapso_2026`, *O Erro de US$ 450M? Como a Cadillac Afundou em 2026*): **AGENDADO NO YOUTUBE** — longo `8H_KQST4-Ek` (`Dom 20/12 21:30 BRT`, Thumb v2 + Playlist `PLZbkwsVUF_38` pos. 0) + Shorts `kKunEqtBEqQ` (`Dom 20/12 23:00 BRT`), `fRg4a9tNmQA` (`Seg 21/12 12:00 BRT`), `e5jV1gUl9yw` (`Ter 22/12 12:00 BRT`). Recibo em `04_entregaveis_16x9/youtube_publish_receipt.json`; Drive em `1J39GqX39la4wbo-vIiiNFFVlNRY7l1PE`.
+  - **EP07** (`videos/V010_EP07_Fim_De_Ano_Pilotos_F1_2026`, *Onde os Pilotos da F1 Passam o Fim de Ano (E o Custo)*): **PRONTO NO DRIVE PARA APROVAÇÃO** (não publicado) — Drive `1QjW-dqMtj5aedr1bbF8rXThdppUZ1CEM`; Master `16:9` `364.70s` (`-13.99 LUFS`, `drift=0.002s`, `VoxEpisodeEngine` 25/25 cenas, zero `.tsx`/`.py` exclusivo) + 3 Shorts V3 (`y=1260`) + Thumb C (10 pilotos reais com gorro de Papai Noel). Whisper rodado em CUDA na Colab T4 (`0` sessões ativas).
 
 ## 4. Pendente Agora & Pontos em Aberto
+- **Aprovação do usuário para publicar o EP07** (pasta Drive `1QjW-dqMtj5aedr1bbF8rXThdppUZ1CEM`).
 - **Ação manual no YouTube Studio:** Vincular **"Vídeo relacionado"** nos 3 Shorts do **EP06** → `8H_KQST4-Ek`, do EP05 → `6a6Gy6MLiCo` e do EP04 → `bpsfyIGAVbQ` (a API v3 não expõe esse campo).
 - **Analytics privado (OAuth):** `secrets/yt_sob_a_viseira_token.json` autenticado localmente nesta VM (fora do git; `client_secret.json` baixado do Drive).
-- **Próximo marco:** Abrir chat novo para **EP07** (Pesquisa & Pauta) ou revisão Analytics 48h do EP06.
+- **Próximo marco:** Após OK do EP07, agendar no YouTube ou abrir chat novo para revisão Analytics 48h / **EP08**.

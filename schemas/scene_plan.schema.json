@@ -48,12 +48,12 @@
     },
     "target_duration_sec": {
       "type": "number",
-      "minimum": 480,
+      "minimum": 300,
       "maximum": 660
     },
     "scenes": {
       "type": "array",
-      "minItems": 24,
+      "minItems": 18,
       "maxItems": 70,
       "items": {
         "type": "object",
@@ -100,8 +100,8 @@
           },
           "duration_sec": {
             "type": "number",
-            "minimum": 10,
-            "maximum": 20
+            "minimum": 5,
+            "maximum": 25
           },
           "engine": {
             "type": "string",
@@ -118,7 +118,12 @@
               "capitulo",
               "TelemetriaFastF1",
               "ChartRace",
-              "kenburns"
+              "kenburns",
+              "titlestack",
+              "bigwords",
+              "printcutaway",
+              "topimages",
+              "photo_sequence"
             ]
           },
           "a_b_roll": {

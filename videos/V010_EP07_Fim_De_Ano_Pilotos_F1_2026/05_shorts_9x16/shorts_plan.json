@@ -1,0 +1,86 @@
+{
+  "episode_dir": "videos/V010_EP07_Fim_De_Ano_Pilotos_F1_2026",
+  "voice_clean": "02_roteiro_e_audio/ep07_voice_clean.wav",
+  "bgm_bed": "02_roteiro_e_audio/ep07_bgm_bed.wav",
+  "whisper_words": "02_roteiro_e_audio/whisper_ep07_words.json",
+  "shorts": [
+    {
+      "id": "ep07_short01_monaco_0ir",
+      "output": "05_shorts_9x16/EP07_Short01_Monaco_0_Imposto_9x16.mp4",
+      "hook_banner": "0% IMPOSTO EM MÔNACO",
+      "start_sec": 138.2,
+      "end_sec": 168.0,
+      "bgm_offset_sec": 15.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/monaco_aerial.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mareterra_monaco.png",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/gasly.jpg",
+          "focus_y": 0.04
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/port_hercule.jpg",
+          "focus_y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "ep07_short02_falcon_14k",
+      "output": "05_shorts_9x16/EP07_Short02_Jato_50M_Iate_15M_9x16.mp4",
+      "hook_banner": "US$ 14.000 POR HORA",
+      "start_sec": 199.68,
+      "end_sec": 229.04,
+      "bgm_offset_sec": 92.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/falcon_8x.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/verstappen.jpg",
+          "focus_y": 0.08
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/monaco_aerial.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/cap_dail.jpg",
+          "focus_y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "ep07_short03_contratos_proibidos",
+      "output": "05_shorts_9x16/EP07_Short03_Acidentes_Ferias_F1_9x16.mp4",
+      "hook_banner": "PROIBIDO NAS FÉRIAS",
+      "start_sec": 291.72,
+      "end_sec": 321.5,
+      "bgm_offset_sec": 185.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/schumacher.jpg",
+          "focus_y": 0.08
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/alonso.jpg",
+          "focus_y": 0.08
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/stroll.jpg",
+          "focus_y": 0.08
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/wolff.jpg",
+          "focus_y": 0.08
+        }
+      ]
+    }
+  ]
+}

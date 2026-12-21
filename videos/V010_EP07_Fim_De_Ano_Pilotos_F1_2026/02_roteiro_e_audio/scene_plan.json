@@ -1,0 +1,1156 @@
+{
+  "episode_id": "EP07",
+  "title": "Onde os Pilotos da F1 Passam o Fim de Ano (E o Custo)",
+  "language": "pt-BR",
+  "dub_ready_languages": [
+    "pt-BR",
+    "en-US"
+  ],
+  "fps": 30,
+  "resolution": "1920x1080",
+  "target_duration_sec": 364.702,
+  "scenes": [
+    {
+      "scene_id": "s01_hook_titlestack",
+      "chunk_index": 1,
+      "chapter": "titlestack",
+      "target_start_sec": 0.0,
+      "target_end_sec": 11.08,
+      "duration_sec": 11.08,
+      "engine": "remotion",
+      "template_id": "titlestack",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s01_hook_titlestack",
+      "narration_text": "Scene s01_hook_titlestack narration placeholder synced to Whisper",
+      "visual_summary": "PARA ONDE VÃO?",
+      "template_props": {
+        "eyebrow": "SOB A VISEIRA • DEZEMBRO NA F1",
+        "title": "PARA ONDE VÃO?",
+        "subtitle": "E QUANTO CUSTA ESSE DESCANSO",
+        "bg_mode": "dark",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s01_hook_titlestack",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s02_hook_cinematic",
+      "chunk_index": 2,
+      "chapter": "topimages",
+      "target_start_sec": 11.08,
+      "target_end_sec": 27.76,
+      "duration_sec": 16.68,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s02_hook_cinematic",
+      "narration_text": "Scene s02_hook_cinematic narration placeholder synced to Whisper",
+      "visual_summary": "FÉRIAS DE CINEMA?",
+      "template_props": {
+        "title": "FÉRIAS DE CINEMA?",
+        "subtitle": "ENTRE MÔNACO, DUBAI E O MEDITERRÂNEO",
+        "bg_mode": "paper",
+        "images": [
+          {
+            "src": "vox_ep07/dolomites.jpg",
+            "label": "ALPES / DOLOMITAS",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          },
+          {
+            "src": "vox_ep07/dubai_desert.jpg",
+            "label": "DUBAI",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          },
+          {
+            "src": "vox_ep07/superyacht.jpg",
+            "label": "MEDITERRÂNEO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.5
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s02_hook_cinematic",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s03_hook_stakes",
+      "chunk_index": 3,
+      "chapter": "bigwords",
+      "target_start_sec": 27.76,
+      "target_end_sec": 39.84,
+      "duration_sec": 12.08,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s03_hook_stakes",
+      "narration_text": "Scene s03_hook_stakes narration placeholder synced to Whisper",
+      "visual_summary": "IMPOSTOS MILHÕES CONTRATOS",
+      "template_props": {
+        "words": [
+          "IMPOSTOS",
+          "MILHÕES",
+          "CONTRATOS"
+        ],
+        "bg_mode": "dark",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s03_hook_stakes",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s04_fia_shutdown",
+      "chunk_index": 4,
+      "chapter": "printcutaway",
+      "target_start_sec": 39.84,
+      "target_end_sec": 58.56,
+      "duration_sec": 18.72,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s04_fia_shutdown",
+      "narration_text": "Scene s04_fia_shutdown narration placeholder synced to Whisper",
+      "visual_summary": "9 DIAS DE PAUSA",
+      "template_props": {
+        "eyebrow": "FIA SECTION F • 2026",
+        "title": "9 DIAS DE PAUSA",
+        "metric_value": "24/12 A 01/01",
+        "subtitle": "Túnel de vento, CFD, fabricação e montagem de carros ficam estritamente proibidos.",
+        "source_note": "Fonte: FIA 2026 Operational Regulations (Section F)",
+        "images": [
+          {
+            "src": "vox_ep07/yas_marina.png",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s04_fia_shutdown",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s05_albon_7days",
+      "chunk_index": 5,
+      "chapter": "printcutaway",
+      "target_start_sec": 58.56,
+      "target_end_sec": 76.02,
+      "duration_sec": 17.46,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s05_albon_7days",
+      "narration_text": "Scene s05_albon_7days narration placeholder synced to Whisper",
+      "visual_summary": "SÓ 7 DIAS LIVRES",
+      "template_props": {
+        "eyebrow": "TRANSIÇÃO 2026",
+        "title": "SÓ 7 DIAS LIVRES",
+        "metric_value": "ALEX ALBON",
+        "subtitle": "Diferente das 14 noites no verão, o corte de Natal cai no meio do projeto do próximo carro.",
+        "source_note": "Fonte: GPFans (Jan/2026) • Regra vigente desde 2023",
+        "images": [
+          {
+            "src": "vox_ep07/albon.jpg",
+            "credit": "Wikimedia CC",
+            "focusY": 0.18
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s05_albon_7days",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s06_monaco_intro",
+      "chunk_index": 6,
+      "chapter": "photo_sequence",
+      "target_start_sec": 76.02,
+      "target_end_sec": 85.04,
+      "duration_sec": 9.02,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s06_monaco_intro",
+      "narration_text": "Scene s06_monaco_intro narration placeholder synced to Whisper",
+      "visual_summary": "MÔNACO • 2,1 KM²",
+      "template_props": {
+        "title": "MÔNACO • 2,1 KM²",
+        "images": [
+          {
+            "src": "vox_ep07/monaco_aerial.jpg",
+            "label": "MONTE CARLO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          },
+          {
+            "src": "vox_ep07/port_hercule.jpg",
+            "label": "PORT HERCULE",
+            "credit": "Wikimedia CC",
+            "focusY": 0.5
+          },
+          {
+            "src": "vox_ep07/monaco_gp_track.png",
+            "label": "CIRCUITO DE MÔNACO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s06_monaco_intro",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s07_imsee_price",
+      "chunk_index": 7,
+      "chapter": "card_financeiro",
+      "target_start_sec": 85.04,
+      "target_end_sec": 103.84,
+      "duration_sec": 18.8,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s07_imsee_price",
+      "narration_text": "Scene s07_imsee_price narration placeholder synced to Whisper",
+      "visual_summary": "PREÇO MÉDIO DO M² EM MÔNACO",
+      "template_props": {
+        "eyebrow": "IMSEE OFICIAL • ÍNDICE 2025/2026",
+        "title": "PREÇO MÉDIO DO M² EM MÔNACO",
+        "metric_value": "€ 57.569/m²",
+        "metric_label": "Larvotto (beira-mar): € 71.167 / m²",
+        "subtitle": "O mercado residencial mais caro do planeta em apenas 2,1 quilômetros quadrados.",
+        "source_note": "Fonte: IMSEE Monaco (publicado em 2026) / BlackPrivé",
+        "accent_color": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s07_imsee_price",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s08_mareterra",
+      "chunk_index": 8,
+      "chapter": "printcutaway",
+      "target_start_sec": 103.84,
+      "target_end_sec": 117.62,
+      "duration_sec": 13.78,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s08_mareterra",
+      "narration_text": "Scene s08_mareterra narration placeholder synced to Whisper",
+      "visual_summary": "€ 120.000/m²*",
+      "template_props": {
+        "eyebrow": "MARETERRA • INAUGURADO DEZ/2024",
+        "title": "€ 120.000/m²*",
+        "metric_value": "6 HECTARES",
+        "subtitle": "Novo bairro aterrado onde a imprensa aponta endereços de Max Verstappen e Charles Leclerc.",
+        "source_note": "*Estimativa não oficial da imprensa (Polarius Real Estate, Dez/2026)",
+        "images": [
+          {
+            "src": "vox_ep07/mareterra_monaco.png",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s08_mareterra",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s09_rent_annual",
+      "chunk_index": 9,
+      "chapter": "card_financeiro",
+      "target_start_sec": 117.62,
+      "target_end_sec": 134.3,
+      "duration_sec": 16.68,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s09_rent_annual",
+      "narration_text": "Scene s09_rent_annual narration placeholder synced to Whisper",
+      "visual_summary": "ORÇAMENTO FAMILIAR BASE",
+      "template_props": {
+        "eyebrow": "CUSTO DE ALUGUEL (3–4 QUARTOS)",
+        "title": "ORÇAMENTO FAMILIAR BASE",
+        "metric_value": "€ 20k–25k",
+        "metric_label": "POR MÊS • € 333k a € 393k / ano*",
+        "subtitle": "Valor estimado antes de incluir viagens, segurança privada ou estilo de vida.",
+        "source_note": "*Fonte: Polarius Real Estate (Dez/2026)",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s09_rent_annual",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s10_tax_math_big",
+      "chunk_index": 10,
+      "chapter": "bigwords",
+      "target_start_sec": 134.3,
+      "target_end_sec": 152.04,
+      "duration_sec": 17.74,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s10_tax_math_big",
+      "narration_text": "Scene s10_tax_math_big narration placeholder synced to Whisper",
+      "visual_summary": "0% IR 0% FORTUNA 0% IPTU",
+      "template_props": {
+        "words": [
+          "0% IR",
+          "0% FORTUNA",
+          "0% IPTU"
+        ],
+        "bg_mode": "dark",
+        "accent_color": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s10_tax_math_big",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s11_french_irony",
+      "chunk_index": 11,
+      "chapter": "printcutaway",
+      "target_start_sec": 152.04,
+      "target_end_sec": 163.48,
+      "duration_sec": 11.44,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s11_french_irony",
+      "narration_text": "Scene s11_french_irony narration placeholder synced to Whisper",
+      "visual_summary": "ACORDO FRANÇA-MÔNACO",
+      "template_props": {
+        "eyebrow": "EXCEÇÃO LEGAL",
+        "title": "ACORDO FRANÇA-MÔNACO",
+        "metric_value": "PIERRE GASLY",
+        "subtitle": "Pilotos franceses não recebem a isenção de imposto de renda no principado.",
+        "source_note": "Fonte: The Motion Report / Código Fiscal Monegasco",
+        "images": [
+          {
+            "src": "vox_ep07/gasly.jpg",
+            "credit": "Wikimedia CC",
+            "focusY": 0.18
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s11_french_irony",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s12_183_days",
+      "chunk_index": 12,
+      "chapter": "card_financeiro",
+      "target_start_sec": 163.48,
+      "target_end_sec": 182.08,
+      "duration_sec": 18.6,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s12_183_days",
+      "narration_text": "Scene s12_183_days narration placeholder synced to Whisper",
+      "visual_summary": "ECONOMIA ACUMULADA ESTIMADA*",
+      "template_props": {
+        "eyebrow": "REGRA DE RESIDÊNCIA FISCAL",
+        "title": "ECONOMIA ACUMULADA ESTIMADA*",
+        "metric_value": "£ 172 MILHÕES",
+        "metric_label": "Exigência: 183 dias/ano (6 meses + 1 dia)",
+        "subtitle": "Comparativo estimado pela imprensa para um multicampeão como Max Verstappen.",
+        "source_note": "*Estimativa de imprensa: Kym Illman (Mar/2025)",
+        "accent_color": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s12_183_days",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s13_grid_monaco_1",
+      "chunk_index": 13,
+      "chapter": "topimages",
+      "target_start_sec": 182.08,
+      "target_end_sec": 191.0,
+      "duration_sec": 8.92,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s13_grid_monaco_1",
+      "narration_text": "Scene s13_grid_monaco_1 narration placeholder synced to Whisper",
+      "visual_summary": "BASE EM MÔNACO (2026)",
+      "template_props": {
+        "title": "BASE EM MÔNACO (2026)",
+        "subtitle": "14 A 16 PILOTOS DO GRID MORAM NO PRINCIPADO",
+        "bg_mode": "dark",
+        "images": [
+          {
+            "src": "vox_ep07/verstappen.jpg",
+            "label": "VERSTAPPEN",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          },
+          {
+            "src": "vox_ep07/hamilton.jpg",
+            "label": "HAMILTON",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          },
+          {
+            "src": "vox_ep07/leclerc.jpg",
+            "label": "LECLERC",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s13_grid_monaco_1",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s14_grid_monaco_2",
+      "chunk_index": 14,
+      "chapter": "topimages",
+      "target_start_sec": 191.0,
+      "target_end_sec": 199.68,
+      "duration_sec": 8.68,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s14_grid_monaco_2",
+      "narration_text": "Scene s14_grid_monaco_2 narration placeholder synced to Whisper",
+      "visual_summary": "MAIS MORADORES DO GRID",
+      "template_props": {
+        "title": "MAIS MORADORES DO GRID",
+        "subtitle": "NORRIS, RUSSELL, PIASTRI, SAINZ, BORTOLETO E OUTROS",
+        "bg_mode": "paper",
+        "images": [
+          {
+            "src": "vox_ep07/norris.jpg",
+            "label": "NORRIS",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          },
+          {
+            "src": "vox_ep07/russell.jpg",
+            "label": "RUSSELL",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          },
+          {
+            "src": "vox_ep07/bortoleto.png",
+            "label": "BORTOLETO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s14_grid_monaco_2",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s15_falcon_8x",
+      "chunk_index": 15,
+      "chapter": "printcutaway",
+      "target_start_sec": 199.68,
+      "target_end_sec": 217.48,
+      "duration_sec": 17.8,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s15_falcon_8x",
+      "narration_text": "Scene s15_falcon_8x narration placeholder synced to Whisper",
+      "visual_summary": "US$ 50M A 60M*",
+      "template_props": {
+        "eyebrow": "DASSAULT FALCON 8X • PH-UTL",
+        "title": "US$ 50M A 60M*",
+        "metric_value": "11.945 KM",
+        "subtitle": "Comprado por Max Verstappen em fev/2025. Capacidade para até 16 passageiros sem escala.",
+        "source_note": "*Estimativa de imprensa: Business Insider / RacingNews365",
+        "images": [
+          {
+            "src": "vox_ep07/falcon_8x.jpg",
+            "credit": "Wikimedia CC",
+            "focusY": 0.48
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s15_falcon_8x",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s16_charter_rate",
+      "chunk_index": 16,
+      "chapter": "card_financeiro",
+      "target_start_sec": 217.48,
+      "target_end_sec": 227.4,
+      "duration_sec": 9.92,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s16_charter_rate",
+      "narration_text": "Scene s16_charter_rate narration placeholder synced to Whisper",
+      "visual_summary": "TARIFA POR HORA NO AR",
+      "template_props": {
+        "eyebrow": "CUSTO DE FRETAMENTO • FALCON 8X",
+        "title": "TARIFA POR HORA NO AR",
+        "metric_value": "US$ 14.000/h",
+        "metric_label": "60 minutos de voo fretado*",
+        "subtitle": "A maioria dos pilotos do grid freta aeronaves em vez de manter um jato próprio.",
+        "source_note": "*Fonte: Business Insider (Set/2025)",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s16_charter_rate",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s17_yacht_verstappen",
+      "chunk_index": 17,
+      "chapter": "printcutaway",
+      "target_start_sec": 227.4,
+      "target_end_sec": 245.86,
+      "duration_sec": 18.46,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s17_yacht_verstappen",
+      "narration_text": "Scene s17_yacht_verstappen narration placeholder synced to Whisper",
+      "visual_summary": "US$ 12M A 15M*",
+      "template_props": {
+        "eyebrow": "UNLEASH THE LION • MANGUSTA 33M",
+        "title": "US$ 12M A 15M*",
+        "metric_value": "US$ 1,2M/ANO*",
+        "subtitle": "Entregue em jan/2025 e atracado em Cap d'Ail, colado em Mônaco. Manutenção milionária.",
+        "source_note": "*Estimativa de imprensa: BoatTrader / beIN Sports / Gazzetta",
+        "images": [
+          {
+            "src": "vox_ep07/cap_dail.jpg",
+            "credit": "Wikimedia CC",
+            "focusY": 0.48
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s17_yacht_verstappen",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s18_routes_family",
+      "chunk_index": 18,
+      "chapter": "topimages",
+      "target_start_sec": 245.86,
+      "target_end_sec": 261.66,
+      "duration_sec": 15.8,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s18_routes_family",
+      "narration_text": "Scene s18_routes_family narration placeholder synced to Whisper",
+      "visual_summary": "ROTA 1: VOLTA PARA CASA",
+      "template_props": {
+        "title": "ROTA 1: VOLTA PARA CASA",
+        "subtitle": "PIASTRI (AUS) • BOTTAS (FIN) • PÉREZ (MEX) • BORTOLETO (BRA)",
+        "bg_mode": "paper",
+        "images": [
+          {
+            "src": "vox_ep07/brazil_rio.jpg",
+            "label": "BRASIL",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          },
+          {
+            "src": "vox_ep07/australia_melb.jpg",
+            "label": "AUSTRÁLIA",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          },
+          {
+            "src": "vox_ep07/mexico_city.jpg",
+            "label": "MÉXICO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s18_routes_family",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s19_routes_dubai_dolomites",
+      "chunk_index": 19,
+      "chapter": "photo_sequence",
+      "target_start_sec": 261.66,
+      "target_end_sec": 277.34,
+      "duration_sec": 15.68,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s19_routes_dubai_dolomites",
+      "narration_text": "Scene s19_routes_dubai_dolomites narration placeholder synced to Whisper",
+      "visual_summary": "ROTAS 2, 3 E 4: CALOR, ALTITUDE E MÔNACO",
+      "template_props": {
+        "title": "ROTAS 2, 3 E 4: CALOR, ALTITUDE E MÔNACO",
+        "images": [
+          {
+            "src": "vox_ep07/dubai_desert.jpg",
+            "label": "DUBAI • DESERTO E CALOR",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          },
+          {
+            "src": "vox_ep07/dolomites.jpg",
+            "label": "DOLOMITAS • TREINO DE INVERNO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          },
+          {
+            "src": "vox_ep07/larvotto_monaco.jpg",
+            "label": "MÔNACO • DIAS FISCAIS",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s19_routes_dubai_dolomites",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s20_contract_danger",
+      "chunk_index": 20,
+      "chapter": "bigwords",
+      "target_start_sec": 277.34,
+      "target_end_sec": 291.72,
+      "duration_sec": 14.38,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s20_contract_danger",
+      "narration_text": "Scene s20_contract_danger narration placeholder synced to Whisper",
+      "visual_summary": "ESPORTES DE LAZER PROIBIDOS",
+      "template_props": {
+        "words": [
+          "ESPORTES",
+          "DE LAZER",
+          "PROIBIDOS"
+        ],
+        "bg_mode": "dark",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s20_contract_danger",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s21_timeline_crashes",
+      "chunk_index": 21,
+      "chapter": "timeline",
+      "target_start_sec": 291.72,
+      "target_end_sec": 310.58,
+      "duration_sec": 18.86,
+      "engine": "remotion",
+      "template_id": "timeline",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s21_timeline_crashes",
+      "narration_text": "Scene s21_timeline_crashes narration placeholder synced to Whisper",
+      "visual_summary": "ACIDENTES FORA DAS PISTAS",
+      "template_props": {
+        "title": "ACIDENTES FORA DAS PISTAS",
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
+        "timeline": [
+          {
+            "year": "2013",
+            "title": "Schumacher",
+            "detail": "Acidente de esqui nos Alpes Franceses em dezembro.",
+            "highlight": true
+          },
+          {
+            "year": "2021",
+            "title": "Alonso",
+            "detail": "Atropelado de bicicleta em Lugano; mandíbula fraturada."
+          },
+          {
+            "year": "2023",
+            "title": "Stroll",
+            "detail": "Queda de bike na Espanha; dois punhos e pé fraturados.",
+            "highlight": true
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s21_timeline_crashes",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s22_faces_crashes",
+      "chunk_index": 22,
+      "chapter": "topimages",
+      "target_start_sec": 310.58,
+      "target_end_sec": 318.66,
+      "duration_sec": 8.08,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s22_faces_crashes",
+      "narration_text": "Scene s22_faces_crashes narration placeholder synced to Whisper",
+      "visual_summary": "DO HOSPITAL AO P6",
+      "template_props": {
+        "title": "DO HOSPITAL AO P6",
+        "subtitle": "STROLL OPERADO 12 DIAS ANTES DO BAHREIN",
+        "bg_mode": "dark",
+        "images": [
+          {
+            "src": "vox_ep07/schumacher.jpg",
+            "label": "SCHUMACHER",
+            "credit": "Wikimedia CC",
+            "focusY": 0.16
+          },
+          {
+            "src": "vox_ep07/alonso.jpg",
+            "label": "ALONSO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.16
+          },
+          {
+            "src": "vox_ep07/stroll.jpg",
+            "label": "STROLL",
+            "credit": "Wikimedia CC",
+            "focusY": 0.16
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s22_faces_crashes",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s23_bosses_ericsson",
+      "chunk_index": 23,
+      "chapter": "topimages",
+      "target_start_sec": 318.66,
+      "target_end_sec": 330.98,
+      "duration_sec": 12.32,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s23_bosses_ericsson",
+      "narration_text": "Scene s23_bosses_ericsson narration placeholder synced to Whisper",
+      "visual_summary": "NEM OS CHEFES ESCAPAM",
+      "template_props": {
+        "title": "NEM OS CHEFES ESCAPAM",
+        "subtitle": "WOLFF (VIENA 2014) • ERICSSON (TAILÂNDIA 2016)",
+        "bg_mode": "paper",
+        "images": [
+          {
+            "src": "vox_ep07/wolff.jpg",
+            "label": "TOTO WOLFF",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          },
+          {
+            "src": "vox_ep07/ericsson.jpg",
+            "label": "MARCUS ERICSSON",
+            "credit": "Wikimedia CC",
+            "focusY": 0.15
+          },
+          {
+            "src": "vox_ep07/road_cycling.jpg",
+            "label": "CICLISMO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.4
+          }
+        ]
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s23_bosses_ericsson",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s24_summary_math",
+      "chunk_index": 24,
+      "chapter": "card_financeiro",
+      "target_start_sec": 330.98,
+      "target_end_sec": 351.48,
+      "duration_sec": 20.5,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s24_summary_math",
+      "narration_text": "Scene s24_summary_math narration placeholder synced to Whisper",
+      "visual_summary": "OPERAÇÃO MILIONÁRIA",
+      "template_props": {
+        "eyebrow": "A EQUAÇÃO DO DEZEMBRO NA F1",
+        "title": "OPERAÇÃO MILIONÁRIA",
+        "metric_value": "9 / 183 DIAS",
+        "metric_label": "9 dias fábrica trancada • 183 dias imposto zero",
+        "subtitle": "Imóveis recorde, jatos de US$ 50M e férias vigiadas por cláusulas contratuais.",
+        "source_note": "Sob a Viseira • Dados verificados 2026",
+        "accent_color": "#D4AF37"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s24_summary_math",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s25_cta_binary",
+      "chunk_index": 25,
+      "chapter": "bigwords",
+      "target_start_sec": 351.48,
+      "target_end_sec": 364.702,
+      "duration_sec": 13.222,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s25_cta_binary",
+      "narration_text": "Scene s25_cta_binary narration placeholder synced to Whisper",
+      "visual_summary": "0% IMPOSTO OU LIBERDADE?",
+      "template_props": {
+        "words": [
+          "0% IMPOSTO",
+          "OU",
+          "LIBERDADE?"
+        ],
+        "bg_mode": "dark",
+        "accent_color": "#E10600"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep07_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s25_cta_binary",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    }
+  ]
+}

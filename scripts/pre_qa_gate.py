@@ -81,7 +81,7 @@ def _ffprobe_duration(path: Path, stream_selector: str | None = None) -> float:
         if stream_selector:
             return _ffprobe_duration(path, None)
         raise ValueError(f"Could not determine duration for {path}")
-    return float(out.splitlines()[0].strip())
+    return float(out.splitlines()[0].strip().rstrip(","))
 
 
 def check_av_drift(video_path: Path, audio_path: Path | None = None, max_drift: float = MAX_DRIFT_SEC) -> dict[str, Any]:
