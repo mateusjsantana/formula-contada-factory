@@ -368,12 +368,16 @@ const TopImagesScene: React.FC<VoxSceneProps> = ({
                     bottom: 0,
                     left: 0,
                     right: 0,
-                    padding: '12px 16px',
-                    background: 'linear-gradient(transparent, rgba(0,0,0,0.85))',
+                    padding: '44px 18px 16px',
+                    background:
+                      'linear-gradient(to top, rgba(10,12,16,0.96) 0%, rgba(10,12,16,0.88) 58%, rgba(10,12,16,0) 100%)',
                     color: '#FFFFFF',
                     fontFamily: FONTS.mono,
-                    fontSize: 22,
+                    fontSize: 23,
+                    fontWeight: 700,
+                    letterSpacing: 0.5,
                     textTransform: 'uppercase',
+                    textShadow: '0 2px 6px rgba(0,0,0,0.9)',
                   }}
                 >
                   {img.label}

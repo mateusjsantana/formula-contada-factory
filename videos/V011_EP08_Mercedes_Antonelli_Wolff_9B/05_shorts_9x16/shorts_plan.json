@@ -1,0 +1,164 @@
+{
+  "episode_dir": "videos/V011_EP08_Mercedes_Antonelli_Wolff_9B",
+  "voice_clean": "02_roteiro_e_audio/ep08_voice_clean.wav",
+  "bgm_bed": "02_roteiro_e_audio/ep08_bgm_bed.wav",
+  "whisper_words": "02_roteiro_e_audio/whisper_ep08_words.json",
+  "shorts": [
+    {
+      "id": "ep08_short01_campeao_5m",
+      "output": "05_shorts_9x16/EP08_Short01_Campeao_5M_vs_Grid_9x16.mp4",
+      "hook_banner": "CAMPEÃO POR US$ 5M",
+      "cta_prompt": "GÊNIO OU INJUSTO? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 0.0,
+      "end_sec": 31.4,
+      "bgm_offset_sec": 14.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/antonelli.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mercedes_car_03.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mexico_gp.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/wolff.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/russell.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/verstappen.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/hamilton.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/stroll.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/monza_track.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mercedes_museum.jpg",
+          "focus_y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "ep08_short02_dividendos_99",
+      "output": "05_shorts_9x16/EP08_Short02_Mercedes_99_Lucro_Dividendos_9x16.mp4",
+      "hook_banner": "99% DO LUCRO PROS DONOS",
+      "cta_prompt": "EQUIPE OU EMPRESA? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 183.74,
+      "end_sec": 221.75,
+      "bgm_offset_sec": 95.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/city_london.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mercedes_museum.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mercedes_car_03.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/wolff.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/antonelli.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/russell.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mercedes_car_02.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mclaren_car.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/interlagos.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/yas_marina.jpg",
+          "focus_y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "ep08_short03_wolff_9b",
+      "output": "05_shorts_9x16/EP08_Short03_Toto_Wolff_300M_9B_9x16.mp4",
+      "hook_banner": "VALE 9,2 BILHÕES",
+      "cta_prompt": "VENDEU BARATO? SIM OU NÃO",
+      "cta_tail_sec": 3.8,
+      "start_sec": 285.56,
+      "end_sec": 315.95,
+      "bgm_offset_sec": 180.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/las_vegas_strip.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/wolff.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/kurtz.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/mercedes_car_03.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/antonelli.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/brawn.jpg",
+          "focus_y": 0.1
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/brawn_gp_2009.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/city_london.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/spa_track.jpg",
+          "focus_y": 0.45
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/yas_marina.jpg",
+          "focus_y": 0.45
+        }
+      ]
+    }
+  ]
+}

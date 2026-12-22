@@ -1,0 +1,23 @@
+{
+  "voice": "Algenib",
+  "models": [
+    "block_01:gemini-3.8-flash-tts(96.11s)",
+    "block_02:gemini-3.8-flash-tts(87.67s)",
+    "block_03:gemini-3.8-flash-tts(89.65s)",
+    "block_04:gemini-3.8-flash-tts(93.12s)"
+  ],
+  "voice_dur_sec": 366.555,
+  "act_cuts_sec": [
+    96.113,
+    183.782,
+    273.437
+  ],
+  "loudnorm": {
+    "input_i": "-14.01",
+    "input_tp": "-1.50",
+    "input_lra": "2.90"
+  },
+  "voice_clean": "videos/V011_EP08_Mercedes_Antonelli_Wolff_9B/02_roteiro_e_audio/ep08_voice_clean.wav",
+  "bgm_bed": "videos/V011_EP08_Mercedes_Antonelli_Wolff_9B/02_roteiro_e_audio/ep08_bgm_bed.wav",
+  "master_mix": "videos/V011_EP08_Mercedes_Antonelli_Wolff_9B/02_roteiro_e_audio/ep08_master_mix.wav"
+}
