@@ -50,3 +50,8 @@ secrets/
 *client_secret*.json
 *yt_*token*.json
 token*.json
+
+# Local episode scratch assets (hosted in Google Drive)
+videos/*/02_roteiro_e_audio/_tts_blocks/
+videos/*/03_assets_e_qa/real_photos/
+templates/remotion/public/vox_ep*/

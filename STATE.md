@@ -15,11 +15,11 @@
 - **Publicação:** **NUNCA** subir/publicar no YouTube sem aprovação explícita do usuário. Sempre adicionar longos na Playlist Oficial `PLZbkwsVUF_38` (posição 0).
 
 ## 3. O Que Já Está Pronto / Funcionando
-- **Manuais & Playbooks:**
-  - `brand/MANUAL_PRODUCAO_ESTILO_C.md` (regras V5.3 permanentes)
-  - `brand/THUMBNAIL_PLAYBOOK_F1.md` (playbook de thumbnails F1)
-- **Templates Remotion VOX:** **`VoxEpisodeEngine` V6.0 (Cinetic-VOX)** (`templates/remotion/src/cinetic/` + `src/compositions/VoxEpisodeEngine.tsx`, adaptado de `Leonxlnx/cinetic` MIT: `Camera` 3D, `RiseWords`, `BarReveal`, `Odometer`, `PenMarks`, `CuttingMat`, `TelemetryGrid`, `AnimatedBarRace`, `DonutSplit`, `ValuationCurve`, `StatTelemetryGrid`, `SceneTransitionWrapper` — 10 templates data-driven) + legados `EP05FerrariVasseurVox.tsx`, `EP05VoxAnimationsV2.tsx`, `EP05VoxSyncV3.tsx`, `EP06CadillacVox.tsx`.
-- **Scripts de Publicação YouTube:** `scripts/publish_ep04_batch.py`, `scripts/publish_ep05_batch.py`.
+- **Manuais & Playbooks (Padrão Oficial V6.0 Cinetic-VOX):**
+  - `brand/REGRAS_PIPELINE_ATUAL.md` (regras **V6.0 Cinetic-VOX** + travas V5.3+ consolidadas no EP08)
+  - `brand/MANUAL_PRODUCAO_ESTILO_C.md` (seção 14 = V6.0), `brand/THUMBNAIL_PLAYBOOK_F1.md`, `templates/remotion/src/cinetic/README.md`
+- **Templates Remotion VOX:** **`VoxEpisodeEngine` V6.0 (Cinetic-VOX)** (`templates/remotion/src/cinetic/` + `src/compositions/VoxEpisodeEngine.tsx`, adaptado de `Leonxlnx/cinetic` MIT: `Camera` 3D, `RiseWords`, `BarReveal`, `Odometer`, `PenMarks`, `CuttingMat`, `TelemetryGrid`, `AnimatedBarRace`, `DonutSplit`, `ValuationCurve`, `StatTelemetryGrid`, `SceneTransitionWrapper` — 10 templates data-driven) + legados `EP05*`/`EP06*`.
+- **Runners Genéricos (`scripts/`):** `build_episode_audio.py`, `assemble_vox_episode.py`, `build_episode_shorts.py`, `pre_qa_gate.py`, `publish_episode_batch.py` (zero `.py`/`.tsx` exclusivo por episódio).
 - **Episódios Publicados / Agendados (BRT — Zero Colisões):**
   - **EP01–EP03:** Publicados (`BvkkoIGXLZQ` Brawn GP, `uzp-n11jz0A` Stroll, `VXr5RRyiPlM` Verstappen).
   - **EP05** (`videos/V008_EP05_Ferrari_Queda_Vasseur_Horner`, *Por Que Ninguém Sobrevive no Comando da Ferrari*): **PUBLICADO** Ter 15/12 18:30 (`6a6Gy6MLiCo`, 542 views em 20/12) + Shorts `px-MGqQKks8` (1.374), `933AnLY4S6Q` (718), `Tsob1OT4Otk` (1.153).
@@ -31,4 +31,4 @@
 ## 4. Pendente Agora & Pontos em Aberto
 - **Ação manual no YouTube Studio (crítica para o teste 48h):** Vincular **"Vídeo relacionado"** nos 3 Shorts do **EP07** → `ZsmyyxZNQLU` (e fixar os comentários polarizadores), do EP06 → `8H_KQST4-Ek`, do EP05 → `6a6Gy6MLiCo` e do EP04 → `bpsfyIGAVbQ`.
 - **Analytics privado (OAuth):** `secrets/yt_sob_a_viseira_token.json` autenticado nesta VM (fora do git; `client_secret.json` baixado do Drive). Snapshot em `brand/analytics/SOB_A_VISEIRA_LIVE_API.json`.
-- **Próximo marco:** No chat fixo de Operações, agendar o **EP08** via `04_entregaveis_16x9/publish_manifest.json` (e após agendamento vincular "Vídeo relacionado" + fixar comentários polarizadores de `shorts_ep08_metadata.md`), e revisar o **teste 48h dos Shorts do EP07** (pós-`24/12`).
+- **Próximo marco:** (1) No chat fixo de Operações, agendar o **EP08** via `04_entregaveis_16x9/publish_manifest.json` + revisar o **teste 48h dos Shorts do EP07** (pós-`24/12`); (2) Abrir chat novo de produção para o **EP09**, já no padrão oficial **V6.0 Cinetic-VOX**.

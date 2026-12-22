@@ -1,76 +1,74 @@
 # REGRAS DO PIPELINE ATUAL — SOB A VISEIRA (`@sobaviseira`)
 
-Documento-mestre consolidado até o **EP05 V3** (Dez/2026). Todo chat novo deve seguir estas regras à risca para replicar o padrão exato aprovado no EP05.
+Documento-mestre consolidado no **EP08 (V6.0 Cinetic-VOX — 22 Dez 2026)**. Todo chat novo deve seguir estas regras à risca para replicar o padrão de motion design aprovado no EP08 (e manter as travas V5.3+).
 
 ---
 
-## 1. Travas Inegociáveis (V5.3+)
-- **Legendas em vídeos longos (`16:9`):** **PROIBIDO** queimar legendas em vídeos longos (decisão explícita do usuário).
-- **Legendas em Shorts (`9:16`):** Obrigatórias em estilo cinético, sempre na safe zone elevada **`y=1260`** (660px acima da base) para nunca cortar na UI do YouTube Shorts.
-- **Fotos reais obrigatórias:** Toda personalidade citada na narração **DEVE** aparecer com foto real (nunca genérica, nunca omitida — buscar via imprensa/Wikimedia e conferir visualmente).
-- **Zero Polaroids estáticas em Python:** Proibido usar colagens/Polaroids estáticas via PIL/OpenCV. 100% dos cards editoriais, timelines e citações devem ser cenas animadas em **Remotion (VOX Editorial + Naomi Cookbook)**.
-- **Zero equipe rival no B-roll:** Nunca inserir imagens de outra equipe em vídeo focado em uma escuderia (ex.: zero Red Bull em documentário da Ferrari).
-- **Zero lixo visual / direitos autorais:** Proibido usar clipes com legendas embutidas, marcas d'água de canais, placas de texto ou recortes amadores. Todo clipe de vídeo passa por auditoria de 5 pontos (`*_5pt_audit.jpg`).
-- **Incidentes e batidas de pista:** Usar obrigatoriamente sequência editorial de **3 fotos reais de imprensa** sobre fundo escuro VOX com flash de câmera e **crédito do fotógrafo/veículo no canto superior direito** (`PhotoSequenceScene`).
-- **Tipografia sem sobreposição:** Manter headlines em 1 linha (`whiteSpace: 'nowrap'`), carimbos 100% dentro das bordas da foto e zero colisão entre legenda inferior e crédito superior. Validar **100% dos frames** via `view_file` antes de entregar.
-- **Publicação controlada:** **NUNCA** subir ou agendar no YouTube sem ordem explícita do usuário. Sempre enviar primeiro para revisão no Google Drive.
+## 1. Travas Inegociáveis (V5.3+ / V6.0)
+- **Legendas em vídeos longos (`16:9`):** **PROIBIDO** queimar legendas contínuas ou lower-thirds em vídeos longos (decisão explícita do usuário).
+- **Legendas em Shorts (`9:16`):** Obrigatórias em estilo cinético, sempre na safe zone elevada **`y=1260`** (660px acima da base) + pílula dourada de CTA polarizador nos últimos `~3,8s` sobre **paisagem pura (zero rosto atrás da pílula)**.
+- **Fotos reais obrigatórias:** Toda personalidade citada na narração **DEVE** aparecer com foto real (nunca genérica, nunca omitida — buscar via Wikimedia/imprensa em lote e conferir visualmente via subagente).
+- **Zero PowerPoint estático / zero Polaroids em Python:** 100% dos gráficos, timelines, dossiês e aberturas rodam na engine **`VoxEpisodeEngine` V6.0 (Cinetic-VOX)** com movimento contínuo em todas as cenas (zero cenas congeladas).
+- **Zero equipe rival no B-roll:** Nunca inserir imagens de outra equipe fora de comparativo explícito do roteiro (ex.: zero Red Bull em vídeo da Ferrari; McLaren apenas como comparador financeiro no EP08).
+- **Zero lixo visual / direitos autorais:** Proibido usar clipes com legendas embutidas, marcas d'água, SVGs/mapas quebrados ou recortes amadores. Todo clipe de vídeo passa por auditoria de 5 pontos (`*_5pt_audit.jpg`).
+- **Incidentes e batidas de pista:** Usar sequência editorial de **3 fotos reais de imprensa** sobre fundo escuro com **crédito visível no canto superior direito** (`photo_sequence`).
+- **Tipografia sem sobreposição nem `PenMarks` cruzando texto:** Zero truncamento (`...`), zero texto fora da margem, `topimages` sempre com scrim escuro alto (`rgba(10,12,16,0.96 → 0.88 → 0)`) e `focusY` baixo (`~0.04`) em retratos com boné. Validar **100% das cenas** via subagente descartável antes de entregar.
+- **Publicação controlada:** **NUNCA** subir ou agendar no YouTube sem ordem explícita do usuário. O chat de produção apenas sobe no Drive e gera `04_entregaveis_16x9/publish_manifest.json` para o chat fixo de Operações.
 
 ---
 
 ## 2. Pesquisa e Roteiro
-- **Descoberta de pauta:** Usar `scripts/yt_research.py` (workflow gratuito via `yt-dlp`, sem depender de TubeLab) para mapear assuntos quentes das últimas 48h na F1 e identificar **outliers reais** (ex.: EP05 surfou outlier `83.1x` da saída de Vasseur), criando ângulo investigativo próprio (semelhante, nunca igual).
-- **Pautas que funcionam no canal:** Bastidores financeiros/contratos milionários (como pilotos/donos gastam e lucram), crises de poder nas equipes e viradas históricas técnicas/políticas.
-- **Duração-alvo:** Longos de **6m30s a 7m40s** (ritmo denso, zero enrolação); Shorts V3 de **25s a 32s** com gancho polarizador para gerar comentários.
-- **Estrutura do roteiro:** Gancho imediato nos primeiros 10–15s (fato chocante ou cifra real) → contexto factual com datas/números → virada/conflito principal (ex.: guerra interna, timeline histórica) → bastidores ocultos → fechamento com pergunta polarizadora para comentários.
-- **Fontes aceitas:** Imprensa oficial F1/FIA, Motorsport.com, Reuters, Sportico, Forbes, BBC/Sky Sports e comunicados oficiais. Nunca inventar números ou declarações.
-- **Escrita limpa para TTS:** Texto **100% PT-BR puro**, sem rubricas, marcações de cena ou instruções entre colchetes no texto enviado à API de voz (evita vazamento de prompt no áudio).
+- **Descoberta de pauta:** Usar `scripts/yt_research.py` (`yt-dlp`, gratuito) para mapear assuntos quentes na F1 e **outliers reais `>= 2.0x`**, criando ângulo investigativo próprio (superestrela/equipe de topo + cifra/bastidor).
+- **Duração-alvo:** Longos de **6m00s a 7m40s** (ritmo denso, zero enrolação); Shorts V3 de **25s a 35s** (8–10 cortes únicos ~3s cada, gancho polarizador).
+- **Estrutura do roteiro:** Gancho imediato nos primeiros 10–15s (`hookscore.py >= 72`, sem sumário) → contexto factual com datas/números → virada/conflito principal → bastidores financeiros → fechamento com pergunta polarizadora (`GÊNIO OU INJUSTO?`).
+- **Fontes aceitas:** UK Companies House, F1/FIA oficial, Forbes, Sportico, Motorsport.com, Reuters, BBC/Sky Sports. Nunca inventar números ou declarações.
+- **Escrita limpa para TTS:** Texto **100% PT-BR puro**, sem rubricas nem colchetes (evita vazamento de prompt no áudio).
 
 ---
 
 ## 3. Voz, Áudio e Ritmo
-- **TTS oficial:** **Gemini 3.8 Flash TTS** (`MODEL = "gemini-3.8-flash-tts"`, `VOICE = "Algenib"`, endpoint `generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-tts:generateContent`), executado via `.venv` (`/home/antigravity/f1-channel-factory/.venv/bin/python3`).
-- **Alinhamento word-level:** Rodar `faster-whisper` sobre o áudio final para gerar `whisper_*_segments.json` e `whisper_*_words.json`. **Regra crítica (corrigida no EP05 V3):** sincronizar entradas de cards/timelines/fotos no Remotion aos **timestamps exatos das palavras** do narrador (não apenas duração total) para eliminar atraso semântico entre voz e imagem.
-- **BGM & Mixagem:** Usar cama sonora base `videos/V004_EP01_Brawn_GP_2009_1_Libra/02_roteiro_e_audio/ep01_bgm_bed.wav` (com `bgm_offset` variado por Short) com ducking automático via `sidechaincompress` sob a voz `Algenib` e normalização em `-14 LUFS`.
-- **Sincronia de master:** Garantir drift áudio/vídeo `<= 0.05s` (no EP05 V3: `0.015s`) e 30fps CFR limpo.
+- **TTS oficial:** **Gemini 3.8 Flash TTS** (`gemini-3.8-flash-tts`, voz `Algenib`), gerado via runner genérico **`scripts/build_episode_audio.py`** (`--blocks 4`).
+- **Alinhamento word-level:** Rodar `faster-whisper` (`pt`, `word_timestamps=True`) gerando `whisper_*_segments.json` e `whisper_*_words.json`, higienizando erros de ASR em nomes próprios antes de montar legendas/cenas. **Sincronizar beats, barras, donuts, curvas e `PenMarks` aos timestamps exatos falados (`beat_times_sec` / `at_sec`).**
+- **BGM & Mixagem:** Cama sonora `ep01_bgm_bed.wav` (`bgm_offset` variado por Short) + `sidechaincompress` sob a voz `Algenib`, normalizada em **`-14 LUFS`** (`TP <= -1.5`).
+- **Sincronia de master:** Drift áudio/vídeo `<= 0.05s` e `30fps CFR` limpo (EP08 V6.0: `0.0113s`).
 
 ---
 
-## 4. Visual, Remotion e Montagem
-- **Evolução consolidada (V1 → V2 → V3 no EP05):**
-  - *V1 → V2:* Eliminadas Polaroids estáticas em Python; criadas timelines animadas em 3 atos (2008→2026), highlighters VOX amarelos animados e bolha de WhatsApp animada.
-  - *V2 → V3:* Removido 100% do B-roll rival (Red Bull) e clipes com legendas embutidas; criadas sequências de 3 fotos reais de imprensa com crédito (México e Las Vegas); sincronizados os frames exatos do Remotion ao `whisper_ep05_words.json`; corrigida tipografia/carimbos em todas as cenas VOX (`#08`, `#14`, `#16`, `#20`, `#24`, `#28`).
-- **Arquivos-modelo de referência (copiar estrutura para novos episódios):**
-  - Áudio + Whisper: `videos/V008_EP05_Ferrari_Queda_Vasseur_Horner/build_ep05_audio.py`
-  - Coleta de fotos reais: `videos/V008_EP05_Ferrari_Queda_Vasseur_Horner/fetch_ep05_photos.py`
-  - Montagem 16:9 V3 (cache em `/tmp/*_ts/` + QA grid): `videos/V008_EP05_Ferrari_Queda_Vasseur_Horner/assemble_ep05_v3_vox.py`
-  - 3 Shorts V3 Full-Screen 9:16: `videos/V008_EP05_Ferrari_Queda_Vasseur_Horner/build_ep05_shorts_v3.py`
-  - Composições Remotion VOX: `templates/remotion/src/compositions/EP05FerrariVasseurVox.tsx`, `EP05VoxAnimationsV2.tsx`, `EP05VoxSyncV3.tsx`
-- **Comandos padrão de execução:**
-  - **Render Remotion** (VM tem 2 cores → usar `--concurrency=2`):
-    `npx remotion render <CompId> <out.mp4> --props='{"sceneId":"<id>"}' --codec=h264 --concurrency=2` (em `templates/remotion/`)
-  - **Montagem / Shorts / Áudio** (sempre com `.venv` que tem `cv2` e `faster-whisper`):
-    `/home/antigravity/f1-channel-factory/.venv/bin/python3 <script.py>`
-  - **Re-render rápido de ajuste:** Deletar apenas os `.ts` afetados em `/tmp/ep05_v3_ts/` e re-executar `assemble_*_v3_vox.py` (~15s).
-  - **B-roll real de corridas/onboard:** Baixar em 1080p via offload no Google Colab (`scripts/colab_render_offload.ipynb`), encerrando a sessão ao terminar.
-- **Anti-tremor obrigatório (Lição EP06 0:20):** **Proibido** Ken Burns por slice inteiro (`src[y0:y0+vh, x0:x0+vw]`) e `wiggle1D`/posterização 12fps em cards ou retratos com zoom — usar obrigatoriamente `cv2.warpAffine` sub-pixel (`np.float64`, `INTER_CUBIC`/`INTER_LINEAR`, `BORDER_REFLECT_101`), render Remotion `--concurrency=1` quando houver interpolação fina e teste automático `dx_rev == 0` e `jitter_ratio < 0.20` em todos os shots `img`.
+## 4. Visual, Cinetic-VOX V6.0 (`VoxEpisodeEngine`) e Montagem
+- **Padrão obrigatório (EP08+): zero `.tsx` novo e zero `.py` novo por episódio.**
+  - **Engine permanente:** **`VoxEpisodeEngine`** (`templates/remotion/src/compositions/VoxEpisodeEngine.tsx`) + kit **`templates/remotion/src/cinetic/`** (adaptado de `Leonxlnx/cinetic`, MIT — ver `templates/remotion/src/cinetic/README.md`).
+  - **10 templates data-driven via `scene_plan.json`:** `titlestack`, `bar_compare` (horizontal e divergente `+/-` com avatares), `donut_split` (anel SVG + odômetro), `growth_curve` (curva animada + insights), `printcutaway` (`CuttingMat` + `PhotoDevelop` + `Marker`), `topimages` (spotlight por beat + câmera `follow` + scrim alto), `photo_sequence` (cortes com shutter + `stats` HUD de telemetria), `card_financeiro` (card 3D + `sub_metrics`), `timeline` (trilho SVG ao vivo + dot viajante) e `bigwords` (`BarReveal` ou `cta_duel`).
+  - **Princípios de motion design obrigatórios:** palco `<Camera>` `preserve-3d` com `drift` contínuo (zero tela parada e zero `shake()`), `RiseWords` (máscara `overflow: hidden` no lugar de fade genérico), `Odometer` stepped em PT-BR, `settle` amortecido sem quique barato, `PenMarks` SVG `onTwos` (ancorados fora de textos) e transições alternadas (`whip_left/right/up`, `iris_circle`, `shutter_wipe`, `zoom_punch`) sem repetir a mesma consecutivamente.
+  - **Episódio-referência V6.0 aprovado:** `videos/V011_EP08_Mercedes_Antonelli_Wolff_9B/02_roteiro_e_audio/scene_plan.json` (23/23 cenas com movimento contínuo).
+- **Runners genéricos obrigatórios (em `scripts/`):**
+  - Áudio: `scripts/build_episode_audio.py`
+  - Montagem `16:9`: `scripts/assemble_vox_episode.py --scene-plan ... --audio ... --photos-dir ... --stage-name vox_epXX --concurrency 1 --cache-dir /tmp/epXX_vox_cache --out ...`
+  - Shorts V3 `9:16`: `scripts/build_episode_shorts.py --plan <shorts_plan.json>`
+  - Validação pré-QA: `scripts/pre_qa_gate.py`
+  - Agendamento YouTube (apenas no chat de Operações): `scripts/publish_episode_batch.py --manifest <publish_manifest.json>`
+- **Render paralelo em CPU (4 cores VM) & Cache:**
+  - Construir o bundle **1 única vez** antes de paralelizar (`ensure_bundle`).
+  - Rodar **smoke-test de 1 cena complexa** (ex.: `bar_compare` / `donut_split`) e auditar `18%/55%/88%` antes de disparar o lote completo.
+  - Renderizar em lotes curtos de **2 cenas por worker** (`--concurrency=1`, máx. 4 workers simultâneos) para evitar timeout de 10 min do wrapper bash.
+  - **Regra crítica de cache:** `assemble_vox_episode.py` faz hash apenas de `props + frames`. Se alterar qualquer arquivo em `src/cinetic/` ou `VoxEpisodeEngine.tsx`, **deletar `bundle/` e os `.mp4` das cenas afetadas** antes de re-renderizar.
+- **Anti-tremor obrigatório:** Proibido Ken Burns por slice inteiro ou `wiggle1D` em retratos/cards. Usar `transform` sub-pixel `float64` (`Camera` / `PhotoDevelop` no Remotion e `cv2.warpAffine` nos Shorts). Em cortes secos de Shorts/montagens, validar `intra_slide_dx_rev == 0`.
 
 ---
 
 ## 5. Thumbnail, SEO e Shorts
-- **Thumbnails (`1280x720`):** Seguir `brand/THUMBNAIL_PLAYBOOK_F1.md` (12 formatos de alta CTR filtrados de `@Richard_YTS` 2026; ex.: `#49 The Center Headline` usado no EP05) geradas com **Nano Banana Pro** (`generate_image`), texto curto de impacto (3–4 palavras, ex.: `6º EM 18 ANOS`), sem repetir literalmente o título.
-- **Pacote obrigatório por episódio:** **1 vídeo longo `16:9` + 3 Shorts V3 Full-Screen `9:16`** (com áudio próprio Gemini 3.8 TTS, gancho nos primeiros 2s, pergunta polarizadora no final e legendas em `y=1260`).
-- **SEO (`seo_and_chapters.md`):** Título curto e forte (<55 caracteres), descrição com gancho real + **capítulos com timestamps começando em `00:00`** (compatíveis com regras do YouTube), 12–15 tags focadas em busca PT-BR, hashtags no final e **comentário fixado** sugerido.
-- **Vínculo Shorts → Longo (obrigatório pós-upload):** A API v3 não preenche **"Vídeo relacionado"** nos Shorts; sempre orientar o usuário a vincular os 3 Shorts ao longo correspondente no YouTube Studio para quebrar o *cold start* do longo.
+- **Thumbnails (`1280x720`):** Seguir `brand/THUMBNAIL_PLAYBOOK_F1.md` + `thumbnail-concepts` via `generate_image` (referências reais), gerando variantes A/B (`Thumb B` primária de contraste numérico forte), texto curto (2–4 palavras) sem repetir o título (`title.py` `>= 90/100`).
+- **Pacote obrigatório por episódio:** **1 longo `16:9` + 3 Shorts V3 `9:16`** (8–10 cortes ~3s, `caption_y=1260`, pílula dourada `cta_prompt` sobre paisagem pura sem rostos, `shorts_epXX_metadata.md` com comentários polarizadores fixados).
+- **SEO (`seo_and_chapters.md`):** Título curto (`< 55` chars), capítulos travados **pós-Whisper** começando em `00:00` (`chapters.py` válido), 12–15 tags PT-BR e comentário fixado.
+- **Vínculo Shorts → Longo (manual no YouTube Studio):** Orientar sempre o chat de Operações/usuário a vincular **"Vídeo relacionado"** nos 3 Shorts ao longo e fixar os comentários polarizadores.
 
 ---
 
-## 6. Publicação e Entrega
-- **Checklist pré-entrega (obrigatório antes de mostrar ao usuário):**
-  1. Grid de todos os shots (`*_all_shots_qa.jpg`) + auditoria de 5 pontos dos vídeos (`*_5pt_audit.jpg`) inspecionados via `view_file`.
-  2. Inspeção full-res das cenas Remotion com texto/carimbos/créditos e 15/15 frames dos 3 Shorts.
-  3. Zero equipe rival, zero legendas em longo, drift `<= 0.05s`, áudio sem corte/ruído.
-- **Entrega para aprovação (Google Drive):** Subir entregas para a pasta do episódio no Drive com `gdrive mutate upload <arquivo> --parent <FOLDER_ID>` (nota: a CLI **não** aceita `--name` nem `--file`) e criar cards `.url.json` (`UserFacing: true`).
-- **Publicação YouTube (somente após "OK" explícito):**
-  - Usar scripts baseados em `scripts/publish_ep05_batch.py` com token `secrets/yt_sob_a_viseira_token.json` (`categoryId="17"`, `defaultLanguage="pt-BR"`, `privacyStatus="private"`, `publishAt` em UTC).
-  - Aplicar thumbnail via `yt.thumbnails().set(...)` e inserir o vídeo longo no topo (`position: 0`) da Playlist Oficial **`PLZbkwsVUF_38`** (*Dossiês Bilionários da Fórmula 1 | Sob a Viseira*).
-  - **Regra de calendário (zero concorrência):** Consultar a API ao vivo antes de agendar; manter **48h–72h de intervalo entre vídeos longos** e **>= 6h entre Shorts** (máximo 2 Shorts/dia, nunca no mesmo horário).
+## 6. QA Visual, Drive e Entrega
+- **Checklist pré-entrega obrigatório:**
+  1. `pre_qa_gate.py` → `[PRE-QA PASS]` (`scene_plan: OK`, `av_drift <= 0.05s`, `caption_y=1260` nos Shorts).
+  2. Prova quantitativa de movimento no Master `16:9`: **`23/23` cenas ativas (`mean_diff > 0.25`)** (zero cenas congeladas).
+  3. **3 contact sheets (`<= 1280px`)** auditados via subagente descartável (`invoke_subagent`, nunca `view_file` em lote no chat principal): grade completa de todas as cenas, **sheet de movimento (`15% / 50% / 85%`) de 6 cenas hero** (provando progressão de gráficos/odômetros/câmeras) e sheet dos 3 Shorts (`dur - 1.5s` com pílula dourada).
+  4. Medir bboxes exatos antes de posicionar setas/loops `PenMarks` (nunca cruzar título, parágrafo, barra ou donut) e garantir zero truncamento de rótulos.
+- **Google Drive:** Subir com `gdrive mutate upload <arq> --parent <FOLDER_ID>`. Em revisões de arquivo já enviado, usar **`gdrive mutate update <FILE_ID> <arq>`** (in-place, preserva ID e link). Limpar `templates/remotion/public/vox_epXX` antes de commitar.
+- **Publicação YouTube (somente no chat de Operações após aprovação explícita):** Usar `scripts/publish_episode_batch.py --manifest <publish_manifest.json>` (`PLZbkwsVUF_38` pos. 0, `48–72h` entre longos, `>= 6h` entre Shorts, máx. 2 Shorts/dia).
+

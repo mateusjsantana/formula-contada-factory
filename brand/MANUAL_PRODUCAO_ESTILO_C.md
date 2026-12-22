@@ -138,3 +138,14 @@ Nenhum vídeo é marcado como pronto ou entregue no Drive sem passar nos **10 it
    - Escolher sempre um dos **12 formatos campeões de 2026** (ex.: `#49 The Center Headline`, `#44 Cutaway + One Word`, `#11 Low to Big Number`, `#12 Red to Green`) e executar no **Nano Banana Pro (`models/gemini-3-pro-image`)**.
 5. **Shorts V3 Tela Cheia `9:16` (`25s – 32s`):**
    - Vídeos de corrida/onboard e fotos preenchendo `100%` da tela vertical `9:16`, duração enxuta (`25–32s`), abertura de choque em `0.0s`, pergunta polarizadora nos últimos `3s` e legendas cinéticas em zona segura elevada (`y=1260`, CTA `y=1430`).
+
+---
+
+## 14. Evolução Oficial V6.0 — Cinetic-VOX Motion Design (Consolidado no EP08 — 22 Dez 2026)
+
+> **Referência Aprovada:** `V011_EP08_Mercedes_Antonelli_Wolff_9B` (`116MB`, `366.57s`, `drift=0.0113s`, `23/23` cenas com movimento contínuo, QA visual/motion `PASS`).
+
+1. **Kit Reutilizável (`templates/remotion/src/cinetic/`):** Adaptado de `Leonxlnx/cinetic` (MIT, zero deps npm extras, zero `feGaussianBlur` ou `<canvas>` loops para render rápido em CPU): `motion.ts` (`expoOut`, `settle`, `follow`, `logScale`, `onTwos`, `fmtPtBr`), `camera.tsx` (`<Camera>` 3D + `drift`), `type.tsx` (`RiseWords`, `BarReveal`, `Odometer`, `Marker`, `Scramble`, `TextWindow`), `grounds.tsx` (`TelemetryGrid`, `CuttingMat`, `PaperGrid`, `GhostWord`, `ProgressRail`), `fx.tsx` (`PenMarks`, `LightSweep`, `PhotoDevelop`, `SceneTransitionWrapper`) e `charts.tsx` (`AnimatedBarRace`, `DonutSplit`, `ValuationCurve`, `StatTelemetryGrid`).
+2. **Engine Única Data-Driven (`VoxEpisodeEngine.tsx`):** Zero `.tsx` novo por episódio. Todos os 10 templates (`titlestack`, `bar_compare`, `donut_split`, `growth_curve`, `printcutaway`, `topimages`, `photo_sequence`, `card_financeiro`, `timeline`, `bigwords`) são dirigidos exclusivamente por `scene_plan.json` (`schemas/scene_plan.schema.json`). Documentação de props e lições de QA em `templates/remotion/src/cinetic/README.md`.
+3. **Motion QA Obrigatório (EP09+):** Além de `pre_qa_gate.py`, gerar prova quantitativa (`mean_diff > 0.25` em 100% das cenas), contact sheet de progressão (`15% / 50% / 85%` em 6 cenas hero) e medir bboxes antes de posicionar `PenMarks`. Em edições de `.tsx`, sempre limpar `bundle/` e cache das cenas afetadas.
+
