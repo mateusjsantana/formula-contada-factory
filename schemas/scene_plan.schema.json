@@ -123,7 +123,10 @@
               "bigwords",
               "printcutaway",
               "topimages",
-              "photo_sequence"
+              "photo_sequence",
+              "bar_compare",
+              "donut_split",
+              "growth_curve"
             ]
           },
           "a_b_roll": {

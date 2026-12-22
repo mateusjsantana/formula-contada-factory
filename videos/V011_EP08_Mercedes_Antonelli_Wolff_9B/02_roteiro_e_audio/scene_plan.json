@@ -24,11 +24,40 @@
       "narration_text": "EP08 cena 01 sincronizada ao audio Whisper (0.00s-9.90s)",
       "visual_summary": "US$ 5 MILHÕES",
       "template_props": {
-        "eyebrow": "SOB A VISEIRA • F1 2026",
-        "title": "US$ 5 MILHÕES",
-        "subtitle": "CAMPEÃO MUNDIAL AOS 20",
-        "accent_color": "#E5B84B",
-        "bg_mode": "dark"
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "ghost_word": "F1 2026",
+        "bg_image": "vox_ep08/antonelli.jpg",
+        "eyebrow": "DOSSIÊ MERCEDES • F1 2026",
+        "odometer": {
+          "from": 0,
+          "value": 5,
+          "prefix": "US$ ",
+          "suffix": " MILHÕES",
+          "start_sec": 0.4,
+          "dur_sec": 1.3
+        },
+        "subtitle": "FIXOS ANTES DOS BÔNUS",
+        "title": "CAMPEÃO MUNDIAL AOS 20 ANOS",
+        "beat_times_sec": [
+          0.2,
+          4.3,
+          6.4
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 116,
+            "y": 546,
+            "tx": 780,
+            "ty": 546,
+            "color": "#E5B84B",
+            "at_sec": 4.8,
+            "dur_sec": 0.55
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
       },
       "lower_third": {
         "enabled": false,
@@ -63,18 +92,50 @@
       "template_props": {
         "eyebrow": "FORBES • 08/12/2026",
         "title": "ÚLTIMO NO TOP 10",
-        "metric_value": "US$ 5M FIXOS",
-        "subtitle": "Kimi Antonelli virou o campeão mais jovem da história com o menor salário fixo do top 10.",
-        "source_note": "Fonte: Forbes (08/12/2026)",
         "accent_color": "#D92D20",
+        "odometer": {
+          "from": 50,
+          "value": 5,
+          "prefix": "US$ ",
+          "suffix": "M FIXOS",
+          "start_sec": 1.2,
+          "dur_sec": 1.4
+        },
+        "subtitle": "Campeão mais jovem da história da F1 e último em salário fixo no ranking.",
+        "marker_phrase": "salário fixo no ranking",
+        "secondary_badge": "TOP 10 FORBES: #10",
+        "secondary_badge_at_sec": 9.8,
+        "source_note": "Fonte: Forbes Highest-Paid F1 Drivers (08/12/2026)",
         "images": [
           {
             "src": "vox_ep08/antonelli.jpg",
+            "label": "Kimi Antonelli",
             "credit": "Wikimedia CC",
-            "focusY": 0.16
+            "focusY": 0.06
           }
         ],
-        "bg_mode": "grid"
+        "beat_times_sec": [
+          0.5,
+          1.2,
+          7.3,
+          12.0
+        ],
+        "pen_marks": [
+          {
+            "kind": "arrow",
+            "x": 745,
+            "y": 438,
+            "tx": 572,
+            "ty": 490,
+            "bend": 0.22,
+            "color": "#1E40AF",
+            "at_sec": 7.6,
+            "dur_sec": 0.5,
+            "width": 6
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
       },
       "lower_third": {
         "enabled": false,
@@ -101,36 +162,81 @@
       "target_end_sec": 41.8,
       "duration_sec": 18.0,
       "engine": "remotion",
-      "template_id": "topimages",
+      "template_id": "bar_compare",
       "a_b_roll": "Hybrid",
       "cut_keyword": "s03_rivals_pay",
       "narration_text": "EP08 cena 03 sincronizada ao audio Whisper (23.80s-41.80s)",
       "visual_summary": "FIXO DOS RIVAIS",
       "template_props": {
-        "title": "FIXO DOS RIVAIS (FORBES)",
-        "subtitle": "VALORES FIXOS ANUAIS ANTES DE BÔNUS • 2026",
-        "accent_color": "#E10600",
-        "images": [
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "SALÁRIOS",
+        "eyebrow": "FORBES • SALÁRIOS FIXOS 2026",
+        "title": "ABISMO NO TOP 10",
+        "subtitle": "Comparativo de salário fixo anual (antes de bônus)",
+        "top_badge": "13× MENOS QUE O VICE",
+        "top_badge_at_sec": 14.5,
+        "bar_max": 75,
+        "bars": [
           {
-            "src": "vox_ep08/verstappen.jpg",
-            "label": "VERSTAPPEN • US$ 65M",
-            "credit": "Wikimedia CC",
-            "focusY": 0.14
+            "label": "Hamilton",
+            "sublabel": "Ferrari • Fixo",
+            "value": 70,
+            "display_prefix": "US$ ",
+            "display_suffix": "M",
+            "color": "#DC2626",
+            "avatar_src": "vox_ep08/hamilton.jpg",
+            "at_sec": 8.0
           },
           {
-            "src": "vox_ep08/hamilton.jpg",
-            "label": "HAMILTON • US$ 70M",
-            "credit": "Wikimedia CC",
-            "focusY": 0.14
+            "label": "Verstappen",
+            "sublabel": "Vice-campeão 2026",
+            "value": 65,
+            "display_prefix": "US$ ",
+            "display_suffix": "M",
+            "color": "#3B82F6",
+            "avatar_src": "vox_ep08/verstappen.jpg",
+            "at_sec": 1.4
           },
           {
-            "src": "vox_ep08/stroll.jpg",
-            "label": "STROLL • US$ 12M",
-            "credit": "Wikimedia CC",
-            "focusY": 0.14
+            "label": "Lance Stroll",
+            "sublabel": "0 pts • 14 DNFs/23",
+            "value": 12,
+            "display_prefix": "US$ ",
+            "display_suffix": "M",
+            "color": "#10B981",
+            "avatar_src": "vox_ep08/stroll.jpg",
+            "at_sec": 11.3
+          },
+          {
+            "label": "Antonelli",
+            "sublabel": "Campeão 2026",
+            "value": 5,
+            "display_prefix": "US$ ",
+            "display_suffix": "M",
+            "color": "#E5B84B",
+            "highlight": true,
+            "avatar_src": "vox_ep08/antonelli.jpg",
+            "at_sec": 14.2,
+            "badge": "13× MENOS"
           }
         ],
-        "bg_mode": "paper"
+        "source_note": "Fonte: Forbes Highest-Paid Formula 1 Drivers (08/12/2026)",
+        "pen_marks": [
+          {
+            "kind": "arrow",
+            "x": 1395,
+            "y": 555,
+            "tx": 1675,
+            "ty": 765,
+            "bend": -0.25,
+            "color": "#E5B84B",
+            "at_sec": 14.8,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "zoom_punch"
       },
       "lower_third": {
         "enabled": false,
@@ -157,30 +263,63 @@
       "target_end_sec": 58.6,
       "duration_sec": 16.8,
       "engine": "remotion",
-      "template_id": "topimages",
+      "template_id": "bar_compare",
       "a_b_roll": "Hybrid",
       "cut_keyword": "s04_garage_irony",
       "narration_text": "EP08 cena 04 sincronizada ao audio Whisper (41.80s-58.60s)",
       "visual_summary": "ANTONELLI VS RUSSELL",
       "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#00D2BE",
+        "ghost_word": "GARAGEM",
+        "eyebrow": "MERCEDES • RENDA TOTAL DE PISTA",
         "title": "IRONIA NA PRÓPRIA GARAGEM",
-        "subtitle": "150 PONTOS À FRENTE • US$ 500 MIL A MENOS",
-        "accent_color": "#E5B84B",
-        "images": [
+        "subtitle": "Salário fixo + bônus estimados na temporada 2026",
+        "top_badge": "+150 PTS À FRENTE DE RUSSELL",
+        "top_badge_at_sec": 3.4,
+        "bar_max": 34,
+        "bars": [
           {
-            "src": "vox_ep08/antonelli.jpg",
-            "label": "ANTONELLI • US$ 29M",
-            "credit": "Wikimedia CC",
-            "focusY": 0.04
+            "label": "Russell",
+            "sublabel": "3º • 17M + 12,5M",
+            "value": 29.5,
+            "decimals": 1,
+            "display_prefix": "US$ ",
+            "display_suffix": "M",
+            "color": "#94A3B8",
+            "avatar_src": "vox_ep08/russell.jpg",
+            "at_sec": 7.1
           },
           {
-            "src": "vox_ep08/russell.jpg",
-            "label": "RUSSELL • US$ 29,5M",
-            "credit": "Wikimedia CC",
-            "focusY": 0.04
+            "label": "Antonelli",
+            "sublabel": "1º • 5M + 24M",
+            "value": 29.0,
+            "decimals": 1,
+            "display_prefix": "US$ ",
+            "display_suffix": "M",
+            "color": "#00D2BE",
+            "highlight": true,
+            "avatar_src": "vox_ep08/antonelli.jpg",
+            "at_sec": 9.8,
+            "badge": "-US$ 500 MIL"
           }
         ],
-        "bg_mode": "dark"
+        "source_note": "Fonte: Forbes (08/12/2026) & Classificação Oficial F1 2026",
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 1598,
+            "y": 746,
+            "tx": 1830,
+            "ty": 746,
+            "color": "#E10600",
+            "at_sec": 12.8,
+            "dur_sec": 0.45,
+            "width": 6
+          }
+        ],
+        "transition_in": "whip_right",
+        "transition_out": "shutter_wipe"
       },
       "lower_third": {
         "enabled": false,
@@ -213,32 +352,55 @@
       "narration_text": "EP08 cena 05 sincronizada ao audio Whisper (58.60s-75.60s)",
       "visual_summary": "A APOSTA DE BRACKLEY",
       "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#00A19B",
         "title": "A APOSTA DE BRACKLEY",
-        "accent_color": "#E10600",
+        "beat_times_sec": [
+          5.0,
+          10.1,
+          13.1,
+          15.0
+        ],
         "timeline": [
           {
             "year": "2019",
-            "title": "Academia aos 12",
-            "detail": "Captado por Toto Wolff e Gwen Lagrue."
+            "title": "ACADEMIA",
+            "detail": "Recrutado pela Mercedes aos 12 anos.",
+            "at_sec": 5.0
           },
           {
             "year": "2023",
-            "title": "Pulou a F3",
-            "detail": "Aceleração direta da Formula Regional."
+            "title": "PLANO ACELERADO",
+            "detail": "Toto Wolff e Gwen Lagrue pulam a F3.",
+            "at_sec": 10.1
           },
           {
             "year": "2024",
-            "title": "Estreia na F2",
-            "detail": "Temporada de adaptação aos 17 anos."
+            "title": "FÓRMULA 2",
+            "detail": "Preparação direta para a vaga de Hamilton.",
+            "at_sec": 13.1
           },
           {
-            "year": "2025",
-            "title": "Titular aos 18",
-            "detail": "Escolhido para substituir Hamilton.",
-            "highlight": true
+            "year": "2026",
+            "title": "CAMPEÃO",
+            "detail": "Título mundial aos 20 anos e 68 dias.",
+            "highlight": true,
+            "at_sec": 15.0
           }
         ],
-        "bg_mode": "paper"
+        "pen_marks": [
+          {
+            "kind": "ring",
+            "x": 1580,
+            "y": 465,
+            "r": 115,
+            "color": "#E10600",
+            "at_sec": 15.3,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "whip_left"
       },
       "lower_third": {
         "enabled": false,
@@ -271,28 +433,33 @@
       "narration_text": "EP08 cena 06 sincronizada ao audio Whisper (75.60s-96.00s)",
       "visual_summary": "MONZA 2024 A 2025",
       "template_props": {
+        "accent_color": "#00D2BE",
         "title": "DE MONZA 2024 À ESTREIA",
         "images": [
           {
             "src": "vox_ep08/hamilton.jpg",
-            "label": "SAÍDA DE HAMILTON P/ FERRARI",
+            "label": "Saída de Hamilton para a Ferrari",
             "credit": "Wikimedia CC",
-            "focusY": 0.14
+            "focusY": 0.14,
+            "at_sec": 0.0
           },
           {
             "src": "vox_ep08/monza_track.jpg",
-            "label": "TL1 EM MONZA • AGO/2024",
+            "label": "30/08/2024 • Batida em Monza (TL1)",
             "credit": "SkySat / Wikimedia CC",
-            "focusY": 0.48
+            "focusY": 0.45,
+            "at_sec": 7.1
           },
           {
             "src": "vox_ep08/spa_track.jpg",
-            "label": "ESTREIA 2025 • 3 PÓDIOS",
+            "label": "2025 • Titular e 3 pódios na estreia",
             "credit": "SkySat / Wikimedia CC",
-            "focusY": 0.48
+            "focusY": 0.45,
+            "at_sec": 13.1
           }
         ],
-        "bg_mode": "dark"
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_right"
       },
       "lower_third": {
         "enabled": false,
@@ -325,30 +492,40 @@
       "narration_text": "EP08 cena 07 sincronizada ao audio Whisper (96.00s-114.40s)",
       "visual_summary": "RECORDE HISTÓRICO 2026",
       "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
         "title": "CAMPEÃO AOS 20 ANOS E 68 DIAS",
-        "subtitle": "TÍTULO NO MÉXICO • 1º ITALIANO DESDE 1953",
-        "accent_color": "#E5B84B",
+        "subtitle": "4 etapas de folga • 3 anos abaixo de Vettel • 1º italiano desde 1953",
+        "beat_times_sec": [
+          2.6,
+          10.6,
+          13.9
+        ],
         "images": [
           {
             "src": "vox_ep08/mexico_gp.jpg",
             "label": "MÉXICO • 01/11/2026",
             "credit": "Wikimedia CC",
-            "focusY": 0.45
+            "focusY": 0.45,
+            "at_sec": 2.6
           },
           {
             "src": "vox_ep08/vettel.jpg",
             "label": "VETTEL • 2010 (23A)",
             "credit": "Wikimedia CC",
-            "focusY": 0.04
+            "focusY": 0.04,
+            "at_sec": 10.6
           },
           {
             "src": "vox_ep08/ascari.jpg",
-            "label": "ASCARI • 1953 (73 ANOS)",
+            "label": "ASCARI • 1953 (HÁ 73 ANOS)",
             "credit": "Arquivo / PD",
-            "focusY": 0.15
+            "focusY": 0.12,
+            "at_sec": 13.9
           }
         ],
-        "bg_mode": "dark"
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_left"
       },
       "lower_third": {
         "enabled": false,
@@ -381,28 +558,67 @@
       "narration_text": "EP08 cena 08 sincronizada ao audio Whisper (114.40s-132.20s)",
       "visual_summary": "DOMÍNIO MERCEDES 2026",
       "template_props": {
-        "title": "TEMPORADA 2026",
+        "accent_color": "#E5B84B",
+        "title": "DOMÍNIO 2026",
         "images": [
           {
             "src": "vox_ep08/yas_marina.jpg",
-            "label": "442 PTS • 10 VITÓRIAS",
+            "label": "Encerramento em Abu Dhabi",
             "credit": "Wikimedia CC",
-            "focusY": 0.48
+            "focusY": 0.48,
+            "at_sec": 0.0
           },
           {
             "src": "vox_ep08/mercedes_car_03.jpg",
-            "label": "18 PÓDIOS • 7 POLES",
+            "label": "Mercedes-AMG F1 • Temporada 2026",
             "credit": "Wikimedia CC",
-            "focusY": 0.48
+            "focusY": 0.5,
+            "at_sec": 4.2
           },
           {
             "src": "vox_ep08/interlagos.jpg",
-            "label": "CONSTRUTORES • 734 PTS",
+            "label": "Construtores no Brasil (+189 pts)",
             "credit": "Wikimedia CC",
-            "focusY": 0.45
+            "focusY": 0.45,
+            "at_sec": 10.5
           }
         ],
-        "bg_mode": "dark"
+        "stats": [
+          {
+            "value": 442,
+            "label": "PONTOS PILOTO",
+            "at_sec": 3.7,
+            "highlight": true
+          },
+          {
+            "value": 10,
+            "label": "VITÓRIAS",
+            "at_sec": 4.6
+          },
+          {
+            "value": 18,
+            "label": "PÓDIOS",
+            "at_sec": 5.5
+          },
+          {
+            "value": 7,
+            "label": "POLES",
+            "at_sec": 6.4
+          },
+          {
+            "value": 9,
+            "label": "VOLTAS RÁPIDAS",
+            "at_sec": 7.3
+          },
+          {
+            "value": 734,
+            "label": "CONSTRUTORES",
+            "at_sec": 10.5,
+            "highlight": true
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_up"
       },
       "lower_third": {
         "enabled": false,
@@ -435,13 +651,33 @@
       "narration_text": "EP08 cena 09 sincronizada ao audio Whisper (132.20s-149.40s)",
       "visual_summary": "REGRAS DO CONTRATO",
       "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "ghost_word": "REGRAS",
         "words": [
-          "ZERO PRÊMIO",
-          "FORA DO TETO",
+          "ZERO PRÊMIO DIRETO",
+          "FORA DO TETO DE GASTOS",
           "RISCO TRAVADO"
         ],
-        "accent_color": "#E10600",
-        "bg_mode": "dark"
+        "beat_times_sec": [
+          4.2,
+          9.8,
+          13.8
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 420,
+            "y": 735,
+            "tx": 1500,
+            "ty": 735,
+            "color": "#E5B84B",
+            "at_sec": 14.3,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "zoom_punch"
       },
       "lower_third": {
         "enabled": false,
@@ -468,20 +704,59 @@
       "target_end_sec": 165.4,
       "duration_sec": 16.0,
       "engine": "remotion",
-      "template_id": "card_financeiro",
+      "template_id": "donut_split",
       "a_b_roll": "Hybrid",
       "cut_keyword": "s10_bonus_math",
       "narration_text": "EP08 cena 10 sincronizada ao audio Whisper (149.40s-165.40s)",
       "visual_summary": "83% EM BÔNUS",
       "template_props": {
-        "eyebrow": "FORBES • ESTRUTURA DE BÔNUS",
-        "title": "83% VEIO DE METAS",
-        "metric_value": "US$ 24M",
-        "metric_label": "~US$ 2,4M POR VITÓRIA (10 GPs)",
-        "subtitle": "Salário fixo de US$ 5M travou o risco; vitórias pagaram o prêmio.",
-        "source_note": "Fonte: Forbes (08/12/2026)",
         "accent_color": "#E5B84B",
-        "bg_mode": "dark"
+        "ghost_word": "BÔNUS",
+        "eyebrow": "ENGENHARIA DO CONTRATO",
+        "title": "83% VEIO DE METAS",
+        "center_value": 83,
+        "center_suffix": "%",
+        "center_label": "VARIÁVEL",
+        "segments": [
+          {
+            "label": "Bônus",
+            "value": 24,
+            "display_value": "US$ 24M",
+            "color": "#E5B84B",
+            "at_sec": 0.6
+          },
+          {
+            "label": "Fixo",
+            "value": 5,
+            "display_value": "US$ 5M",
+            "color": "#475569",
+            "at_sec": 3.0
+          }
+        ],
+        "cards": [
+          {
+            "title": "Bônus de pista",
+            "value": "US$ 24M",
+            "detail": "83% da renda total estimada em 2026",
+            "at_sec": 6.2,
+            "highlight": true
+          },
+          {
+            "title": "Média por vitória",
+            "value": "US$ 2,4M",
+            "detail": "10 vitórias destravaram o teto de bônus",
+            "at_sec": 8.4
+          },
+          {
+            "title": "Risco da equipe",
+            "value": "US$ 5M",
+            "detail": "Folha fixa travada se o resultado não viesse",
+            "at_sec": 10.9
+          }
+        ],
+        "source_note": "Fonte: Estimativa Forbes (08/12/2026) — US$ 5M fixos + US$ 24M bônus",
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_right"
       },
       "lower_third": {
         "enabled": false,
@@ -516,18 +791,39 @@
       "template_props": {
         "eyebrow": "THE NEW YORKER & BILD",
         "title": "COMO UM ESTAGIÁRIO",
+        "accent_color": "#1E40AF",
         "metric_value": "CONTRATO P/ 2027",
-        "subtitle": "Sobre renovação, Wolff resumiu: Kimi tem contrato para o ano que vem.",
-        "source_note": "Fontes: The New Yorker / Bild / Forbes (Dez/2026)",
-        "accent_color": "#D92D20",
+        "subtitle": "Wolff não deu prazo longo: apenas confirmou que Kimi tem contrato para o ano seguinte.",
+        "marker_phrase": "contrato para o ano seguinte",
+        "secondary_badge": "CITADO PELA FORBES & BILD",
+        "secondary_badge_at_sec": 8.1,
+        "source_note": "Fonte: Forbes (08/12/2026) & jornal Bild",
         "images": [
           {
             "src": "vox_ep08/wolff.jpg",
+            "label": "Toto Wolff",
             "credit": "Wikimedia CC",
-            "focusY": 0.15
+            "focusY": 0.14
           }
         ],
-        "bg_mode": "grid"
+        "beat_times_sec": [
+          0.4,
+          8.2,
+          10.6
+        ],
+        "pen_marks": [
+          {
+            "kind": "loop",
+            "x": 385,
+            "y": 540,
+            "r": 215,
+            "color": "#E10600",
+            "at_sec": 11.2,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "whip_up"
       },
       "lower_third": {
         "enabled": false,
@@ -560,20 +856,48 @@
       "narration_text": "EP08 cena 12 sincronizada ao audio Whisper (179.00s-195.80s)",
       "visual_summary": "COMPANIES HOUSE £633M",
       "template_props": {
-        "eyebrow": "UK COMPANIES HOUSE • 2025",
+        "eyebrow": "COMPANIES HOUSE • CO. 00787446",
         "title": "RECEITA EM BRACKLEY",
-        "metric_value": "£ 633,4M",
-        "subtitle": "Mais de £415 milhões vieram só de patrocínios e licenciamento com 24 parceiros.",
-        "source_note": "Fonte: Mercedes-Benz Grand Prix Ltd (Co. 00787446)",
         "accent_color": "#1E40AF",
+        "odometer": {
+          "from": 200,
+          "value": 633.4,
+          "decimals": 1,
+          "prefix": "£ ",
+          "suffix": "M",
+          "start_sec": 11.4,
+          "dur_sec": 1.6
+        },
+        "subtitle": "Balanço oficial de 2025 da Mercedes-Benz Grand Prix Limited, publicado em out/2026.",
+        "marker_phrase": "Balanço oficial de 2025",
+        "source_note": "Fonte: UK Companies House (Co. 00787446, exercício 2025)",
         "images": [
           {
             "src": "vox_ep08/city_london.jpg",
+            "label": "Londres • Registros Oficiais",
             "credit": "Wikimedia CC",
             "focusY": 0.45
           }
         ],
-        "bg_mode": "grid"
+        "beat_times_sec": [
+          0.3,
+          4.7,
+          11.4
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 96,
+            "y": 578,
+            "tx": 470,
+            "ty": 578,
+            "color": "#E10600",
+            "at_sec": 13.0,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
       },
       "lower_third": {
         "enabled": false,
@@ -606,14 +930,49 @@
       "narration_text": "EP08 cena 13 sincronizada ao audio Whisper (195.80s-211.30s)",
       "visual_summary": "LUCRO £166,7M",
       "template_props": {
-        "eyebrow": "BALANÇO OFICIAL • 2025",
-        "title": "MÁQUINA DE LUCRO NA F1",
-        "metric_value": "£ 166,7M",
-        "metric_label": "LUCRO OPERACIONAL • LÍQUIDO £ 125,9M",
-        "subtitle": "Sustentado por 24 parceiros comerciais e controle rígido de custos.",
-        "source_note": "Fonte: UK Companies House (Out/2026)",
-        "accent_color": "#E5B84B",
-        "bg_mode": "dark"
+        "accent_color": "#00D2BE",
+        "ghost_word": "LUCRO",
+        "eyebrow": "BALANÇO 2025 • MERCEDES F1",
+        "title": "MÁQUINA DE LUCRO",
+        "odometer": {
+          "from": 0,
+          "value": 166.7,
+          "decimals": 1,
+          "prefix": "£ ",
+          "suffix": "M",
+          "start_sec": 7.0,
+          "dur_sec": 1.6
+        },
+        "metric_label": "Lucro operacional oficial (Co. 00787446)",
+        "sub_metrics": [
+          {
+            "label": "Patrocínios & Licenças (24 parceiros)",
+            "value_text": "> £ 415,0M",
+            "value_num": 415,
+            "max_num": 640,
+            "color": "#E5B84B",
+            "at_sec": 0.7
+          },
+          {
+            "label": "Lucro operacional",
+            "value_text": "£ 166,7M",
+            "value_num": 166.7,
+            "max_num": 640,
+            "color": "#00D2BE",
+            "at_sec": 7.2
+          },
+          {
+            "label": "Lucro líquido",
+            "value_text": "£ 125,9M",
+            "value_num": 125.9,
+            "max_num": 640,
+            "color": "#22C55E",
+            "at_sec": 11.4
+          }
+        ],
+        "source_note": "Fonte: UK Companies House (Mercedes-Benz Grand Prix Ltd, 2025)",
+        "transition_in": "zoom_punch",
+        "transition_out": "shutter_wipe"
       },
       "lower_third": {
         "enabled": false,
@@ -640,19 +999,54 @@
       "target_end_sec": 221.8,
       "duration_sec": 10.5,
       "engine": "remotion",
-      "template_id": "bigwords",
+      "template_id": "donut_split",
       "a_b_roll": "Hybrid",
       "cut_keyword": "s14_dividends_99",
       "narration_text": "EP08 cena 14 sincronizada ao audio Whisper (211.30s-221.80s)",
       "visual_summary": "99% DIVIDENDOS",
       "template_props": {
-        "words": [
-          "£ 125 MILHÕES",
-          "99% DO LUCRO",
-          "PROS SÓCIOS"
+        "accent_color": "#E10600",
+        "ghost_word": "DIVIDENDO",
+        "eyebrow": "O DETALHE QUE QUASE NINGUÉM VIU",
+        "title": "99% DO LUCRO DISTRIBUÍDO",
+        "center_value": 99,
+        "center_suffix": "%",
+        "center_label": "PROS SÓCIOS",
+        "segments": [
+          {
+            "label": "Dividendos",
+            "value": 125.0,
+            "display_value": "£ 125M",
+            "color": "#E10600",
+            "at_sec": 2.6
+          },
+          {
+            "label": "Retido",
+            "value": 0.9,
+            "display_value": "£ 0,9M",
+            "color": "#475569",
+            "at_sec": 6.8
+          }
         ],
-        "accent_color": "#E5B84B",
-        "bg_mode": "dark"
+        "cards": [
+          {
+            "title": "Dividendos pagos (2025)",
+            "value": "£ 125,0M",
+            "detail": "Transferido direto aos acionistas",
+            "at_sec": 3.3,
+            "highlight": true
+          },
+          {
+            "title": "Lucro líquido total",
+            "value": "£ 125,9M",
+            "detail": "Apenas £ 0,9M retido no caixa (1%)",
+            "at_sec": 6.6
+          }
+        ],
+        "source_note": "Fonte: UK Companies House (Co. 00787446, contas 2025)",
+        "pen_marks": [],
+        "transition_in": "whip_right",
+        "transition_out": "whip_left"
       },
       "lower_third": {
         "enabled": false,
@@ -685,20 +1079,51 @@
       "narration_text": "EP08 cena 15 sincronizada ao audio Whisper (221.80s-239.00s)",
       "visual_summary": "MCLAREN -£17,4M",
       "template_props": {
-        "eyebrow": "COMPARATIVO COMPANIES HOUSE",
+        "eyebrow": "COMPARAÇÃO • CONTAS 2025",
         "title": "MCLAREN NO PREJUÍZO",
-        "metric_value": "-£ 17,4M",
-        "subtitle": "Campeã de 2025 faturou £588,5M, mas fechou no vermelho por encargos em ações.",
-        "source_note": "Fonte: Companies House / AutoNext (Out/2026)",
         "accent_color": "#D92D20",
+        "odometer": {
+          "from": 0,
+          "value": -17.4,
+          "decimals": 1,
+          "prefix": "£ ",
+          "suffix": "M",
+          "start_sec": 10.6,
+          "dur_sec": 1.3
+        },
+        "subtitle": "Campeã de construtores em 2025 com receita de £588,5M — mas encargos em ações pesaram no líquido.",
+        "marker_phrase": "encargos em ações",
+        "secondary_badge": "RECEITA MCLAREN: £ 588,5M",
+        "secondary_badge_at_sec": 4.4,
+        "source_note": "Fonte: UK Companies House (McLaren Racing, 2025)",
         "images": [
           {
             "src": "vox_ep08/mclaren_car.jpg",
+            "label": "McLaren (comparador)",
             "credit": "Wikimedia CC",
-            "focusY": 0.48
+            "focusY": 0.5
           }
         ],
-        "bg_mode": "grid"
+        "beat_times_sec": [
+          0.3,
+          10.6,
+          12.6
+        ],
+        "pen_marks": [
+          {
+            "kind": "arrow",
+            "x": 450,
+            "y": 460,
+            "tx": 640,
+            "ty": 605,
+            "bend": -0.2,
+            "color": "#D92D20",
+            "at_sec": 11.4,
+            "dur_sec": 0.48
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
       },
       "lower_third": {
         "enabled": false,
@@ -725,20 +1150,46 @@
       "target_end_sec": 249.6,
       "duration_sec": 10.6,
       "engine": "remotion",
-      "template_id": "card_financeiro",
+      "template_id": "bar_compare",
       "a_b_roll": "Hybrid",
       "cut_keyword": "s16_forbes_op_profit",
       "narration_text": "EP08 cena 16 sincronizada ao audio Whisper (239.00s-249.60s)",
       "visual_summary": "FORBES US$ 225M",
       "template_props": {
-        "eyebrow": "FORBES • NOVEMBRO 2026",
-        "title": "LÍDER EM RENTABILIDADE",
-        "metric_value": "US$ 225M",
-        "metric_label": "LUCRO OPERACIONAL MERCEDES",
-        "subtitle": "Contra US$ 58 milhões negativos da McLaren no mesmo levantamento.",
-        "source_note": "Fonte: Forbes Most Valuable F1 Teams (20/11/2026)",
+        "bg_mode": "dark",
         "accent_color": "#E5B84B",
-        "bg_mode": "dark"
+        "ghost_word": "MARGEM",
+        "eyebrow": "FORBES • NOVEMBRO 2026",
+        "title": "LUCRO OPERACIONAL: +225M VS -58M",
+        "subtitle": "Comparativo direto de rentabilidade na Fórmula 1",
+        "diverging": true,
+        "bar_max": 240,
+        "bars": [
+          {
+            "label": "Mercedes F1",
+            "sublabel": "Líder da F1",
+            "value": 225,
+            "display_prefix": "+US$ ",
+            "display_suffix": "M",
+            "color": "#00D2BE",
+            "highlight": true,
+            "at_sec": 0.8,
+            "badge": "LÍDER"
+          },
+          {
+            "label": "McLaren Racing",
+            "sublabel": "Comparador Forbes",
+            "value": -58,
+            "display_prefix": "US$ ",
+            "display_suffix": "M",
+            "color": "#E10600",
+            "at_sec": 6.4,
+            "badge": "NEGATIVO"
+          }
+        ],
+        "source_note": "Fonte: Forbes Most Valuable F1 Teams (20/11/2026)",
+        "transition_in": "whip_left",
+        "transition_out": "zoom_punch"
       },
       "lower_third": {
         "enabled": false,
@@ -771,30 +1222,40 @@
       "narration_text": "EP08 cena 17 sincronizada ao audio Whisper (249.60s-269.80s)",
       "visual_summary": "ORIGEM DE BRACKLEY",
       "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#1E40AF",
         "title": "DE £1 À GIGANTE DE BRACKLEY",
-        "subtitle": "TRÊS SÓCIOS IGUAIS: MERCEDES-BENZ, INEOS E TOTO WOLFF",
-        "accent_color": "#E10600",
+        "subtitle": "Brawn GP (2009) → Mercedes-Benz assumiu controle em 2010 (~US$ 140–170M)",
+        "beat_times_sec": [
+          8.6,
+          10.5,
+          13.2
+        ],
         "images": [
           {
             "src": "vox_ep08/brawn.jpg",
             "label": "ROSS BRAWN • 2009 (£1)",
             "credit": "Wikimedia CC",
-            "focusY": 0.14
+            "focusY": 0.14,
+            "at_sec": 8.6
           },
           {
             "src": "vox_ep08/brawn_gp_2009.jpg",
             "label": "BRAWN GP BGP 001",
             "credit": "Wikimedia CC",
-            "focusY": 0.45
+            "focusY": 0.45,
+            "at_sec": 10.5
           },
           {
             "src": "vox_ep08/mercedes_museum.jpg",
             "label": "MERCEDES • 2010",
             "credit": "Wikimedia CC",
-            "focusY": 0.45
+            "focusY": 0.45,
+            "at_sec": 13.2
           }
         ],
-        "bg_mode": "paper"
+        "transition_in": "whip_right",
+        "transition_out": "shutter_wipe"
       },
       "lower_third": {
         "enabled": false,
@@ -821,38 +1282,67 @@
       "target_end_sec": 285.3,
       "duration_sec": 15.5,
       "engine": "remotion",
-      "template_id": "timeline",
+      "template_id": "donut_split",
       "a_b_roll": "Hybrid",
       "cut_keyword": "s18_ownership_ladder",
       "narration_text": "EP08 cena 18 sincronizada ao audio Whisper (269.80s-285.30s)",
       "visual_summary": "TRÊS SÓCIOS IGUAIS",
       "template_props": {
+        "accent_color": "#00D2BE",
+        "ghost_word": "SÓCIOS",
+        "eyebrow": "ESTRUTURA SOCIETÁRIA • 2020",
         "title": "A DIVISÃO EM TRÊS TERÇOS",
-        "accent_color": "#E5B84B",
-        "timeline": [
+        "center_value": 33.3,
+        "center_decimals": 1,
+        "center_suffix": "%",
+        "center_label": "CADA SÓCIO",
+        "segments": [
           {
-            "year": "2013",
-            "title": "Wolff 30%",
-            "detail": "Entrada societária e comando."
+            "label": "Mercedes-Benz",
+            "value": 33.3,
+            "display_value": "1/3",
+            "color": "#94A3B8",
+            "at_sec": 0.4
           },
           {
-            "year": "2020",
-            "title": "INEOS entra",
-            "detail": "Cerca de US$ 266M por um terço."
+            "label": "INEOS",
+            "value": 33.3,
+            "display_value": "1/3",
+            "color": "#1E40AF",
+            "at_sec": 3.4
           },
           {
-            "year": "US$ 800M",
-            "title": "Valuation 2020",
-            "detail": "Valor total da equipe à época."
+            "label": "Toto Wolff",
+            "value": 33.3,
+            "display_value": "1/3",
+            "color": "#00D2BE",
+            "at_sec": 9.1
+          }
+        ],
+        "cards": [
+          {
+            "title": "2013 • Entrada de Wolff",
+            "value": "30%",
+            "detail": "Executivo assume fatia e liderança em Brackley",
+            "at_sec": 0.4
           },
           {
-            "year": "33,3%",
-            "title": "Trio igual",
-            "detail": "Mercedes, INEOS e holding Wolff.",
+            "title": "2020 • Entrada da INEOS",
+            "value": "US$ 266M",
+            "detail": "Valuation da época perto de US$ 800M",
+            "at_sec": 3.4
+          },
+          {
+            "title": "2020 • Toto Wolff",
+            "value": "33,3%",
+            "detail": "Sobe para um terço igual da equipe",
+            "at_sec": 9.1,
             "highlight": true
           }
         ],
-        "bg_mode": "dark"
+        "source_note": "Fonte: UK Companies House & comunicados oficiais Mercedes-AMG F1",
+        "transition_in": "whip_left",
+        "transition_out": "whip_up"
       },
       "lower_third": {
         "enabled": false,
@@ -885,30 +1375,40 @@
       "narration_text": "EP08 cena 19 sincronizada ao audio Whisper (285.30s-302.80s)",
       "visual_summary": "ACORDO KURTZ US$ 300M",
       "template_props": {
-        "title": "LAS VEGAS • NOVEMBRO 2025",
-        "subtitle": "15% DA HOLDING DE WOLFF (5% DO TIME) POR ~US$ 300M",
+        "bg_mode": "paper",
         "accent_color": "#E5B84B",
+        "title": "LAS VEGAS • NOVEMBRO 2025",
+        "subtitle": "Wolff vendeu 15% da holding (5% do time) a George Kurtz / CrowdStrike por ~US$ 300M",
+        "beat_times_sec": [
+          0.5,
+          5.5,
+          11.0
+        ],
         "images": [
           {
             "src": "vox_ep08/las_vegas_strip.jpg",
             "label": "LAS VEGAS 2025",
             "credit": "Wikimedia CC",
-            "focusY": 0.45
+            "focusY": 0.45,
+            "at_sec": 0.5
           },
           {
             "src": "vox_ep08/kurtz.jpg",
             "label": "GEORGE KURTZ • 5%",
             "credit": "Wikimedia CC",
-            "focusY": 0.15
+            "focusY": 0.14,
+            "at_sec": 5.5
           },
           {
             "src": "vox_ep08/wolff.jpg",
             "label": "VALUATION • US$ 6 BI",
             "credit": "Wikimedia CC",
-            "focusY": 0.15
+            "focusY": 0.14,
+            "at_sec": 11.0
           }
         ],
-        "bg_mode": "dark"
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
       },
       "lower_third": {
         "enabled": false,
@@ -935,20 +1435,86 @@
       "target_end_sec": 326.6,
       "duration_sec": 23.8,
       "engine": "remotion",
-      "template_id": "card_financeiro",
+      "template_id": "growth_curve",
       "a_b_roll": "Hybrid",
       "cut_keyword": "s20_forbes_9b",
       "narration_text": "EP08 cena 20 sincronizada ao audio Whisper (302.80s-326.60s)",
       "visual_summary": "VALUATION US$ 9,2 BI",
       "template_props": {
-        "eyebrow": "FORBES • 20–28 NOV 2026",
-        "title": "SALTO DE +53% EM 12 MESES",
-        "metric_value": "US$ 9,2 BI",
-        "metric_label": "FORTUNA DE TOTO WOLFF: US$ 3,4 BI",
-        "subtitle": "Fatia restante de ~28% vale ~US$ 2,6 bilhões (atrás só da Ferrari, US$ 9,5B).",
-        "source_note": "Fonte: Forbes (Nov/2026)",
         "accent_color": "#E5B84B",
-        "bg_mode": "dark"
+        "ghost_word": "9,2 BI",
+        "eyebrow": "FORBES • 20/11/2026 (+53% EM 12 MESES)",
+        "title": "DE £1 A US$ 9,2 BILHÕES",
+        "odometer": {
+          "from": 6.0,
+          "value": 9.2,
+          "decimals": 1,
+          "prefix": "US$ ",
+          "suffix": " BI",
+          "start_sec": 6.4,
+          "dur_sec": 1.8
+        },
+        "metric_label": "Valuation Mercedes F1 (nov/2026)",
+        "curve_points": [
+          {
+            "year": "2009",
+            "value": 0.01,
+            "label": "£1",
+            "at_sec": 0.4
+          },
+          {
+            "year": "2010",
+            "value": 0.17,
+            "label": "$170M",
+            "at_sec": 1.8
+          },
+          {
+            "year": "2020",
+            "value": 0.8,
+            "label": "$800M",
+            "at_sec": 3.2
+          },
+          {
+            "year": "2025",
+            "value": 6.0,
+            "label": "$6,0 BI",
+            "at_sec": 4.8
+          },
+          {
+            "year": "2026",
+            "value": 9.2,
+            "label": "$9,2 BI",
+            "at_sec": 7.1,
+            "highlight": true
+          }
+        ],
+        "insights": [
+          {
+            "label": "Atrás apenas da Ferrari",
+            "value": "US$ 9,5 BI",
+            "sublabel": "Ranking Forbes nov/2026",
+            "color": "#DC2626",
+            "at_sec": 10.4
+          },
+          {
+            "label": "28% restantes de Wolff",
+            "value": "US$ 2,6 BI",
+            "sublabel": "Participação indireta no papel",
+            "color": "#00D2BE",
+            "at_sec": 13.5
+          },
+          {
+            "label": "Fortuna pessoal (28/11)",
+            "value": "US$ 3,4 BI",
+            "sublabel": "Estimativa em tempo real Forbes",
+            "color": "#E5B84B",
+            "at_sec": 19.0,
+            "highlight": true
+          }
+        ],
+        "source_note": "Fonte: Forbes (20/11/2026 e 28/11/2026) & SportsPro/AP (nov/2025)",
+        "transition_in": "zoom_punch",
+        "transition_out": "shutter_wipe"
       },
       "lower_third": {
         "enabled": false,
@@ -981,13 +1547,34 @@
       "narration_text": "EP08 cena 21 sincronizada ao audio Whisper (326.60s-343.70s)",
       "visual_summary": "DUPLA IRONIA FINAL",
       "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
+        "ghost_word": "0,05%",
         "words": [
-          "US$ 460M",
+          "US$ 460M (+160M)",
           "0,05% DO TIME",
           "US$ 5M FIXO"
         ],
-        "accent_color": "#E10600",
-        "bg_mode": "paper"
+        "beat_times_sec": [
+          2.2,
+          9.7,
+          13.0
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 649,
+            "y": 720,
+            "tx": 1287,
+            "ty": 720,
+            "color": "#1E40AF",
+            "at_sec": 10.1,
+            "dur_sec": 0.5,
+            "width": 7
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "whip_right"
       },
       "lower_third": {
         "enabled": false,
@@ -1020,20 +1607,51 @@
       "narration_text": "EP08 cena 22 sincronizada ao audio Whisper (343.70s-353.00s)",
       "visual_summary": "VERSTAPPEN 2027",
       "template_props": {
-        "eyebrow": "TEMPORADA 2027",
+        "eyebrow": "PROJEÇÃO 2027",
         "title": "ABISMO SALARIAL",
-        "metric_value": "> US$ 80M",
-        "subtitle": "Renovação projetada de Verstappen contra o contrato fixo de US$ 5M de Antonelli.",
-        "source_note": "Fonte: Forbes (08/12/2026)",
         "accent_color": "#D92D20",
+        "odometer": {
+          "from": 40,
+          "value": 80,
+          "prefix": "> US$ ",
+          "suffix": "M/ANO",
+          "start_sec": 2.4,
+          "dur_sec": 1.3
+        },
+        "subtitle": "Renovação projetada de Verstappen contra contrato fixo de US$ 5M do campeão.",
+        "marker_phrase": "contrato fixo de US$ 5M",
+        "secondary_badge": "ANTONELLI: US$ 5M FIXO",
+        "secondary_badge_at_sec": 5.8,
+        "source_note": "Fonte: Projeção de imprensa citada no roteiro / Forbes",
         "images": [
           {
             "src": "vox_ep08/verstappen.jpg",
+            "label": "Max Verstappen",
             "credit": "Wikimedia CC",
-            "focusY": 0.15
+            "focusY": 0.14
           }
         ],
-        "bg_mode": "grid"
+        "beat_times_sec": [
+          0.4,
+          2.4,
+          5.8
+        ],
+        "pen_marks": [
+          {
+            "kind": "arrow",
+            "x": 780,
+            "y": 442,
+            "tx": 612,
+            "ty": 490,
+            "bend": 0.22,
+            "color": "#D92D20",
+            "at_sec": 3.8,
+            "dur_sec": 0.45,
+            "width": 6
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "zoom_punch"
       },
       "lower_third": {
         "enabled": false,
@@ -1066,13 +1684,25 @@
       "narration_text": "EP08 cena 23 sincronizada ao audio Whisper (353.00s-366.56s)",
       "visual_summary": "GÊNIO OU INJUSTO?",
       "template_props": {
+        "bg_mode": "dark",
+        "cta_duel": true,
+        "accent_color": "#E5B84B",
+        "ghost_word": "COMENTA",
         "words": [
           "GÊNIO",
           "OU",
           "INJUSTO?"
         ],
-        "accent_color": "#E5B84B",
-        "bg_mode": "dark"
+        "cta_left_sub": "GESTÃO INTELIGENTE",
+        "cta_right_sub": "MENOS QUE O COLEGA",
+        "cta_prompt": "COMENTA AQUI EMBAIXO",
+        "beat_times_sec": [
+          2.2,
+          8.8
+        ],
+        "cta_at_sec": 11.4,
+        "transition_in": "iris_circle",
+        "transition_out": "none"
       },
       "lower_third": {
         "enabled": false,
