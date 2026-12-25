@@ -1,0 +1,67 @@
+{
+  "episode_id": "EP09",
+  "episode_dir": "videos/V012_EP09_Destruidores_F1_2026_30M",
+  "playlist_id": "PLZbkwsVUF_38",
+  "receipt_out": "04_entregaveis_16x9/youtube_publish_receipt.json",
+  "long": {
+    "file": "04_entregaveis_16x9/EP09_master_16x9_1080p.mp4",
+    "thumbnail": "04_entregaveis_16x9/ep09_thumb_b_numbers_1280x720.jpg",
+    "thumbnail_ab_variant": "04_entregaveis_16x9/ep09_thumb_a_center_1280x720.jpg",
+    "title": "A Conta de US$ 30M em Batidas da F1 2026",
+    "publish_at_utc": "2026-12-29T00:30:00Z",
+    "publish_at_brt": "Seg 28/12 21:30 BRT",
+    "category_id": "17",
+    "tags": [
+      "campeonato dos destruidores f1 2026",
+      "batidas f1 2026",
+      "quanto custa batida formula 1",
+      "teto orcamentario f1 2026",
+      "oliver bearman haas",
+      "max verstappen red bull",
+      "charles leclerc ferrari",
+      "gabriel bortoleto audi",
+      "rafael camara haas",
+      "oscar piastri lando norris",
+      "pierre gasly alpine",
+      "prejuizo equipes f1",
+      "bastidores formula 1",
+      "sob a viseira"
+    ],
+    "description": "Quanto custa uma batida na Fórmula 1 em 2026? No Campeonato dos Destruidores, a conta estimada chegou a US$ 29,9 milhões — e descobre-se quem mais bateu na F1 2026 sob o teto de US$ 215M.\n\nOs números abaixo não são um balanço oficial da FIA: são estimativas compiladas pela comunidade e pelo portal Racing Statistics F1 após as 23 etapas da temporada 2026, cruzadas com balanços operacionais da Forbes (nov/2026) e análises do F1 Live Pulse.\n\n⏱️ Capítulos\n00:00 A Conta de US$ 30M na F1\n00:45 Anatomia da Fatura e Top 5\n01:33 Suzuka 50G, Monza 60G e Zandvoort\n02:29 Duelos Internos: McLaren e Ferrari\n03:15 Bortoleto e Rafael Câmara\n03:47 Ranking de Equipes vs Lucro Forbes\n04:55 A Brecha Injusta do Teto\n\nNeste documentário do Sob a Viseira:\n• Por que uma única asa dianteira (~US$ 150 mil) responde por quase 40% do prejuízo.\n• Os maiores impactos de 2026: Oliver Bearman (50G em Suzuka), Charles Leclerc (60G em Monza), Max Verstappen (Zandvoort) e Pierre Gasly (Miami).\n• Os duelos mais desiguais dentro das garagens: Piastri vs Norris (4,3x), Leclerc vs Hamilton (2,6x) e Gasly vs Colapinto (~2x).\n• Como ficaram os brasileiros Gabriel Bortoleto (Audi — equipe mais econômica do grid) e Rafael Câmara (Haas — 4 GPs finais).\n• Por que os US$ 3,64M em danos da Haas pesaram quase 28% do lucro operacional anual divulgado pela Forbes (2025), enquanto na Mercedes representaram só 1,2%.\n• A brecha mais injusta do teto orçamentário: quem bate paga segundos na pista, mas quem sofre o choque perde peças novas.\n\n📌 Fontes & transparência:\n• Racing Statistics F1 — F1 Destructors Championship 2026 (estimativa comunitária não-oficial, 23/23 etapas)\n• Forbes — Most Valuable Formula 1 Teams 2026 (20/11/2026, dados operacionais de 2025)\n• RacingNews365 & LAS-Motorsport — Maiores impactos de 2026 (20/12/2026)\n• F1 Live Pulse — Análise de responsabilidade e custos de colisão (11/12/2026)\n\nCréditos de imagem editorial (Wikimedia Commons, CC BY / CC BY-SA): Steffen Prößdorf, Adario, Joel Spencer, BWard 1997, dronepicr, Bassfish22, Hullian111, Liauzh, Jason Puddephatt, Cineyas, Eustace Bagge.\n\n#Formula1 #F12026 #SobAViseira"
+  },
+  "shorts": [
+    {
+      "id": "ep09_short01_top5_destruidores",
+      "file": "05_shorts_9x16/EP09_Short01_Top5_Destruidores_2026_9x16.mp4",
+      "title": "Top 5 Prejuízos em Batidas da F1 2026",
+      "publish_at_utc": "2026-12-29T15:00:00Z",
+      "publish_at_brt": "Ter 29/12 12:00 BRT",
+      "category_id": "17",
+      "tags": ["formula 1", "f1 2026", "campeonato dos destruidores", "oliver bearman", "pierre gasly", "charles leclerc", "max verstappen", "sob a viseira", "shorts"],
+      "description": "Estimativa da comunidade (Racing Statistics F1): Bearman ($2,44M), Gasly ($2,24M), Leclerc ($2,19M), Lindblad ($2,13M) e Verstappen ($1,99M). Quem mais te surpreendeu? 👇\n\n#Formula1 #F1 #F12026 #SobAViseira #Shorts",
+      "pinned_comment": "3 dos 5 pilotos mais caros em batidas na F1 2026 já venceram corridas ou são campeões mundiais (Gasly, Leclerc e Verstappen). Qual nome mais te surpreendeu no Top 5? 👇"
+    },
+    {
+      "id": "ep09_short02_duelos_garagem",
+      "file": "05_shorts_9x16/EP09_Short02_Piastri_4x_Norris_Duelos_9x16.mp4",
+      "title": "Piastri Custou 4,3× Mais Que Norris (E Leclerc 2,6×)",
+      "publish_at_utc": "2026-12-29T22:00:00Z",
+      "publish_at_brt": "Ter 29/12 19:00 BRT",
+      "category_id": "17",
+      "tags": ["formula 1", "f1 2026", "oscar piastri", "lando norris", "charles leclerc", "lewis hamilton", "mclaren f1", "ferrari f1", "sob a viseira", "shorts"],
+      "description": "Dentro da mesma garagem em 2026: Piastri ($1,69M) vs Norris ($396K) e Leclerc ($2,19M) vs Hamilton ($826K, +21 pts). Estimativa Racing Statistics F1. 👇\n\n#Formula1 #F1 #McLaren #Ferrari #SobAViseira #Shorts",
+      "pinned_comment": "Na McLaren, Piastri custou 4,3× mais que Norris. Na Ferrari, Leclerc custou 2,6× mais que Hamilton — e ainda ficou 21 pontos atrás. Erro de pilotagem ou azar? Comenta 👇"
+    },
+    {
+      "id": "ep09_short03_brecha_injusta_teto",
+      "file": "05_shorts_9x16/EP09_Short03_Quem_Bate_Nao_Paga_9x16.mp4",
+      "title": "Quem Bate Não Paga na F1: Justo ou Caos?",
+      "publish_at_utc": "2026-12-30T15:00:00Z",
+      "publish_at_brt": "Qua 30/12 12:00 BRT",
+      "category_id": "17",
+      "tags": ["formula 1", "f1 2026", "teto orcamentario f1", "oscar piastri", "williams f1", "racing bulls", "fia", "sob a viseira", "shorts"],
+      "description": "Na regra atual do teto de US$ 215M, quem erra paga 5 ou 10 segundos e a vítima reconstrói o carro com o próprio orçamento. Deveria mudar? 👇\n\n#Formula1 #F1 #FIA #SobAViseira #Shorts",
+      "pinned_comment": "A FIA deveria descontar do teto orçamentário de QUEM CAUSOU o acidente, ou isso viraria uma guerra infinita de advogados? Comenta: JUSTO ou CAOS NA F1? 👇"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "voice": "Algenib",
+  "models": [
+    "block_01:gemini-3.8-flash-tts(88.82s)",
+    "block_02:gemini-3.8-flash-tts(84.74s)",
+    "block_03:gemini-3.8-flash-tts(86.04s)",
+    "block_04:gemini-3.8-flash-tts(77.96s)"
+  ],
+  "voice_dur_sec": 337.551,
+  "act_cuts_sec": [
+    88.82,
+    173.556,
+    259.595
+  ],
+  "loudnorm": {
+    "input_i": "-14.03",
+    "input_tp": "-1.49",
+    "input_lra": "2.70"
+  },
+  "voice_clean": "videos/V012_EP09_Destruidores_F1_2026_30M/02_roteiro_e_audio/master_voice_clean.wav",
+  "bgm_bed": "videos/V012_EP09_Destruidores_F1_2026_30M/02_roteiro_e_audio/master_bgm_bed.wav",
+  "master_mix": "videos/V012_EP09_Destruidores_F1_2026_30M/02_roteiro_e_audio/master_master_mix.wav"
+}

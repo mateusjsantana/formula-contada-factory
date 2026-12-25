@@ -1,0 +1,72 @@
+{
+  "episode_dir": "videos/V012_EP09_Destruidores_F1_2026_30M",
+  "voice_clean": "02_roteiro_e_audio/master_voice_clean.wav",
+  "bgm_bed": "02_roteiro_e_audio/master_bgm_bed.wav",
+  "whisper_words": "02_roteiro_e_audio/whisper_ep09_words.json",
+  "shorts": [
+    {
+      "id": "ep09_short01_top5_destruidores",
+      "output": "05_shorts_9x16/EP09_Short01_Top5_Destruidores_2026_9x16.mp4",
+      "hook_banner": "TOP 5 BATIDAS F1 2026",
+      "cta_prompt": "QUEM TE SURPREENDEU? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 64.0,
+      "end_sec": 93.1,
+      "bgm_offset_sec": 15.0,
+      "slides": [
+        { "path": "03_assets_e_qa/real_photos/bearman.jpg", "focus_y": 0.06 },
+        { "path": "03_assets_e_qa/real_photos/haas_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/gasly.jpg", "focus_y": 0.06 },
+        { "path": "03_assets_e_qa/real_photos/alpine_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/leclerc.jpg", "focus_y": 0.1 },
+        { "path": "03_assets_e_qa/real_photos/lindblad.jpg", "focus_y": 0.08 },
+        { "path": "03_assets_e_qa/real_photos/verstappen.jpg", "focus_y": 0.1 },
+        { "path": "03_assets_e_qa/real_photos/redbull_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/suzuka_track.jpg", "focus_y": 0.48 }
+      ]
+    },
+    {
+      "id": "ep09_short02_duelos_garagem",
+      "output": "05_shorts_9x16/EP09_Short02_Piastri_4x_Norris_Duelos_9x16.mp4",
+      "hook_banner": "PIASTRI 4,3× NORRIS",
+      "cta_prompt": "LECLERC OU HAMILTON? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 151.0,
+      "end_sec": 187.4,
+      "bgm_offset_sec": 95.0,
+      "slides": [
+        { "path": "03_assets_e_qa/real_photos/mclaren_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/piastri.jpg", "focus_y": 0.06 },
+        { "path": "03_assets_e_qa/real_photos/norris.jpg", "focus_y": 0.08 },
+        { "path": "03_assets_e_qa/real_photos/f1_front_wing.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/tsunoda.jpg", "focus_y": 0.06 },
+        { "path": "03_assets_e_qa/real_photos/ferrari_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/leclerc.jpg", "focus_y": 0.1 },
+        { "path": "03_assets_e_qa/real_photos/hamilton.jpg", "focus_y": 0.15 },
+        { "path": "03_assets_e_qa/real_photos/f1_incident_03.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/monza_track.jpg", "focus_y": 0.45 }
+      ]
+    },
+    {
+      "id": "ep09_short03_brecha_injusta_teto",
+      "output": "05_shorts_9x16/EP09_Short03_Quem_Bate_Nao_Paga_9x16.mp4",
+      "hook_banner": "QUEM BATE NÃO PAGA",
+      "cta_prompt": "JUSTO OU CAOS? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 306.6,
+      "end_sec": 337.2,
+      "bgm_offset_sec": 185.0,
+      "slides": [
+        { "path": "03_assets_e_qa/real_photos/piastri.jpg", "focus_y": 0.06 },
+        { "path": "03_assets_e_qa/real_photos/mclaren_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/f1_incident_01.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/f1_incident_02.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/f1_incident_03.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/haas_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/redbull_car.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/spa_track.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/yas_marina.jpg", "focus_y": 0.48 }
+      ]
+    }
+  ]
+}
