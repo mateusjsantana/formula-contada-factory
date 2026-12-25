@@ -1,0 +1,42 @@
+{
+  "episode_id": "EP08",
+  "uploaded_at_utc": "2026-12-25T20:27:57.563343+00:00",
+  "playlist_id": "PLZbkwsVUF_38",
+  "long": {
+    "video_id": "1Gpeb4CeLlY",
+    "url": "https://www.youtube.com/watch?v=1Gpeb4CeLlY",
+    "title": "Mercedes e Antonelli: Campeão aos 20 por US$ 5M",
+    "publish_at_utc": "2026-12-25T22:00:00Z",
+    "publish_at_brt": "Sex 25/12 19:00 BRT",
+    "thumbnail": "04_entregaveis_16x9/ep08_thumb_b_numbers_1280x720.jpg"
+  },
+  "shorts": [
+    {
+      "id": "ep08_short01_campeao_5m",
+      "video_id": "KDlU5ZdMlA8",
+      "url": "https://www.youtube.com/shorts/KDlU5ZdMlA8",
+      "title": "Campeão da F1 por US$ 5M: Gênio ou Injusto?",
+      "publish_at_utc": "2026-12-26T11:00:00Z",
+      "publish_at_brt": "Sáb 26/12 08:00 BRT",
+      "pinned_comment": "Kimi Antonelli virou o campeão mais jovem da história da F1 ganhando US$ 5M fixos — 13x menos que Verstappen. Isso é gestão genial ou injusto com o campeão? Comenta aqui 👇"
+    },
+    {
+      "id": "ep08_short02_dividendos_99",
+      "video_id": "x5diZKE1PCE",
+      "url": "https://www.youtube.com/shorts/x5diZKE1PCE",
+      "title": "Mercedes Pagou 99% do Lucro em Dividendos",
+      "publish_at_utc": "2026-12-26T21:00:00Z",
+      "publish_at_brt": "Sáb 26/12 18:00 BRT",
+      "pinned_comment": "A Mercedes pagou £125 milhões em dividendos — 99% do lucro líquido de 2025. Na sua opinião, a F1 moderna virou EQUIPE de corrida ou EMPRESA de dividendos? 👇"
+    },
+    {
+      "id": "ep08_short03_wolff_9b",
+      "video_id": "-R_Jo-3F3rw",
+      "url": "https://www.youtube.com/shorts/-R_Jo-3F3rw",
+      "title": "Toto Wolff Vendeu 5% da Mercedes por US$ 300M",
+      "publish_at_utc": "2026-12-27T11:00:00Z",
+      "publish_at_brt": "Dom 27/12 08:00 BRT",
+      "pinned_comment": "Toto Wolff vendeu 5% indiretos da Mercedes por US$ 300 milhões em Las Vegas — e 12 meses depois a Forbes avaliou o time em US$ 9,2 bilhões. Ele vendeu barato? Comenta SIM ou NÃO 👇"
+    }
+  ]
+}
