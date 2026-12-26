@@ -1,0 +1,2185 @@
+{
+  "episode_id": "EP10",
+  "title": "Por que Senna Cobrou US$ 1M por Corrida em 1993?",
+  "language": "pt-BR",
+  "dub_ready_languages": [
+    "pt-BR",
+    "en-US"
+  ],
+  "fps": 30,
+  "resolution": "1920x1080",
+  "target_duration_sec": 535.494,
+  "scenes": [
+    {
+      "scene_id": "s01a_hook_white_mclaren",
+      "chunk_index": 1,
+      "chapter": "titlestack",
+      "target_start_sec": 0.0,
+      "target_end_sec": 13.18,
+      "duration_sec": 13.18,
+      "engine": "remotion",
+      "template_id": "titlestack",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s01a_hook_white_mclaren",
+      "narration_text": "EP10 cena 01 sincronizada ao audio Whisper (0.00s-13.18s)",
+      "visual_summary": "33 ANOS PRESA",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "ghost_word": "MP4/8B",
+        "bg_image": "vox_ep10/mp48b_white_editorial.jpg",
+        "eyebrow": "RECONSTRUÇÃO EDITORIAL • F1 1993–2026",
+        "odometer": {
+          "from": 0,
+          "value": 33,
+          "suffix": " ANOS",
+          "start_sec": 2.8,
+          "dur_sec": 1.8
+        },
+        "subtitle": "A MCLAREN BRANCA QUE NUNCA LARGOU",
+        "title": "TRANCADA ATÉ JULHO DE 2026",
+        "beat_times_sec": [
+          0.2,
+          2.6,
+          5.4
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 116,
+            "y": 546,
+            "tx": 860,
+            "ty": 546,
+            "color": "#E5B84B",
+            "at_sec": 4.8,
+            "dur_sec": 0.55
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s01a_hook_white_mclaren",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s01b_hook_1993_stakes",
+      "chunk_index": 2,
+      "chapter": "photo_sequence",
+      "target_start_sec": 13.18,
+      "target_end_sec": 34.92,
+      "duration_sec": 21.74,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s01b_hook_1993_stakes",
+      "narration_text": "EP10 cena 02 sincronizada ao audio Whisper (13.18s-34.92s)",
+      "visual_summary": "US$ 1M/GP & V12 OCULTO",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "1993 • BASTIDORES DE SENNA",
+        "images": [
+          {
+            "src": "vox_ep10/senna_portrait.jpg",
+            "label": "1993 • Senna sem contrato anual",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.22,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep10/senna_donington_93.jpg",
+            "label": "5 vitórias com −100 cv de potência",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.45,
+            "at_sec": 8.9
+          },
+          {
+            "src": "vox_ep10/mp48b_white_editorial.jpg",
+            "label": "MP4/8B (Reconstrução editorial) • V12 oculto",
+            "credit": "Ilustração editorial / Sob a Viseira",
+            "focusY": 0.48,
+            "at_sec": 15.5
+          }
+        ],
+        "stats": [
+          {
+            "value": 1,
+            "prefix": "US$ ",
+            "suffix": "M",
+            "label": "POR GP (REPORTADO)",
+            "at_sec": 5.8,
+            "highlight": true
+          },
+          {
+            "value": 5,
+            "label": "VITÓRIAS (−100 CV)",
+            "at_sec": 9.4
+          },
+          {
+            "value": 12,
+            "prefix": "V",
+            "label": "LAMBORGHINI OCULTO",
+            "at_sec": 16.5,
+            "highlight": true
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s01b_hook_1993_stakes",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s02_the_turn",
+      "chunk_index": 3,
+      "chapter": "bigwords",
+      "target_start_sec": 34.92,
+      "target_end_sec": 47.24,
+      "duration_sec": 12.32,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s02_the_turn",
+      "narration_text": "EP10 cena 03 sincronizada ao audio Whisper (34.92s-47.24s)",
+      "visual_summary": "CONTRATO, PROTÓTIPO, JEJUM",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
+        "ghost_word": "1993",
+        "words": [
+          "US$ 1M POR CORRIDA",
+          "PROTÓTIPO BRANCO",
+          "4 ANOS SEM VENCER"
+        ],
+        "beat_times_sec": [
+          1.8,
+          4.4,
+          8.6
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s02_the_turn",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s03_honda_exit",
+      "chunk_index": 4,
+      "chapter": "timeline",
+      "target_start_sec": 47.24,
+      "target_end_sec": 67.1,
+      "duration_sec": 19.86,
+      "engine": "remotion",
+      "template_id": "timeline",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s03_honda_exit",
+      "narration_text": "EP10 cena 04 sincronizada ao audio Whisper (47.24s-67.10s)",
+      "visual_summary": "SAÍDA DA HONDA",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "title": "NOVEMBRO DE 1992: O FIM DA ERA HONDA",
+        "beat_times_sec": [
+          3.0,
+          6.2,
+          10.6,
+          14.4
+        ],
+        "timeline": [
+          {
+            "year": "1988–91",
+            "title": "3 Títulos",
+            "detail": "Honda deu três mundiais a Ayrton Senna.",
+            "at_sec": 3.0
+          },
+          {
+            "year": "NOV 1992",
+            "title": "Saída Honda",
+            "detail": "Abandona a F1 na recessão global.",
+            "at_sec": 6.2
+          },
+          {
+            "year": "FÁBRICA",
+            "title": "Sem Motor",
+            "detail": "McLaren perde o motor oficial de um dia ao outro.",
+            "at_sec": 10.6
+          },
+          {
+            "year": "1993",
+            "title": "Ron Dennis",
+            "detail": "Fica sem poder de fogo contra a rival.",
+            "highlight": true,
+            "at_sec": 14.4
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s03_honda_exit",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s04a_williams_fw15c",
+      "chunk_index": 5,
+      "chapter": "topimages",
+      "target_start_sec": 67.1,
+      "target_end_sec": 82.42,
+      "duration_sec": 15.32,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s04a_williams_fw15c",
+      "narration_text": "EP10 cena 05 sincronizada ao audio Whisper (67.10s-82.42s)",
+      "visual_summary": "WILLIAMS FW15C",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#3B82F6",
+        "title": "O CARRO A SER BATIDO",
+        "subtitle": "Williams-Renault FW15C • Suspensão ativa e controle de tração",
+        "beat_times_sec": [
+          0.4,
+          4.2,
+          8.2
+        ],
+        "images": [
+          {
+            "src": "vox_ep10/williams_fw15c.jpg",
+            "label": "WILLIAMS FW15C • RENAULT V10",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.45,
+            "at_sec": 0.4
+          },
+          {
+            "src": "vox_ep10/prost_fw15c_93.jpg",
+            "label": "SUSPENSÃO ATIVA + TRAÇÃO",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.45,
+            "at_sec": 4.2
+          },
+          {
+            "src": "vox_ep10/prost_portrait.jpg",
+            "label": "PROST: \"−1,0S POR VOLTA\"",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.04,
+            "at_sec": 8.2
+          }
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_right"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s04a_williams_fw15c",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s04b_prost_veto",
+      "chunk_index": 6,
+      "chapter": "printcutaway",
+      "target_start_sec": 82.42,
+      "target_end_sec": 104.88,
+      "duration_sec": 22.46,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s04b_prost_veto",
+      "narration_text": "EP10 cena 06 sincronizada ao audio Whisper (82.42s-104.88s)",
+      "visual_summary": "VETO DE PROST",
+      "template_props": {
+        "eyebrow": "BASTIDORES WILLIAMS • 1993",
+        "title": "SENNA OFERECEU CORRER DE GRAÇA",
+        "accent_color": "#D92D20",
+        "odometer": {
+          "from": 10,
+          "value": 0,
+          "prefix": "US$ ",
+          "suffix": " / 1993",
+          "start_sec": 4.6,
+          "dur_sec": 1.3
+        },
+        "subtitle": "Propôs a Frank Williams correr sem salário, mas Alain Prost tinha uma cláusula expressa proibindo Senna como colega.",
+        "marker_phrase": "cláusula expressa proibindo Senna",
+        "secondary_badge": "VETO CONTRATUAL DE PROST",
+        "secondary_badge_at_sec": 12.1,
+        "source_note": "Fonte: Rivalidade Prost–Senna / Arquivo F1 1992–1993",
+        "images": [
+          {
+            "src": "vox_ep10/frank_williams.jpg",
+            "label": "Frank Williams",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.18
+          }
+        ],
+        "beat_times_sec": [
+          0.4,
+          4.6,
+          14.2,
+          18.0
+        ],
+        "transition_in": "whip_right",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s04b_prost_veto",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s05_penske_arizona",
+      "chunk_index": 7,
+      "chapter": "topimages",
+      "target_start_sec": 104.88,
+      "target_end_sec": 125.62,
+      "duration_sec": 20.74,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s05_penske_arizona",
+      "narration_text": "EP10 cena 07 sincronizada ao audio Whisper (104.88s-125.62s)",
+      "visual_summary": "TESTE INDY PENSKE",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "title": "DEZ 1992: O JOGO POLÍTICO NA INDY",
+        "subtitle": "Teste na Penske (Arizona) a convite de Fittipaldi — recado direto a Ron Dennis",
+        "beat_times_sec": [
+          0.4,
+          9.2,
+          12.6
+        ],
+        "images": [
+          {
+            "src": "vox_ep10/penske_indycar.jpg",
+            "label": "PENSKE INDYCAR • ARIZONA",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.45,
+            "at_sec": 0.4
+          },
+          {
+            "src": "vox_ep10/fittipaldi_framed.jpg",
+            "label": "EMERSON FITTIPALDI",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.5,
+            "at_sec": 9.2
+          },
+          {
+            "src": "vox_ep10/ron_dennis_1990.jpg",
+            "label": "RECADO A RON DENNIS",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.1,
+            "at_sec": 12.6
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s05_penske_arizona",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s06a_ford_emergency",
+      "chunk_index": 8,
+      "chapter": "photo_sequence",
+      "target_start_sec": 125.62,
+      "target_end_sec": 137.66,
+      "duration_sec": 12.04,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s06a_ford_emergency",
+      "narration_text": "EP10 cena 08 sincronizada ao audio Whisper (125.62s-137.66s)",
+      "visual_summary": "SAÍDA FORD V8",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "A SAÍDA DE EMERGÊNCIA",
+        "images": [
+          {
+            "src": "vox_ep10/mclaren_pits_93.jpg",
+            "label": "Renault recusou • McLaren sem motor de fábrica",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.45,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep10/ford_hb_v8.jpg",
+            "label": "Ford Cosworth HB V8 cliente",
+            "credit": "OSX / Domínio Público",
+            "focusY": 0.45,
+            "at_sec": 4.4
+          },
+          {
+            "src": "vox_ep10/senna_mp48_clean.jpg",
+            "label": "Abaixo da especificação oficial da Benetton",
+            "credit": "Byser / CC BY 2.0",
+            "focusY": 0.48,
+            "at_sec": 8.4
+          }
+        ],
+        "stats": [
+          {
+            "value": 8,
+            "prefix": "V",
+            "label": "FORD CLIENTE",
+            "at_sec": 5.2,
+            "highlight": true
+          },
+          {
+            "value": 1993,
+            "label": "PLANO B",
+            "at_sec": 8.8
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s06a_ford_emergency",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s06b_horsepower_gap",
+      "chunk_index": 9,
+      "chapter": "bar_compare",
+      "target_start_sec": 137.66,
+      "target_end_sec": 158.01,
+      "duration_sec": 20.35,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s06b_horsepower_gap",
+      "narration_text": "EP10 cena 09 sincronizada ao audio Whisper (137.66s-158.01s)",
+      "visual_summary": "ABISMO DE 100 CV",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "100 CV",
+        "eyebrow": "POTÊNCIA ESTIMADA • F1 1993",
+        "title": "O ABISMO DE 100 CAVALOS",
+        "subtitle": "Estimativas da imprensa especializada (cavalos de potência)",
+        "top_badge": "−100 CV DE DESVANTAGEM",
+        "top_badge_at_sec": 16.4,
+        "bar_max": 820,
+        "bars": [
+          {
+            "label": "Renault V10",
+            "sublabel": "Williams • Fábrica",
+            "value": 780,
+            "display_suffix": " cv",
+            "color": "#60A5FA",
+            "at_sec": 3.6,
+            "badge": "LÍDER"
+          },
+          {
+            "label": "Ferrari V12",
+            "sublabel": "Fábrica • 1993",
+            "value": 745,
+            "display_suffix": " cv",
+            "color": "#DC2626",
+            "at_sec": 8.2
+          },
+          {
+            "label": "Ford HB V8",
+            "sublabel": "McLaren • Cliente",
+            "value": 680,
+            "display_suffix": " cv",
+            "color": "#E5B84B",
+            "highlight": true,
+            "at_sec": 12.0,
+            "badge": "−100 CV"
+          }
+        ],
+        "source_note": "Estimativas da imprensa especializada (1993)",
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s06b_horsepower_gap",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s07a_mp48_south_africa",
+      "chunk_index": 10,
+      "chapter": "photo_sequence",
+      "target_start_sec": 158.01,
+      "target_end_sec": 176.38,
+      "duration_sec": 18.37,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s07a_mp48_south_africa",
+      "narration_text": "EP10 cena 10 sincronizada ao audio Whisper (158.01s-176.38s)",
+      "visual_summary": "TESTE MP4/8",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "CONTRATO MAIS OUSADO",
+        "images": [
+          {
+            "src": "vox_ep10/senna_mp48_clean.jpg",
+            "label": "Recusou assinar por uma temporada",
+            "credit": "Byser / CC BY 2.0",
+            "focusY": 0.48,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep10/mclaren_mp48_senna.jpg",
+            "label": "Teste do MP4/8 na África do Sul",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 6.2
+          },
+          {
+            "src": "vox_ep10/mclaren_pits_93.jpg",
+            "label": "Equilíbrio eletrônico • Dennis sob pressão",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.45,
+            "at_sec": 13.2
+          }
+        ],
+        "stats": [
+          {
+            "value": 1,
+            "label": "GP POR VEZ",
+            "at_sec": 6.4,
+            "highlight": true
+          },
+          {
+            "value": 1993,
+            "label": "CHASSI MP4/8",
+            "at_sec": 10.5
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s07a_mp48_south_africa",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s07b_john_hogan_1m",
+      "chunk_index": 11,
+      "chapter": "printcutaway",
+      "target_start_sec": 176.38,
+      "target_end_sec": 187.78,
+      "duration_sec": 11.4,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s07b_john_hogan_1m",
+      "narration_text": "EP10 cena 11 sincronizada ao audio Whisper (176.38s-187.78s)",
+      "visual_summary": "US$ 1M POR GP",
+      "template_props": {
+        "eyebrow": "CONTRATO CORRIDA A CORRIDA • 1993",
+        "title": "US$ 1 MILHÃO POR GP",
+        "accent_color": "#E10600",
+        "odometer": {
+          "from": 0,
+          "value": 1.0,
+          "decimals": 1,
+          "prefix": "US$ ",
+          "suffix": "M/GP",
+          "start_sec": 4.6,
+          "dur_sec": 1.3
+        },
+        "subtitle": "Modelo corrida a corrida reportado pela imprensa especializada — financiado em grande parte pela Marlboro de John Hogan.",
+        "marker_phrase": "reportado pela imprensa especializada",
+        "secondary_badge": "MARLBORO • JOHN HOGAN",
+        "secondary_badge_at_sec": 8.6,
+        "source_note": "Nota: valor reportado pela imprensa especializada (1993)",
+        "images": [
+          {
+            "src": "vox_ep10/john_hogan.jpg",
+            "label": "John Hogan",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.16
+          }
+        ],
+        "beat_times_sec": [
+          0.4,
+          4.6,
+          2.7,
+          8.6
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_right"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s07b_john_hogan_1m",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s07c_contract_16m",
+      "chunk_index": 12,
+      "chapter": "card_financeiro",
+      "target_start_sec": 187.78,
+      "target_end_sec": 196.88,
+      "duration_sec": 9.1,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s07c_contract_16m",
+      "narration_text": "EP10 cena 12 sincronizada ao audio Whisper (187.78s-196.88s)",
+      "visual_summary": "ATÉ US$ 16M",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "US$ 16M",
+        "eyebrow": "A CONTA DA TEMPORADA • 1993",
+        "title": "RENOVADO ETAPA POR ETAPA",
+        "odometer": {
+          "from": 1,
+          "value": 16,
+          "prefix": "US$ ",
+          "suffix": "M",
+          "start_sec": 2.0,
+          "dur_sec": 1.4
+        },
+        "metric_label": "Total reportado em 16 GPs (valores de 1993)",
+        "sub_metrics": [
+          {
+            "label": "16 Grandes Prêmios × US$ 1M",
+            "value_text": "16/16 GPS",
+            "value_num": 16,
+            "max_num": 16,
+            "color": "#E5B84B",
+            "at_sec": 1.0
+          },
+          {
+            "label": "Pressão a cada corrida",
+            "value_text": "ETAPA A ETAPA",
+            "value_num": 14,
+            "max_num": 16,
+            "color": "#F87171",
+            "at_sec": 5.4
+          }
+        ],
+        "source_note": "Valores nominais reportados em 1993 (Marlboro / imprensa)",
+        "transition_in": "whip_right",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s07c_contract_16m",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s08_kyalami_interlagos",
+      "chunk_index": 13,
+      "chapter": "topimages",
+      "target_start_sec": 196.88,
+      "target_end_sec": 220.56,
+      "duration_sec": 23.68,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s08_kyalami_interlagos",
+      "narration_text": "EP10 cena 13 sincronizada ao audio Whisper (196.88s-220.56s)",
+      "visual_summary": "KYALAMI E INTERLAGOS",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "title": "KYALAMI E INTERLAGOS (1993)",
+        "subtitle": "P2 na estreia • Duelo na chuva com Damon Hill • Vitória em São Paulo",
+        "beat_times_sec": [
+          0.4,
+          9.8,
+          16.4
+        ],
+        "images": [
+          {
+            "src": "vox_ep10/mclaren_mp48_hockenheim.jpg",
+            "label": "KYALAMI • P2 NA ESTREIA",
+            "credit": "Runmatze / CC BY-SA 3.0",
+            "focusY": 0.48,
+            "at_sec": 0.4
+          },
+          {
+            "src": "vox_ep10/damon_hill.jpg",
+            "label": "DAMON HILL • DUELO NA CHUVA",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.04,
+            "at_sec": 9.8
+          },
+          {
+            "src": "vox_ep10/senna_interlagos_93.jpg",
+            "label": "INTERLAGOS • P1 EM CASA",
+            "credit": "Instituto Ayrton Senna / CC BY 2.0",
+            "focusY": 0.45,
+            "at_sec": 16.4
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s08_kyalami_interlagos",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s09a_donington_setup",
+      "chunk_index": 14,
+      "chapter": "printcutaway",
+      "target_start_sec": 220.56,
+      "target_end_sec": 237.46,
+      "duration_sec": 16.9,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s09a_donington_setup",
+      "narration_text": "EP10 cena 14 sincronizada ao audio Whisper (220.56s-237.46s)",
+      "visual_summary": "DONINGTON PARK",
+      "template_props": {
+        "eyebrow": "11 DE ABRIL DE 1993 • GP DA EUROPA",
+        "title": "DONINGTON PARK NA CHUVA",
+        "accent_color": "#D92D20",
+        "odometer": {
+          "from": 0,
+          "value": 1.7,
+          "decimals": 1,
+          "prefix": "+",
+          "suffix": "s SÁB",
+          "start_sec": 8.8,
+          "dur_sec": 1.2
+        },
+        "subtitle": "Prost colocou 1,7s no sábado. No domingo chuvoso, Senna largou em quarto e caiu para quinto na primeira curva.",
+        "marker_phrase": "caiu para quinto na primeira curva",
+        "secondary_badge": "P4 → P5 NA CURVA 1",
+        "secondary_badge_at_sec": 12.8,
+        "source_note": "Fonte: Motor Sport Magazine (GP da Europa 1993)",
+        "images": [
+          {
+            "src": "vox_ep10/senna_donington_93.jpg",
+            "label": "Senna Donington 1993",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.45
+          }
+        ],
+        "beat_times_sec": [
+          0.4,
+          8.8,
+          13.0,
+          14.5
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s09a_donington_setup",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s09b_donington_lap1",
+      "chunk_index": 15,
+      "chapter": "topimages",
+      "target_start_sec": 237.46,
+      "target_end_sec": 249.44,
+      "duration_sec": 11.98,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s09b_donington_lap1",
+      "narration_text": "EP10 cena 15 sincronizada ao audio Whisper (237.46s-249.44s)",
+      "visual_summary": "VOLTA 1 DONINGTON",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "title": "4 ULTRAPASSAGENS EM 1 VOLTA",
+        "subtitle": "P5 → Schumacher → Wendlinger → Damon Hill → Alain Prost (−100 cv)",
+        "beat_times_sec": [
+          1.6,
+          4.1,
+          5.4
+        ],
+        "images": [
+          {
+            "src": "vox_ep10/schumacher.jpg",
+            "label": "P4 • SCHUMACHER",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.14,
+            "at_sec": 1.6
+          },
+          {
+            "src": "vox_ep10/damon_hill.jpg",
+            "label": "P2 • HILL (+ WENDLINGER)",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.12,
+            "at_sec": 4.1
+          },
+          {
+            "src": "vox_ep10/prost_portrait.jpg",
+            "label": "P1 • ALAIN PROST",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.04,
+            "at_sec": 5.4
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s09b_donington_lap1",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s10_donington_stops",
+      "chunk_index": 16,
+      "chapter": "bar_compare",
+      "target_start_sec": 249.44,
+      "target_end_sec": 268.92,
+      "duration_sec": 19.48,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s10_donington_stops",
+      "narration_text": "EP10 cena 16 sincronizada ao audio Whisper (249.44s-268.92s)",
+      "visual_summary": "7 PIT STOPS DE PROST",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "PIT STOP",
+        "eyebrow": "DONINGTON 1993 • PÓS-VOLTA 1",
+        "title": "O MASSACRE DOS PIT STOPS",
+        "subtitle": "Senna cruzou +1m23s à frente de Hill e deu 1 volta em Prost",
+        "top_badge": "+1M23S EM P2 • 1 VOLTA EM PROST",
+        "top_badge_at_sec": 5.6,
+        "bar_max": 8,
+        "bars": [
+          {
+            "label": "SENNA",
+            "sublabel": "McLaren • Vitória",
+            "value": 4,
+            "display_suffix": " stops",
+            "color": "#E5B84B",
+            "avatar_src": "vox_ep10/senna_portrait.jpg",
+            "at_sec": 4.5,
+            "badge": "+1M23S"
+          },
+          {
+            "label": "PROST",
+            "sublabel": "Williams • Recorde",
+            "value": 7,
+            "display_suffix": " stops",
+            "color": "#60A5FA",
+            "highlight": true,
+            "avatar_src": "vox_ep10/prost_portrait.jpg",
+            "at_sec": 8.5,
+            "badge": "RECORDE F1"
+          }
+        ],
+        "source_note": "Fonte: Motor Sport Magazine — Donington 1993",
+        "transition_in": "whip_up",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s10_donington_stops",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s11a_monaco_graham_hill",
+      "chunk_index": 17,
+      "chapter": "printcutaway",
+      "target_start_sec": 268.92,
+      "target_end_sec": 275.98,
+      "duration_sec": 7.06,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s11a_monaco_graham_hill",
+      "narration_text": "EP10 cena 17 sincronizada ao audio Whisper (268.92s-275.98s)",
+      "visual_summary": "6ª EM MÔNACO",
+      "template_props": {
+        "eyebrow": "MAIO DE 1993 • MONTE CARLO",
+        "title": "6ª VITÓRIA EM MÔNACO",
+        "accent_color": "#E5B84B",
+        "odometer": {
+          "from": 0,
+          "value": 6,
+          "suffix": "×",
+          "start_sec": 1.6,
+          "dur_sec": 1.1
+        },
+        "subtitle": "Senna superou o recorde histórico de 5 triunfos de Graham Hill nas ruas do Principado.",
+        "marker_phrase": "recorde histórico de 5 triunfos",
+        "source_note": "Fonte: Arquivo histórico F1 (GP de Mônaco 1993)",
+        "images": [
+          {
+            "src": "vox_ep10/graham_hill.jpg",
+            "label": "Graham Hill",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.16
+          }
+        ],
+        "beat_times_sec": [
+          0.3,
+          1.6,
+          3.8
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_right"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s11a_monaco_graham_hill",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s11b_championship_lead",
+      "chunk_index": 18,
+      "chapter": "card_financeiro",
+      "target_start_sec": 275.98,
+      "target_end_sec": 287.02,
+      "duration_sec": 11.04,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s11b_championship_lead",
+      "narration_text": "EP10 cena 18 sincronizada ao audio Whisper (275.98s-287.02s)",
+      "visual_summary": "LÍDER +5 PTS",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "LÍDER",
+        "eyebrow": "TABELA APÓS 6 DE 16 ETAPAS • 1993",
+        "title": "LÍDER COM MOTOR CLIENTE",
+        "odometer": {
+          "from": 0,
+          "value": 5,
+          "prefix": "+",
+          "suffix": " PTS",
+          "start_sec": 4.2,
+          "dur_sec": 1.1
+        },
+        "metric_label": "Vantagem de Ayrton Senna sobre Alain Prost",
+        "sub_metrics": [
+          {
+            "label": "Etapas disputadas",
+            "value_text": "6 / 16 GPs",
+            "value_num": 6,
+            "max_num": 16,
+            "color": "#3B82F6",
+            "at_sec": 0.8
+          },
+          {
+            "label": "Desvantagem de potência",
+            "value_text": "−100 CV VS WILLIAMS",
+            "value_num": 10,
+            "max_num": 16,
+            "color": "#F87171",
+            "at_sec": 2.8
+          },
+          {
+            "label": "Liderança no Mundial",
+            "value_text": "+5 PTS SOBRE PROST",
+            "value_num": 14,
+            "max_num": 16,
+            "color": "#E5B84B",
+            "at_sec": 4.6
+          }
+        ],
+        "source_note": "Classificação após o GP de Mônaco de 1993",
+        "transition_in": "whip_right",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s11b_championship_lead",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s12_physics_and_score",
+      "chunk_index": 19,
+      "chapter": "donut_split",
+      "target_start_sec": 287.02,
+      "target_end_sec": 308.2,
+      "duration_sec": 21.18,
+      "engine": "remotion",
+      "template_id": "donut_split",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s12_physics_and_score",
+      "narration_text": "EP10 cena 19 sincronizada ao audio Whisper (287.02s-308.20s)",
+      "visual_summary": "PLACAR 99 × 73",
+      "template_props": {
+        "accent_color": "#3B82F6",
+        "ghost_word": "99×73",
+        "eyebrow": "PLACAR FINAL DO MUNDIAL • 1993",
+        "title": "A FÍSICA COBROU A CONTA",
+        "center_value": 99,
+        "center_suffix": "",
+        "center_label": "PTS (73 SENNA)",
+        "segments": [
+          {
+            "label": "Prost (Williams)",
+            "value": 99,
+            "display_value": "99 pts",
+            "color": "#3B82F6",
+            "at_sec": 4.0
+          },
+          {
+            "label": "Senna (McLaren)",
+            "value": 73,
+            "display_value": "73 pts",
+            "color": "#E5B84B",
+            "at_sec": 16.0
+          }
+        ],
+        "cards": [
+          {
+            "title": "Williams reage",
+            "value": "4 VITÓRIAS",
+            "detail": "Prost vence 4 seguidas na temporada",
+            "at_sec": 4.2
+          },
+          {
+            "title": "Quebras & pane seca",
+            "value": "5 ETAPAS",
+            "detail": "Ímola, Canadá, Hungria, Portugal + Silverstone",
+            "at_sec": 7.5
+          },
+          {
+            "title": "Placar final 1993",
+            "value": "99 × 73",
+            "detail": "Tetra de Prost — Senna vice com −100 cv",
+            "at_sec": 16.6,
+            "highlight": true
+          }
+        ],
+        "source_note": "Fonte: Classificação Oficial Mundial de Pilotos F1 1993",
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s12_physics_and_score",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s13a_dennis_lutz_handshake",
+      "chunk_index": 20,
+      "chapter": "topimages",
+      "target_start_sec": 308.2,
+      "target_end_sec": 322.88,
+      "duration_sec": 14.68,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s13a_dennis_lutz_handshake",
+      "narration_text": "EP10 cena 20 sincronizada ao audio Whisper (308.20s-322.88s)",
+      "visual_summary": "CARTA OCULTA 1994",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E5B84B",
+        "title": "A CARTA OCULTA PARA 1994",
+        "subtitle": "Ron Dennis apertou a mão de Bob Lutz (Chrysler, dona da Lamborghini)",
+        "beat_times_sec": [
+          2.8,
+          9.6,
+          12.8
+        ],
+        "images": [
+          {
+            "src": "vox_ep10/ron_dennis_2016.jpg",
+            "label": "RON DENNIS • PLANO 1994",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.18,
+            "at_sec": 2.8
+          },
+          {
+            "src": "vox_ep10/bob_lutz.jpg",
+            "label": "BOB LUTZ • CHRYSLER",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.18,
+            "at_sec": 9.6
+          },
+          {
+            "src": "vox_ep10/lamborghini_v12.jpg",
+            "label": "LAMBORGHINI V12",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.45,
+            "at_sec": 12.8
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s13a_dennis_lutz_handshake",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s13b_forghieri_le3512",
+      "chunk_index": 21,
+      "chapter": "printcutaway",
+      "target_start_sec": 322.88,
+      "target_end_sec": 333.72,
+      "duration_sec": 10.84,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s13b_forghieri_le3512",
+      "narration_text": "EP10 cena 21 sincronizada ao audio Whisper (322.88s-333.72s)",
+      "visual_summary": "MOTOR LE3512",
+      "template_props": {
+        "eyebrow": "PROJETO SECRETO • MOTOR ITALIANO",
+        "title": "LAMBORGHINI LE3512",
+        "accent_color": "#E5B84B",
+        "odometer": {
+          "from": 0,
+          "value": 3.5,
+          "decimals": 1,
+          "suffix": "L V12",
+          "start_sec": 4.6,
+          "dur_sec": 1.2
+        },
+        "subtitle": "Motor V12 aspirado de 3,5 litros desenhado pelo ex-engenheiro da Ferrari Mauro Forghieri.",
+        "marker_phrase": "ex-engenheiro da Ferrari Mauro Forghieri",
+        "secondary_badge": "V12 ASPIRADO • 3,5 LITROS",
+        "secondary_badge_at_sec": 6.2,
+        "source_note": "Fonte: Lamborghini LE3512 / Goodwood Road & Racing",
+        "images": [
+          {
+            "src": "vox_ep10/mauro_forghieri.jpg",
+            "label": "Mauro Forghieri",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.02
+          }
+        ],
+        "beat_times_sec": [
+          0.4,
+          4.6,
+          7.6
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s13b_forghieri_le3512",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s14_mp48b_white_build",
+      "chunk_index": 22,
+      "chapter": "topimages",
+      "target_start_sec": 333.72,
+      "target_end_sec": 356.8,
+      "duration_sec": 23.08,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s14_mp48b_white_build",
+      "narration_text": "EP10 cena 22 sincronizada ao audio Whisper (333.72s-356.80s)",
+      "visual_summary": "MP4/8B BRANCO",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "title": "O ÚNICO MP4/8B DA HISTÓRIA",
+        "subtitle": "3 mecânicos em sigilo • Chassi +10–12 cm • Pintura branca sem patrocinadores",
+        "beat_times_sec": [
+          1.6,
+          11.2,
+          19.2
+        ],
+        "images": [
+          {
+            "src": "vox_ep10/mclaren_pits_93.jpg",
+            "label": "3 MECÂNICOS • +10–12 CM",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.45,
+            "at_sec": 1.6
+          },
+          {
+            "src": "vox_ep10/mp48b_white_editorial.jpg",
+            "label": "MP4/8B (RECONSTRUÇÃO EDITORIAL)",
+            "credit": "Ilustração editorial / Sob a Viseira",
+            "focusY": 0.48,
+            "at_sec": 11.2
+          },
+          {
+            "src": "vox_ep10/lamborghini_v12.jpg",
+            "label": "V12 REBATIZADO CHRYSLER",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.45,
+            "at_sec": 19.2
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s14_mp48b_white_build",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s15a_silverstone_estoril_test",
+      "chunk_index": 23,
+      "chapter": "photo_sequence",
+      "target_start_sec": 356.8,
+      "target_end_sec": 374.48,
+      "duration_sec": 17.68,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s15a_silverstone_estoril_test",
+      "narration_text": "EP10 cena 23 sincronizada ao audio Whisper (356.80s-374.48s)",
+      "visual_summary": "TESTES SET/1993",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "SETEMBRO DE 1993",
+        "images": [
+          {
+            "src": "vox_ep10/mp48b_white_editorial.jpg",
+            "label": "20/set/1993 • Silverstone e Pembrey (Reconstrução editorial)",
+            "credit": "Ilustração editorial / Sob a Viseira",
+            "focusY": 0.48,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep10/senna_helmet.jpg",
+            "label": "Estoril (27–29/set) • Feedback de Senna",
+            "credit": "Stuart See / CC BY 2.0",
+            "focusY": 0.28,
+            "at_sec": 11.0
+          },
+          {
+            "src": "vox_ep10/mauro_forghieri.jpg",
+            "label": "Mauro Forghieri • Mais torque em médias",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.16,
+            "at_sec": 13.2
+          }
+        ],
+        "stats": [
+          {
+            "value": 20,
+            "suffix": "/SET",
+            "label": "ESTREIA SILVERSTONE",
+            "at_sec": 0.6
+          },
+          {
+            "value": 3,
+            "label": "PISTAS DE TESTE",
+            "at_sec": 6.2,
+            "highlight": true
+          }
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_right"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s15a_silverstone_estoril_test",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s15b_v12_750cv_bar",
+      "chunk_index": 24,
+      "chapter": "bar_compare",
+      "target_start_sec": 374.48,
+      "target_end_sec": 383.92,
+      "duration_sec": 9.44,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s15b_v12_750cv_bar",
+      "narration_text": "EP10 cena 24 sincronizada ao audio Whisper (374.48s-383.92s)",
+      "visual_summary": "SALTO 750 CV",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "750 CV",
+        "eyebrow": "APÓS AJUSTE DE FORGHIERI • SET/1993",
+        "title": "O SALTO DO LAMBORGHINI V12",
+        "subtitle": "Potência estimada após recalibração para médias rotações",
+        "top_badge": "+70 CV SOBRE O FORD V8",
+        "top_badge_at_sec": 5.0,
+        "bar_max": 800,
+        "bars": [
+          {
+            "label": "Lambo V12",
+            "sublabel": "MP4/8B ajustado",
+            "value": 750,
+            "display_suffix": " cv",
+            "color": "#E5B84B",
+            "highlight": true,
+            "at_sec": 2.6,
+            "badge": "+10 CV FERRARI"
+          },
+          {
+            "label": "Ferrari V12",
+            "sublabel": "Referência 1993",
+            "value": 745,
+            "display_suffix": " cv",
+            "color": "#DC2626",
+            "at_sec": 7.0
+          },
+          {
+            "label": "Ford HB V8",
+            "sublabel": "McLaren oficial",
+            "value": 680,
+            "display_suffix": " cv",
+            "color": "#94A3B8",
+            "at_sec": 5.0,
+            "badge": "−70 CV"
+          }
+        ],
+        "source_note": "Estimativas de potência após acerto de médias (set/1993)",
+        "transition_in": "whip_right",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s15b_v12_750cv_bar",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s16a_hakkinen_silverstone",
+      "chunk_index": 25,
+      "chapter": "printcutaway",
+      "target_start_sec": 383.92,
+      "target_end_sec": 394.38,
+      "duration_sec": 10.46,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s16a_hakkinen_silverstone",
+      "narration_text": "EP10 cena 25 sincronizada ao audio Whisper (383.92s-394.38s)",
+      "visual_summary": "HAKKINEN -1,4S",
+      "template_props": {
+        "eyebrow": "TESTE SECRETO • SILVERSTONE",
+        "title": "O CRONÔMETRO CHOCOU A GARAGEM",
+        "accent_color": "#E10600",
+        "odometer": {
+          "from": 0,
+          "value": 1.4,
+          "decimals": 1,
+          "prefix": "−",
+          "suffix": "s/VOLTA",
+          "start_sec": 4.2,
+          "dur_sec": 1.2
+        },
+        "subtitle": "Mika Häkkinen virou 1,4 segundo por volta mais rápido na McLaren branca do que no carro oficial Ford.",
+        "marker_phrase": "1,4 segundo por volta mais rápido",
+        "secondary_badge": "MP4/8B VS FORD OFICIAL",
+        "secondary_badge_at_sec": 6.4,
+        "source_note": "Fonte: Motor Sport Magazine / Arquivo Mika Häkkinen",
+        "images": [
+          {
+            "src": "vox_ep10/hakkinen.jpg",
+            "label": "Mika Häkkinen",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.14
+          }
+        ],
+        "beat_times_sec": [
+          0.4,
+          4.2,
+          5.2
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s16a_hakkinen_silverstone",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s16b_estoril_49s_curve",
+      "chunk_index": 26,
+      "chapter": "growth_curve",
+      "target_start_sec": 394.38,
+      "target_end_sec": 410.28,
+      "duration_sec": 15.9,
+      "engine": "remotion",
+      "template_id": "growth_curve",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s16b_estoril_49s_curve",
+      "narration_text": "EP10 cena 26 sincronizada ao audio Whisper (394.38s-410.28s)",
+      "visual_summary": "ESTORIL -4,9S",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "−4,9S",
+        "eyebrow": "TELEMETRIA DE TESTE • SET/1993",
+        "title": "ESTORIL: 4,9 SEGUNDOS MAIS RÁPIDO",
+        "odometer": {
+          "from": 0,
+          "value": 4.9,
+          "decimals": 1,
+          "prefix": "−",
+          "suffix": "s",
+          "start_sec": 4.0,
+          "dur_sec": 1.4
+        },
+        "metric_label": "Sobre a Larrousse (mesmo motor V12)",
+        "curve_points": [
+          {
+            "year": "BASE",
+            "value": 0.2,
+            "label": "0,0s",
+            "at_sec": 0.4
+          },
+          {
+            "year": "SILVERSTONE",
+            "value": 1.4,
+            "label": "−1,4s",
+            "at_sec": 1.8
+          },
+          {
+            "year": "ESTORIL",
+            "value": 4.9,
+            "label": "−4,9s",
+            "at_sec": 4.0,
+            "highlight": true
+          }
+        ],
+        "insights": [
+          {
+            "label": "Relato Adrian Burgess",
+            "value": "MEIO DIA",
+            "sublabel": "4,9s mais veloz que a Larrousse no domingo",
+            "at_sec": 4.4,
+            "highlight": true
+          },
+          {
+            "label": "Pedido de Senna",
+            "value": "GP JAPÃO",
+            "sublabel": "Queria correr com o V12 ainda em 1993",
+            "at_sec": 10.6
+          }
+        ],
+        "source_note": "Fontes: Motor Sport Magazine / Relato Adrian Burgess (McLaren)",
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s16b_estoril_49s_curve",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s17_19_laps_irony",
+      "chunk_index": 27,
+      "chapter": "bigwords",
+      "target_start_sec": 410.28,
+      "target_end_sec": 433.24,
+      "duration_sec": 22.96,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s17_19_laps_irony",
+      "narration_text": "EP10 cena 27 sincronizada ao audio Whisper (410.28s-433.24s)",
+      "visual_summary": "LIMITE 19 VOLTAS",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "ghost_word": "19 VOLTAS",
+        "words": [
+          "FOGUETE NA PISTA",
+          "GRANADA NO MOTOR",
+          "MÁXIMO: 19 VOLTAS"
+        ],
+        "beat_times_sec": [
+          3.2,
+          5.4,
+          11.0
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 360,
+            "y": 745,
+            "tx": 1560,
+            "ty": 745,
+            "color": "#E5B84B",
+            "at_sec": 11.8,
+            "dur_sec": 0.55
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s17_19_laps_irony",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s18_peugeot_choice",
+      "chunk_index": 28,
+      "chapter": "photo_sequence",
+      "target_start_sec": 433.24,
+      "target_end_sec": 455.32,
+      "duration_sec": 22.08,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s18_peugeot_choice",
+      "narration_text": "EP10 cena 28 sincronizada ao audio Whisper (433.24s-455.32s)",
+      "visual_summary": "PEUGEOT V10 1994",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "PLANILHA VS CRONÔMETRO",
+        "images": [
+          {
+            "src": "vox_ep10/ron_dennis_2016.jpg",
+            "label": "A planilha venceu o cronômetro",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.18,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep10/mclaren_mp49_peugeot.jpg",
+            "label": "Contrato comercial Peugeot V10 (1994)",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.45,
+            "at_sec": 10.2
+          },
+          {
+            "src": "vox_ep10/senna_portrait.jpg",
+            "label": "Senna discordou na hora",
+            "credit": "Martin Lee / CC BY-SA 2.0",
+            "focusY": 0.22,
+            "at_sec": 14.6
+          }
+        ],
+        "stats": [
+          {
+            "value": 1994,
+            "label": "CONTRATO PEUGEOT",
+            "at_sec": 11.0
+          },
+          {
+            "value": 10,
+            "prefix": "V",
+            "label": "MOTOR FRANCÊS",
+            "at_sec": 11.8,
+            "highlight": true
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s18_peugeot_choice",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s19a_williams_adelaide",
+      "chunk_index": 29,
+      "chapter": "timeline",
+      "target_start_sec": 455.32,
+      "target_end_sec": 474.7,
+      "duration_sec": 19.38,
+      "engine": "remotion",
+      "template_id": "timeline",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s19a_williams_adelaide",
+      "narration_text": "EP10 cena 29 sincronizada ao audio Whisper (455.32s-474.70s)",
+      "visual_summary": "ADEUS À MCLAREN",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
+        "title": "O ADEUS DE SENNA À MCLAREN",
+        "beat_times_sec": [
+          0.6,
+          9.8,
+          11.5
+        ],
+        "timeline": [
+          {
+            "year": "11/10/93",
+            "title": "Assina Williams",
+            "detail": "Substitui o aposentado Alain Prost.",
+            "at_sec": 0.6
+          },
+          {
+            "year": "SUZUKA",
+            "title": "40ª Vitória",
+            "detail": "Vence a penúltima etapa pela McLaren.",
+            "at_sec": 9.8
+          },
+          {
+            "year": "07/11/93",
+            "title": "Adelaide • 41ª",
+            "detail": "Última vitória de Senna; 104ª da McLaren.",
+            "highlight": true,
+            "at_sec": 11.5
+          }
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_right"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s19a_williams_adelaide",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s19b_peugeot_drought",
+      "chunk_index": 30,
+      "chapter": "card_financeiro",
+      "target_start_sec": 474.7,
+      "target_end_sec": 493.74,
+      "duration_sec": 19.04,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s19b_peugeot_drought",
+      "narration_text": "EP10 cena 30 sincronizada ao audio Whisper (474.70s-493.74s)",
+      "visual_summary": "JEJUM DE 4 ANOS",
+      "template_props": {
+        "accent_color": "#F87171",
+        "ghost_word": "JEJUM",
+        "eyebrow": "CONSEQUÊNCIA DA DECISÃO • 1994–1997",
+        "title": "A PREVISÃO DE SENNA SE CUMPRIU",
+        "odometer": {
+          "from": 0,
+          "value": 4,
+          "suffix": " ANOS",
+          "start_sec": 7.6,
+          "dur_sec": 1.2
+        },
+        "metric_label": "Jejum inteiro da McLaren sem vitórias (1994–1997)",
+        "sub_metrics": [
+          {
+            "label": "McLaren-Peugeot 1994",
+            "value_text": "QUEBRAS • 0 VITÓRIAS",
+            "value_num": 10,
+            "max_num": 100,
+            "color": "#F87171",
+            "at_sec": 3.0
+          },
+          {
+            "label": "Jejum McLaren",
+            "value_text": "1994 → 1997 (4 ANOS)",
+            "value_num": 82,
+            "max_num": 100,
+            "color": "#E5B84B",
+            "at_sec": 7.8
+          },
+          {
+            "label": "Lamborghini V12 F1",
+            "value_text": "49 LARGADAS • 0 VITÓRIAS",
+            "value_num": 49,
+            "max_num": 100,
+            "color": "#64748B",
+            "at_sec": 14.5
+          }
+        ],
+        "source_note": "Fontes: McLaren Heritage / Lamborghini LE3512",
+        "transition_in": "whip_right",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s19b_peugeot_drought",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s20_goodwood_2026",
+      "chunk_index": 31,
+      "chapter": "photo_sequence",
+      "target_start_sec": 493.74,
+      "target_end_sec": 517.82,
+      "duration_sec": 24.08,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s20_goodwood_2026",
+      "narration_text": "EP10 cena 31 sincronizada ao audio Whisper (493.74s-517.82s)",
+      "visual_summary": "GOODWOOD 2026",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "JULHO DE 2026 • GOODWOOD",
+        "images": [
+          {
+            "src": "vox_ep10/mp48b_white_editorial.jpg",
+            "label": "MP4/8B (Reconstrução editorial) • 33 anos em Woking",
+            "credit": "Ilustração editorial / Sob a Viseira",
+            "focusY": 0.48,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep10/goodwood_house.jpg",
+            "label": "Julho 2026 • Festival de Velocidade de Goodwood",
+            "credit": "Ian Stannard / CC BY-SA 2.0",
+            "focusY": 0.36,
+            "at_sec": 12.8
+          },
+          {
+            "src": "vox_ep10/bruno_senna.jpg",
+            "label": "Acelerando nas mãos de Bruno Senna",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.14,
+            "at_sec": 20.8
+          }
+        ],
+        "stats": [
+          {
+            "value": 33,
+            "label": "ANOS EM WOKING",
+            "at_sec": 8.8
+          },
+          {
+            "value": 18,
+            "label": "MESES RESTAURAÇÃO",
+            "at_sec": 13.6
+          },
+          {
+            "value": 2026,
+            "label": "GOODWOOD FOS",
+            "at_sec": 18.5,
+            "highlight": true
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s20_goodwood_2026",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s21_cta_duel",
+      "chunk_index": 32,
+      "chapter": "bigwords",
+      "target_start_sec": 517.82,
+      "target_end_sec": 535.494,
+      "duration_sec": 17.674,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s21_cta_duel",
+      "narration_text": "EP10 cena 32 sincronizada ao audio Whisper (517.82s-535.49s)",
+      "visual_summary": "TETRA V12 OU WILLIAMS",
+      "template_props": {
+        "bg_mode": "dark",
+        "cta_duel": true,
+        "accent_color": "#E5B84B",
+        "ghost_word": "DECIDA",
+        "words": [
+          "TETRA V12",
+          "OU",
+          "WILLIAMS?"
+        ],
+        "cta_left_sub": "CHRYSLER BANCAVA A MCLAREN",
+        "cta_right_sub": "SAÍDA EM 1994 INEVITÁVEL",
+        "cta_prompt": "COMENTA AQUI EMBAIXO",
+        "beat_times_sec": [
+          2.4,
+          6.2
+        ],
+        "cta_at_sec": 9.5,
+        "transition_in": "whip_left",
+        "transition_out": "none"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "master_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s21_cta_duel",
+          "license": "CC BY-SA / Original",
+          "fom_free": true
+        }
+      ]
+    }
+  ]
+}

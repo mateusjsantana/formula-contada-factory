@@ -1,0 +1,73 @@
+{
+  "episode_dir": "videos/V013_EP10_Senna_1993_1M_McLaren",
+  "voice_clean": "02_roteiro_e_audio/master_voice_clean.wav",
+  "bgm_bed": "02_roteiro_e_audio/master_bgm_bed.wav",
+  "whisper_words": "02_roteiro_e_audio/whisper_ep10_words.json",
+  "shorts": [
+    {
+      "id": "ep10_short01_contrato_1m",
+      "output": "05_shorts_9x16/EP10_Short01_Contrato_1M_Senna_1993_9x16.mp4",
+      "hook_banner": "US$ 1M POR CORRIDA",
+      "cta_prompt": "GENIAL OU BLEFE? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 161.60,
+      "end_sec": 196.70,
+      "bgm_offset_sec": 18.0,
+      "slides": [
+        { "path": "03_assets_e_qa/real_photos/senna_portrait.jpg", "focus_y": 0.14 },
+        { "path": "03_assets_e_qa/real_photos/senna_mp48_clean.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/mclaren_mp48_senna.jpg", "focus_y": 0.48 },
+        { "path": "03_assets_e_qa/real_photos/mclaren_pits_93.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/ron_dennis_1990.jpg", "focus_y": 0.16 },
+        { "path": "03_assets_e_qa/real_photos/ford_hb_v8.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/mclaren_mp48_hockenheim.jpg", "focus_y": 0.48 },
+        { "path": "03_assets_e_qa/real_photos/john_hogan.jpg", "focus_y": 0.14 },
+        { "path": "03_assets_e_qa/real_photos/senna_helmet.jpg", "focus_y": 0.25 },
+        { "path": "03_assets_e_qa/real_photos/interlagos_track.jpg", "focus_y": 0.48 }
+      ]
+    },
+    {
+      "id": "ep10_short02_donington_1993",
+      "output": "05_shorts_9x16/EP10_Short02_Donington_1993_100cv_Menos_9x16.mp4",
+      "hook_banner": "100 CV A MENOS NA CHUVA",
+      "cta_prompt": "MAIOR VOLTA DA F1? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 232.54,
+      "end_sec": 268.88,
+      "bgm_offset_sec": 92.0,
+      "slides": [
+        { "path": "03_assets_e_qa/real_photos/senna_donington_93.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/schumacher.jpg", "focus_y": 0.12 },
+        { "path": "03_assets_e_qa/real_photos/damon_hill.jpg", "focus_y": 0.12 },
+        { "path": "03_assets_e_qa/real_photos/prost_portrait.jpg", "focus_y": 0.14 },
+        { "path": "03_assets_e_qa/real_photos/mclaren_mp48_senna.jpg", "focus_y": 0.48 },
+        { "path": "03_assets_e_qa/real_photos/prost_and_senna_93.jpg", "focus_y": 0.42 },
+        { "path": "03_assets_e_qa/real_photos/williams_fw15c.jpg", "focus_y": 0.48 },
+        { "path": "03_assets_e_qa/real_photos/senna_mp48_clean.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/prost_fw15c_93.jpg", "focus_y": 0.48 },
+        { "path": "03_assets_e_qa/real_photos/donington_track.jpg", "focus_y": 0.48 }
+      ]
+    },
+    {
+      "id": "ep10_short03_mclaren_v12_secreto",
+      "output": "05_shorts_9x16/EP10_Short03_McLaren_Branca_Lamborghini_V12_9x16.mp4",
+      "hook_banner": "MCLAREN V12: -4,9 SEGUNDOS",
+      "cta_prompt": "USARIA ESSE V12? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 383.88,
+      "end_sec": 417.45,
+      "bgm_offset_sec": 185.0,
+      "slides": [
+        { "path": "03_assets_e_qa/real_photos/mp48b_white_editorial.jpg", "focus_y": 0.48 },
+        { "path": "03_assets_e_qa/real_photos/hakkinen.jpg", "focus_y": 0.14 },
+        { "path": "03_assets_e_qa/real_photos/ford_hb_v8.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/larrousse_lh93.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/lamborghini_v12.jpg", "focus_y": 0.45 },
+        { "path": "03_assets_e_qa/real_photos/mauro_forghieri.jpg", "focus_y": 0.16 },
+        { "path": "03_assets_e_qa/real_photos/senna_portrait.jpg", "focus_y": 0.16 },
+        { "path": "03_assets_e_qa/real_photos/ron_dennis_2016.jpg", "focus_y": 0.16 },
+        { "path": "03_assets_e_qa/real_photos/monaco_track.jpg", "focus_y": 0.48 }
+      ]
+    }
+  ]
+}

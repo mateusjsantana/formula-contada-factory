@@ -1,0 +1,25 @@
+{
+  "voice": "Algenib",
+  "models": [
+    "block_01:gemini-3.8-flash-tts(104.95s)",
+    "block_02:gemini-3.8-flash-tts(91.96s)",
+    "block_03:gemini-3.8-flash-tts(90.21s)",
+    "block_04:gemini-3.8-flash-tts(96.88s)",
+    "block_05:gemini-3.8-flash-tts(71.81s)",
+    "block_06:gemini-3.8-flash-tts(79.69s)"
+  ],
+  "voice_dur_sec": 535.494,
+  "act_cuts_sec": [
+    104.946,
+    196.903,
+    287.112
+  ],
+  "loudnorm": {
+    "input_i": "-14.01",
+    "input_tp": "-1.49",
+    "input_lra": "3.30"
+  },
+  "voice_clean": "videos/V013_EP10_Senna_1993_1M_McLaren/02_roteiro_e_audio/master_voice_clean.wav",
+  "bgm_bed": "videos/V013_EP10_Senna_1993_1M_McLaren/02_roteiro_e_audio/master_bgm_bed.wav",
+  "master_mix": "videos/V013_EP10_Senna_1993_1M_McLaren/02_roteiro_e_audio/master_master_mix.wav"
+}
