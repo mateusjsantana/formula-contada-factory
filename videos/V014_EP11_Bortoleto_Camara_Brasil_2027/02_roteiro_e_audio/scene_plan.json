@@ -1,0 +1,1481 @@
+{
+  "episode_id": "EP11_Bortoleto_Camara_Brasil_2027",
+  "title": "Bortoleto e Câmara: F1 2027",
+  "language": "pt-BR",
+  "dub_ready_languages": [
+    "en-US"
+  ],
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "target_duration_sec": 490.204,
+  "scenes": [
+    {
+      "scene_id": "s01_hook_2016",
+      "chunk_index": 1,
+      "chapter": "Abertura",
+      "target_start_sec": 0.0,
+      "target_end_sec": 13.02,
+      "duration_sec": 13.02,
+      "engine": "remotion",
+      "template_id": "titlestack",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "hook_nasr_40m",
+      "narration_text": "Antes de comemorar os dois brasileiros na F1 em 2027, por que salvar uma equipe por US$ 40M ainda fez Felipe Nasr perder a vaga em 2016?",
+      "visual_summary": "SALVOU US$ 40M E FOI DEMITIDO?",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "2016",
+        "bg_image": "vox_ep11/interlagos_rain_hero.jpg",
+        "eyebrow": "SOB A VISEIRA • F1 2016–2027",
+        "odometer": {
+          "from": 0,
+          "value": 40,
+          "prefix": "US$ ",
+          "suffix": "M",
+          "start_sec": 5.6,
+          "dur_sec": 1.6
+        },
+        "subtitle": "SALVOU A SAUBER E MESMO ASSIM PERDEU A VAGA",
+        "title": "BRASIL DE VOLTA EM 2027",
+        "beat_times_sec": [
+          0.2,
+          5.4,
+          9.2
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 116,
+            "y": 548,
+            "tx": 840,
+            "ty": 548,
+            "color": "#E10600",
+            "at_sec": 8.0,
+            "dur_sec": 0.55
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s02_hook_135m",
+      "chunk_index": 2,
+      "chapter": "Abertura",
+      "target_start_sec": 13.02,
+      "target_end_sec": 20.96,
+      "duration_sec": 7.94,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Data",
+      "cut_keyword": "hook_135m",
+      "narration_text": "Com 2 pontos em Interlagos, Nasr colocou R$ 135M na Sauber. Dias depois, estava fora.",
+      "visual_summary": "R$ 135M SALVOS -> DEMITIDO",
+      "template_props": {
+        "accent_color": "#E10600",
+        "ghost_word": "R$ 135M",
+        "eyebrow": "GP DO BRASIL • 2016",
+        "title": "DOIS PONTOS EM INTERLAGOS",
+        "odometer": {
+          "from": 0,
+          "value": 135,
+          "prefix": "R$ ",
+          "suffix": "M",
+          "start_sec": 1.8,
+          "dur_sec": 1.4
+        },
+        "metric_label": "Premiação FIA garantida à Sauber (estimada na época)",
+        "sub_metrics": [
+          {
+            "label": "Pontos de Nasr em 2016",
+            "value_text": "2 PTS (P9)",
+            "value_num": 2,
+            "max_num": 10,
+            "color": "#E5B84B",
+            "at_sec": 0.4
+          },
+          {
+            "label": "Resultado dias depois",
+            "value_text": "FORA DA F1",
+            "value_num": 10,
+            "max_num": 10,
+            "color": "#E10600",
+            "at_sec": 5.0
+          }
+        ],
+        "source_note": "Fonte: Gazeta Esportiva / FIA Prize Money 2016",
+        "transition_in": "whip_left",
+        "transition_out": "whip_right"
+      }
+    },
+    {
+      "scene_id": "s03_hook_dupla",
+      "chunk_index": 3,
+      "chapter": "Abertura",
+      "target_start_sec": 20.96,
+      "target_end_sec": 29.4,
+      "duration_sec": 8.44,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "bortoleto_camara_2027",
+      "narration_text": "Onze anos depois, o Brasil volta com dois titulares: Gabriel Bortoleto na Audi e Rafael Câmara na Haas.",
+      "visual_summary": "DUPLA BRASILEIRA 2027",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#00A859",
+        "title": "11 ANOS DEPOIS: 2 TITULARES",
+        "subtitle": "Primeira abertura de temporada com dois brasileiros desde 2016",
+        "beat_times_sec": [
+          0.3,
+          4.2
+        ],
+        "images": [
+          {
+            "src": "vox_ep11/bortoleto_02_framed.jpg",
+            "label": "BORTOLETO • AUDI #5",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 0.3
+          },
+          {
+            "src": "vox_ep11/camara_v12_framed.jpg",
+            "label": "CÂMARA • HAAS #50",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.5,
+            "at_sec": 4.2
+          }
+        ],
+        "transition_in": "whip_right",
+        "transition_out": "zoom_punch"
+      }
+    },
+    {
+      "scene_id": "s04_hook_contrato",
+      "chunk_index": 4,
+      "chapter": "Abertura",
+      "target_start_sec": 29.4,
+      "target_end_sec": 43.98,
+      "duration_sec": 14.58,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Kinetic",
+      "cut_keyword": "sem_cheque_estatal",
+      "narration_text": "A diferença está no contrato. Nenhuma dessas vagas foi alugada por banco estatal de R$ 50M/ano. Veja a conta real.",
+      "visual_summary": "CONTRATO > CHEQUE",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "2027",
+        "words": [
+          "CONTRATO",
+          "SEM CHEQUE",
+          "R$ 50M/ANO"
+        ],
+        "beat_times_sec": [
+          0.4,
+          3.8,
+          7.6
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "shutter_wipe"
+      }
+    },
+    {
+      "scene_id": "s05_melbourne_2016",
+      "chunk_index": 5,
+      "chapter": "A Ferida de 2016",
+      "target_start_sec": 43.98,
+      "target_end_sec": 58.86,
+      "duration_sec": 14.88,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "melbourne_2016",
+      "narration_text": "GP da Austrália 2016: Massa #19 P5 na Williams e Nasr #12 P15 na Sauber — última abertura com dois titulares.",
+      "visual_summary": "AUSTRÁLIA 2016: MASSA & NASR",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "MELBOURNE • MARÇO DE 2016",
+        "images": [
+          {
+            "src": "vox_ep11/melbourne.jpg",
+            "label": "Albert Park • Abertura de 2016",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.5,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep11/massa.jpg",
+            "label": "Williams FW38 #19 • Felipe Massa (P5)",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 3.4
+          },
+          {
+            "src": "vox_ep11/nasr.jpg",
+            "label": "Sauber C35 #12 • Felipe Nasr (P15)",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 7.2
+          }
+        ],
+        "stats": [
+          {
+            "value": 5,
+            "prefix": "P",
+            "label": "MASSA (#19 WILLIAMS)",
+            "at_sec": 3.8,
+            "highlight": true
+          },
+          {
+            "value": 15,
+            "prefix": "P",
+            "label": "NASR (#12 SAUBER)",
+            "at_sec": 7.6
+          },
+          {
+            "value": 2,
+            "label": "TITULARES NA ABERTURA",
+            "at_sec": 11.2,
+            "highlight": true
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s06_hiato_timeline",
+      "chunk_index": 6,
+      "chapter": "A Ferida de 2016",
+      "target_start_sec": 58.86,
+      "target_end_sec": 74.66,
+      "duration_sec": 15.8,
+      "engine": "remotion",
+      "template_id": "timeline",
+      "a_b_roll": "Data",
+      "cut_keyword": "hiato_7_anos",
+      "narration_text": "Após a aposentadoria de Massa em 2017, foram 7 temporadas sem titular brasileiro (2018–2024); só Pietro Fittipaldi em 2 GPs (2020).",
+      "visual_summary": "HIATO BRASILEIRO 2016–2027",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "title": "SETE ANOS SEM TITULAR BRASILEIRO",
+        "beat_times_sec": [
+          0.4,
+          3.6,
+          7.6,
+          11.0
+        ],
+        "timeline": [
+          {
+            "year": "2016",
+            "title": "Massa + Nasr",
+            "detail": "Última abertura com 2 titulares na F1.",
+            "at_sec": 0.4
+          },
+          {
+            "year": "2017",
+            "title": "Adeus Massa",
+            "detail": "Último brasileiro titular antes do hiato.",
+            "at_sec": 3.6
+          },
+          {
+            "year": "2018–24",
+            "title": "7 Anos Zero",
+            "detail": "Nenhuma estreia titular na Round 1.",
+            "highlight": true,
+            "at_sec": 7.6
+          },
+          {
+            "year": "2020",
+            "title": "Pietro (2 GPs)",
+            "detail": "Substituto pontual na Haas.",
+            "at_sec": 11.0
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "whip_up"
+      }
+    },
+    {
+      "scene_id": "s07_nasr_2015",
+      "chunk_index": 7,
+      "chapter": "A Ferida de 2016",
+      "target_start_sec": 74.66,
+      "target_end_sec": 89.5,
+      "duration_sec": 14.84,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Data",
+      "cut_keyword": "nasr_vs_ericsson_2015",
+      "narration_text": "Em 2015, Nasr estreou em P5 na Austrália e fez 27 pontos — o triplo de Marcus Ericsson (9).",
+      "visual_summary": "SAUBER 2015: NASR 27 × 9 ERICSSON",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "2015",
+        "eyebrow": "ESTREIA DE FELIPE NASR • SAUBER 2015",
+        "title": "TRÊS VEZES MAIS PONTOS",
+        "subtitle": "Pontos no Mundial de Pilotos de 2015 (P5 na estreia na Austrália)",
+        "top_badge": "3× MAIS QUE O COLEGA",
+        "top_badge_at_sec": 9.8,
+        "bar_max": 32,
+        "bars": [
+          {
+            "label": "Felipe Nasr",
+            "sublabel": "Sauber • P13",
+            "value": 27,
+            "display_suffix": " pts",
+            "color": "#E5B84B",
+            "at_sec": 5.2,
+            "badge": "MELHOR ESTREIA BR"
+          },
+          {
+            "label": "M. Ericsson",
+            "sublabel": "Sauber • P18",
+            "value": 9,
+            "display_suffix": " pts",
+            "color": "#64748B",
+            "at_sec": 9.0
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "whip_right"
+      }
+    },
+    {
+      "scene_id": "s08_bb_50m",
+      "chunk_index": 8,
+      "chapter": "A Ferida de 2016",
+      "target_start_sec": 89.5,
+      "target_end_sec": 98.0,
+      "duration_sec": 8.5,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "banco_do_brasil_50m",
+      "narration_text": "Mesmo assim, o contrato dele dependia do Banco do Brasil: cerca de R$ 50M/ano na Sauber.",
+      "visual_summary": "R$ 50M/ANO ATRELADOS AO ASSENTO",
+      "template_props": {
+        "eyebrow": "DEPENDÊNCIA FINANCEIRA • 2015–2016",
+        "title": "UM ÚNICO CHEQUE ESTATAL",
+        "accent_color": "#D92D20",
+        "odometer": {
+          "from": 0,
+          "value": 50,
+          "prefix": "R$ ",
+          "suffix": "M/ANO",
+          "start_sec": 3.4,
+          "dur_sec": 1.3
+        },
+        "subtitle": "Patrocínio do Banco do Brasil na Sauber estimado pela imprensa e condicionado à vaga de Nasr.",
+        "marker_phrase": "condicionado à vaga de Nasr",
+        "secondary_badge": "ESTIMATIVA DA IMPRENSA",
+        "secondary_badge_at_sec": 5.2,
+        "source_note": "Fonte: Meio & Mensagem (21/11/2016) / Folha de S.Paulo",
+        "images": [
+          {
+            "src": "vox_ep11/sauber_2016.jpg",
+            "label": "Sauber C35 • Banco do Brasil (2016)",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48
+          }
+        ],
+        "transition_in": "whip_right",
+        "transition_out": "iris_circle"
+      }
+    },
+    {
+      "scene_id": "s09_interlagos_40m",
+      "chunk_index": 9,
+      "chapter": "A Ferida de 2016",
+      "target_start_sec": 98.0,
+      "target_end_sec": 111.88,
+      "duration_sec": 13.88,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Data",
+      "cut_keyword": "interlagos_2016_40m",
+      "narration_text": "GP do Brasil 2016: P9 (2 pts), únicos da Sauber no ano — salvando ~US$ 40M (R$ 135M) da FIA.",
+      "visual_summary": "2 PTS = US$ 40M PARA A SAUBER",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "US$ 40M",
+        "eyebrow": "GP DO BRASIL • INTERLAGOS 2016",
+        "title": "A CORRIDA QUE VALEU A EQUIPE",
+        "odometer": {
+          "from": 0,
+          "value": 40,
+          "prefix": "US$ ",
+          "suffix": "M",
+          "start_sec": 6.4,
+          "dur_sec": 1.6
+        },
+        "metric_label": "Premiação FIA garantida ao superar a Manor (~R$ 135M)",
+        "sub_metrics": [
+          {
+            "label": "Chegada sob chuva (SP)",
+            "value_text": "9º LUGAR (2 PTS)",
+            "value_num": 9,
+            "max_num": 10,
+            "color": "#00A859",
+            "at_sec": 2.0
+          },
+          {
+            "label": "Participação nos pontos 2016",
+            "value_text": "100% DA SAUBER",
+            "value_num": 10,
+            "max_num": 10,
+            "color": "#E5B84B",
+            "at_sec": 4.2
+          }
+        ],
+        "source_note": "Fonte: Gazeta Esportiva / FIA Construtores 2016",
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s10_corte_750m",
+      "chunk_index": 10,
+      "chapter": "A Ferida de 2016",
+      "target_start_sec": 111.88,
+      "target_end_sec": 126.84,
+      "duration_sec": 14.96,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "corte_750m_bb",
+      "narration_text": "Dias após Interlagos, em 20/11/2016, o Banco do Brasil anunciou cortes de R$ 750M e saiu da F1.",
+      "visual_summary": "CORTE DE R$ 750M ENCERRA PATROCÍNIO",
+      "template_props": {
+        "eyebrow": "REESTRUTURAÇÃO • 20 NOV 2016",
+        "title": "O CHEQUE PAROU DE CAIR",
+        "accent_color": "#D92D20",
+        "odometer": {
+          "from": 0,
+          "value": 750,
+          "prefix": "−R$ ",
+          "suffix": "M",
+          "start_sec": 7.6,
+          "dur_sec": 1.6
+        },
+        "subtitle": "Banco do Brasil anunciou plano de corte de custos e encerrou o patrocínio vinculado ao piloto.",
+        "marker_phrase": "encerrou o patrocínio vinculado",
+        "secondary_badge": "FIM DA LINHA NA F1",
+        "secondary_badge_at_sec": 11.4,
+        "source_note": "Fonte: Meio & Mensagem (21/11/2016)",
+        "images": [
+          {
+            "src": "vox_ep11/contract_desk.jpg",
+            "label": "Reconstrução editorial • Encerramento",
+            "credit": "Sob a Viseira",
+            "focusY": 0.5
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      }
+    },
+    {
+      "scene_id": "s11_manor_faliu",
+      "chunk_index": 11,
+      "chapter": "A Ferida de 2016",
+      "target_start_sec": 126.84,
+      "target_end_sec": 140.34,
+      "duration_sec": 13.5,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "manor_faliu",
+      "narration_text": "Sem o banco, Nasr perdeu a vaga; sem os US$ 40M, a Manor faliu. Um patrocinador só adia a demissão.",
+      "visual_summary": "MANOR FALIU • NASR FORA",
+      "template_props": {
+        "accent_color": "#E10600",
+        "title": "O EFEITO DOMINÓ DE 2017",
+        "images": [
+          {
+            "src": "vox_ep11/manor_2016.jpg",
+            "label": "Manor MRT05 (2016) • Sem o prêmio FIA",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.55,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep11/interlagos.jpg",
+            "label": "Interlagos • A corrida que custou US$ 40M à Manor",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.5,
+            "at_sec": 4.4
+          },
+          {
+            "src": "vox_ep11/sauber_2016.jpg",
+            "label": "Sauber • Sobreviveu sem Nasr",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 9.0
+          }
+        ],
+        "stats": [
+          {
+            "value": 0,
+            "label": "VAGAS PARA NASR (2017)",
+            "at_sec": 1.6,
+            "highlight": true
+          },
+          {
+            "value": 40,
+            "prefix": "−US$ ",
+            "suffix": "M",
+            "label": "MANOR (FALÊNCIA)",
+            "at_sec": 4.8,
+            "highlight": true
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      }
+    },
+    {
+      "scene_id": "s12_escada_f1_bars",
+      "chunk_index": 12,
+      "chapter": "Quanto Custa Chegar",
+      "target_start_sec": 140.34,
+      "target_end_sec": 176.98,
+      "duration_sec": 36.64,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Data",
+      "cut_keyword": "escada_custos_f1",
+      "narration_text": "Custos para subir até a F1 (euros/ano): Kart ~€1M total, F4 €150K–300K, FRECA até €1M, F3 €800K–2M+, F2 €2M–4M+.",
+      "visual_summary": "A FATURA DA BASE (€/TEMPORADA)",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "€4M+",
+        "eyebrow": "LEVANTAMENTO DE IMPRENSA & TOTO WOLFF",
+        "title": "QUANTO CUSTA SUBIR A ESCADA",
+        "subtitle": "Teto estimado por temporada em milhões de euros (F2 exclui até €1,5M de testes)",
+        "top_badge": "ATÉ €1,5M EXTRA EM TESTES",
+        "top_badge_at_sec": 31.2,
+        "bar_max": 4.6,
+        "bars": [
+          {
+            "label": "Kart (total)",
+            "sublabel": "Base europeia",
+            "value": 1.0,
+            "display_suffix": "M",
+            "color": "#64748B",
+            "at_sec": 8.4,
+            "display_prefix": "€ ",
+            "decimals": 1
+          },
+          {
+            "label": "Fórmula 4",
+            "sublabel": "Por temporada",
+            "value": 0.3,
+            "display_suffix": "M",
+            "color": "#60A5FA",
+            "at_sec": 12.8,
+            "display_prefix": "€ ",
+            "decimals": 1
+          },
+          {
+            "label": "FRECA",
+            "sublabel": "Topo do grid",
+            "value": 1.0,
+            "display_suffix": "M",
+            "color": "#3B82F6",
+            "at_sec": 17.2,
+            "display_prefix": "€ ",
+            "decimals": 1
+          },
+          {
+            "label": "Fórmula 3",
+            "sublabel": "Equipes de topo",
+            "value": 2.0,
+            "display_suffix": "M",
+            "color": "#F59E0B",
+            "at_sec": 22.8,
+            "display_prefix": "€ ",
+            "decimals": 1
+          },
+          {
+            "label": "Fórmula 2",
+            "sublabel": "Topo (s/ testes)",
+            "value": 4.0,
+            "display_suffix": "M",
+            "color": "#E10600",
+            "at_sec": 27.6,
+            "badge": "MAIS CARA",
+            "display_prefix": "€ ",
+            "decimals": 1
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s13_total_escada",
+      "chunk_index": 13,
+      "chapter": "Quanto Custa Chegar",
+      "target_start_sec": 176.98,
+      "target_end_sec": 192.64,
+      "duration_sec": 15.66,
+      "engine": "remotion",
+      "template_id": "donut_split",
+      "a_b_roll": "Data",
+      "cut_keyword": "total_escada_10m",
+      "narration_text": "Para um fenômeno, Wolff estima €4,5M–5M; com anos extras, bate €8M–10M — mais de R$ 50M antes do 1º contrato.",
+      "visual_summary": "€5M (DIRETO) vs €10M (COMPLETO)",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "R$ 50M+",
+        "eyebrow": "CONTA ACUMULADA ATÉ A F1",
+        "title": "ANTES DO PRIMEIRO CONTRATO",
+        "center_value": 10,
+        "center_suffix": "M€",
+        "center_label": "EST. COMPLETA",
+        "segments": [
+          {
+            "label": "Fenômeno direto",
+            "value": 5,
+            "display_value": "€4,5–5M",
+            "color": "#00A859",
+            "at_sec": 2.2
+          },
+          {
+            "label": "Anos extras / base",
+            "value": 5,
+            "display_value": "até €10M",
+            "color": "#E10600",
+            "at_sec": 6.8
+          }
+        ],
+        "cards": [
+          {
+            "title": "Toto Wolff",
+            "value": "€4,5–5M",
+            "detail": "Talento que sobe sem repetir ano",
+            "at_sec": 2.4
+          },
+          {
+            "title": "Conta realista",
+            "value": "R$ 50M+",
+            "detail": "€8M–10M com kart e extras",
+            "at_sec": 9.8
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "whip_right"
+      }
+    },
+    {
+      "scene_id": "s14_superlicenca",
+      "chunk_index": 14,
+      "chapter": "Quanto Custa Chegar",
+      "target_start_sec": 192.64,
+      "target_end_sec": 211.16,
+      "duration_sec": 18.52,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Data",
+      "cut_keyword": "superlicenca_fia",
+      "narration_text": "Superlicença FIA: taxa base €11.450 + €2.300/ponto. Sem banco estatal, como o Brasil voltou em 2027?",
+      "visual_summary": "PEDÁGIO FINAL: SUPERLICENÇA FIA",
+      "template_props": {
+        "accent_color": "#3B82F6",
+        "ghost_word": "FIA",
+        "eyebrow": "REGRAS 2025 • PEDÁGIO DA FÓRMULA 1",
+        "title": "A CONTA DA SUPERLICENÇA",
+        "odometer": {
+          "from": 0,
+          "value": 11450,
+          "prefix": "€ ",
+          "start_sec": 2.8,
+          "dur_sec": 1.6
+        },
+        "metric_label": "Taxa fixa anual + €2.300 por cada ponto do ano anterior",
+        "sub_metrics": [
+          {
+            "label": "Adicional por ponto",
+            "value_text": "€2.300 / PT",
+            "value_num": 6,
+            "max_num": 10,
+            "color": "#E5B84B",
+            "at_sec": 6.4
+          },
+          {
+            "label": "Dois modelos em 2027",
+            "value_text": "A14 vs FERRARI",
+            "value_num": 10,
+            "max_num": 10,
+            "color": "#00A859",
+            "at_sec": 14.0
+          }
+        ],
+        "source_note": "Fonte: NotEnoughCylinders / DriveLine (valores reportados 2025)",
+        "transition_in": "whip_right",
+        "transition_out": "zoom_punch"
+      }
+    },
+    {
+      "scene_id": "s15_bortoleto_2022",
+      "chunk_index": 15,
+      "chapter": "Modelo 1: Bortoleto",
+      "target_start_sec": 211.16,
+      "target_end_sec": 230.68,
+      "duration_sec": 19.52,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "bortoleto_a14_alonso",
+      "narration_text": "Bortoleto (Osasco) travou em 2022 sem vaga na F3 — até encontrar Fernando Alonso no Red Bull Ring e entrar na A14 Management.",
+      "visual_summary": "A14 MANAGEMENT DESTRAVOU A F3",
+      "template_props": {
+        "accent_color": "#00A859",
+        "title": "GABRIEL BORTOLETO • OSASCO (SP)",
+        "images": [
+          {
+            "src": "vox_ep11/bortoleto_02_framed.jpg",
+            "label": "Gabriel Bortoleto • Carreira quase travou em 2022",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep11/red_bull_ring.jpg",
+            "label": "Red Bull Ring • Encontro decisivo com Alonso",
+            "credit": "SkySat / Wikimedia Commons",
+            "focusY": 0.5,
+            "at_sec": 9.8
+          },
+          {
+            "src": "vox_ep11/bortoleto_f2.jpg",
+            "label": "A14 Management • Porta aberta para F3 e F2",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 14.2
+          }
+        ],
+        "stats": [
+          {
+            "value": 3,
+            "prefix": "F",
+            "label": "SEM VAGA EM 2022",
+            "at_sec": 2.8
+          },
+          {
+            "value": 14,
+            "prefix": "A",
+            "label": "AGÊNCIA DE ALONSO",
+            "at_sec": 13.8,
+            "highlight": true
+          }
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s16_bortoleto_titulos",
+      "chunk_index": 16,
+      "chapter": "Modelo 1: Bortoleto",
+      "target_start_sec": 230.68,
+      "target_end_sec": 250.64,
+      "duration_sec": 19.96,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "bortoleto_f3_f2_mclaren",
+      "narration_text": "Campeão F3 (2023) e F2 (2024, +0,5 pt sobre Hadjar) como novato. McLaren estava fechada com Norris e Piastri.",
+      "visual_summary": "DOIS TÍTULOS SEGUIDOS NA ESTREIA",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E5B84B",
+        "title": "F3 + F2 NO ANO DE ESTREIA",
+        "subtitle": "Venceu Hadjar por 0,5 ponto em Abu Dhabi • Sem vaga na McLaren",
+        "beat_times_sec": [
+          0.4,
+          5.2,
+          12.2
+        ],
+        "images": [
+          {
+            "src": "vox_ep11/f3_car.jpg",
+            "label": "2023 • CAMPEÃO F3 (TRIDENT)",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 0.4
+          },
+          {
+            "src": "vox_ep11/bortoleto_f2.jpg",
+            "label": "2024 • CAMPEÃO F2 (+0,5 PT)",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 5.2
+          },
+          {
+            "src": "vox_ep11/piastri_car.jpg",
+            "label": "MCLAREN • NORRIS/PIASTRI BLINDADOS",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 12.2
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      }
+    },
+    {
+      "scene_id": "s17_audi_compra",
+      "chunk_index": 17,
+      "chapter": "Modelo 1: Bortoleto",
+      "target_start_sec": 250.64,
+      "target_end_sec": 264.14,
+      "duration_sec": 13.5,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "audi_bottas_compra",
+      "narration_text": "Sauber/Audi recusou empréstimos: entre renovar com Bottas ou comprar Bortoleto em definitivo, escolheu o brasileiro.",
+      "visual_summary": "AUDI ESCOLHEU BORTOLETO SOBRE BOTTAS",
+      "template_props": {
+        "accent_color": "#E10600",
+        "title": "AUDI: NADA DE EMPRÉSTIMO",
+        "images": [
+          {
+            "src": "vox_ep11/bortoleto_car.jpg",
+            "label": "Kick Sauber → Audi • Passe definitivo",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep11/bottas.jpg",
+            "label": "Valtteri Bottas • Preterido pelo projeto jovem",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.16,
+            "at_sec": 7.6
+          },
+          {
+            "src": "vox_ep11/audi_haas_grid_hero.jpg",
+            "label": "Reconstrução editorial • Vaga de fábrica",
+            "credit": "Sob a Viseira",
+            "focusY": 0.5,
+            "at_sec": 10.6
+          }
+        ],
+        "stats": [
+          {
+            "value": 0,
+            "label": "EMPRÉSTIMOS ACEITOS",
+            "at_sec": 5.8
+          },
+          {
+            "value": 5,
+            "prefix": "#",
+            "label": "CONTRATO DEFINITIVO",
+            "at_sec": 10.8,
+            "highlight": true
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_right"
+      }
+    },
+    {
+      "scene_id": "s18_bortoleto_dinheiro",
+      "chunk_index": 18,
+      "chapter": "Modelo 1: Bortoleto",
+      "target_start_sec": 264.14,
+      "target_end_sec": 289.8,
+      "duration_sec": 25.66,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Data",
+      "cut_keyword": "bortoleto_salario_patrocinios",
+      "narration_text": "Marcas comerciais (Porto, BRB, Mercado Livre), mas salário vem da Audi (~US$ 2M/ano, R$ 11M) fora do teto de US$ 215M.",
+      "visual_summary": "EST. US$ 2M/ANO FORA DO TETO",
+      "template_props": {
+        "accent_color": "#00A859",
+        "ghost_word": "US$ 2M",
+        "eyebrow": "SALÁRIO BASE ESTIMADO • AUDI 2026",
+        "title": "QUEM PAGA A CONTA É A FÁBRICA",
+        "odometer": {
+          "from": 0,
+          "value": 2,
+          "prefix": "US$ ",
+          "suffix": "M/ANO",
+          "start_sec": 14.8,
+          "dur_sec": 1.3
+        },
+        "metric_label": "≈ R$ 11M/ano (imprensa) • Fora do teto de US$ 215M",
+        "sub_metrics": [
+          {
+            "label": "Carteira comercial própria",
+            "value_text": "PORTO • BRB • ML",
+            "value_num": 8,
+            "max_num": 10,
+            "color": "#E5B84B",
+            "at_sec": 7.2
+          },
+          {
+            "label": "Teto das equipes (2026)",
+            "value_text": "US$ 215M (EXCLUSO)",
+            "value_num": 10,
+            "max_num": 10,
+            "color": "#60A5FA",
+            "at_sec": 20.6
+          }
+        ],
+        "source_note": "Fontes: RacingNews365 / GPFans / Lance! / Estadão / F1.com",
+        "transition_in": "whip_right",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s19_audi_duelo_2026",
+      "chunk_index": 19,
+      "chapter": "Modelo 1: Bortoleto",
+      "target_start_sec": 289.8,
+      "target_end_sec": 310.78,
+      "duration_sec": 20.98,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Data",
+      "cut_keyword": "bortoleto_vs_hulkenberg",
+      "narration_text": "2025: 19 pts (P19, melhor P6 Hungria). 2026 Audi: Bortoleto 15 pts (P14) contra 14 pts de Hülkenberg (P15).",
+      "visual_summary": "BORTOLETO 15 × 14 HÜLKENBERG",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#00A859",
+        "ghost_word": "15×14",
+        "eyebrow": "AUDI F1 • CLASSIFICAÇÃO FINAL 2026",
+        "title": "BATEU O VETERANO POR 1 PONTO",
+        "subtitle": "Referência 2025 (Sauber): Bortoleto 19 pts (P19, melhor P6 Hungria)",
+        "top_badge": "+1 PT SOBRE HÜLKENBERG",
+        "top_badge_at_sec": 17.2,
+        "bar_max": 22,
+        "bars": [
+          {
+            "label": "Bortoleto '25",
+            "sublabel": "Kick Sauber • P19",
+            "value": 19,
+            "display_suffix": " pts",
+            "color": "#64748B",
+            "at_sec": 2.8
+          },
+          {
+            "label": "Bortoleto '26",
+            "sublabel": "Audi • P14",
+            "value": 15,
+            "display_suffix": " pts",
+            "color": "#00A859",
+            "at_sec": 12.0,
+            "badge": "ACIMA NA TABELA"
+          },
+          {
+            "label": "Hülkenberg '26",
+            "sublabel": "Audi • P15",
+            "value": 14,
+            "display_suffix": " pts",
+            "color": "#E10600",
+            "at_sec": 17.0
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "whip_up"
+      }
+    },
+    {
+      "scene_id": "s20_custo_ponto",
+      "chunk_index": 20,
+      "chapter": "Modelo 1: Bortoleto",
+      "target_start_sec": 310.78,
+      "target_end_sec": 325.72,
+      "duration_sec": 14.94,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Data",
+      "cut_keyword": "bortoleto_133k_ponto",
+      "narration_text": "US$ 2M / 15 pts = US$ 133K por ponto. Em 2027: 46 corridas e 34 pontos na bagagem, cobrando pódios da Audi.",
+      "visual_summary": "US$ 133K / PONTO • 46 GPS",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "133K",
+        "eyebrow": "CUSTO POR PONTO • TEMPORADA 2026",
+        "title": "A CONTA NA PONTA DO LÁPIS",
+        "odometer": {
+          "from": 0,
+          "value": 133,
+          "prefix": "US$ ",
+          "suffix": "K/PT",
+          "start_sec": 1.6,
+          "dur_sec": 1.5
+        },
+        "metric_label": "US$ 2M estimados ÷ 15 pontos em 2026 (base fixa)",
+        "sub_metrics": [
+          {
+            "label": "Experiência acumulada",
+            "value_text": "46 GPS (2 ANOS)",
+            "value_num": 8,
+            "max_num": 10,
+            "color": "#60A5FA",
+            "at_sec": 7.0
+          },
+          {
+            "label": "Total de pontos na F1",
+            "value_text": "34 PONTOS",
+            "value_num": 7,
+            "max_num": 10,
+            "color": "#00A859",
+            "at_sec": 9.2
+          }
+        ],
+        "source_note": "Fontes: BigDataF1 / poletopaddock.com / Fórmula 1",
+        "transition_in": "whip_up",
+        "transition_out": "iris_circle"
+      }
+    },
+    {
+      "scene_id": "s21_camara_origem",
+      "chunk_index": 21,
+      "chapter": "Modelo 2: Câmara",
+      "target_start_sec": 325.72,
+      "target_end_sec": 346.46,
+      "duration_sec": 20.74,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "camara_recife_ferrari",
+      "narration_text": "Rafael Câmara, do Recife: 34º brasileiro e 1º nordestino na F1. Na Ferrari Driver Academy desde 2022.",
+      "visual_summary": "RECIFE → FERRARI DRIVER ACADEMY",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
+        "title": "34º BRASILEIRO • 1º NORDESTINO",
+        "subtitle": "Nascido no Recife (PE) • Formado pela Ferrari Driver Academy desde 2022",
+        "beat_times_sec": [
+          0.4,
+          4.2,
+          11.4
+        ],
+        "images": [
+          {
+            "src": "vox_ep11/camara_portrait.jpg",
+            "label": "RAFAEL CÂMARA • FDA",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.08,
+            "at_sec": 0.4
+          },
+          {
+            "src": "vox_ep11/recife.jpg",
+            "label": "RECIFE • PERNAMBUCO",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 4.2
+          },
+          {
+            "src": "vox_ep11/ferrari_academy.jpg",
+            "label": "MARANELLO • DESDE 2022",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 11.4
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s22_camara_base",
+      "chunk_index": 22,
+      "chapter": "Modelo 2: Câmara",
+      "target_start_sec": 346.46,
+      "target_end_sec": 358.82,
+      "duration_sec": 12.36,
+      "engine": "remotion",
+      "template_id": "timeline",
+      "a_b_roll": "Data",
+      "cut_keyword": "camara_base_recordes",
+      "narration_text": "FRECA 2024 campeão pela Prema. F3 2025 campeão pela Trident 1 rodada antes com recorde de 5 poles.",
+      "visual_summary": "ASCENSÃO RECORDE ATÉ A F1",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "title": "ESCADA ACELERADA DE CÂMARA",
+        "beat_times_sec": [
+          0.4,
+          3.2,
+          6.2,
+          9.2
+        ],
+        "timeline": [
+          {
+            "year": "2022",
+            "title": "Ferrari FDA",
+            "detail": "Entrou na academia ainda na F4.",
+            "at_sec": 0.4
+          },
+          {
+            "year": "2024",
+            "title": "Campeão FRECA",
+            "detail": "Título europeu pela Prema.",
+            "at_sec": 3.2
+          },
+          {
+            "year": "2025",
+            "title": "Campeão F3",
+            "detail": "1 rodada antes • Recorde 5 poles.",
+            "highlight": true,
+            "at_sec": 6.2
+          },
+          {
+            "year": "2026",
+            "title": "Líder F2",
+            "detail": "Invicta Racing antes do chamado.",
+            "at_sec": 9.2
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      }
+    },
+    {
+      "scene_id": "s23_camara_aposta",
+      "chunk_index": 23,
+      "chapter": "Modelo 2: Câmara",
+      "target_start_sec": 358.82,
+      "target_end_sec": 378.04,
+      "duration_sec": 19.22,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "B-roll",
+      "cut_keyword": "camara_abandona_f2",
+      "narration_text": "Liderava a F2 quando a Haas rompeu com Ocon (4 corridas finais). Largou o título F2 (fechou P3, 207 pts) para estrear em Interlagos.",
+      "visual_summary": "TROCOU O TÍTULO DA F2 PELA HAAS",
+      "template_props": {
+        "accent_color": "#E10600",
+        "title": "ABRIU MÃO DO TÍTULO DA F2",
+        "images": [
+          {
+            "src": "vox_ep11/f2_car.jpg",
+            "label": "Fórmula 2 2026 • Líder pela Invicta",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.48,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep11/ocon.jpg",
+            "label": "Esteban Ocon • Deixou a Haas 4 GPs antes",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.22,
+            "at_sec": 4.6
+          },
+          {
+            "src": "vox_ep11/camara_02.jpg",
+            "label": "Estreia em casa • Interlagos 2026",
+            "credit": "Wikimedia Commons",
+            "focusY": 0.35,
+            "at_sec": 10.2
+          }
+        ],
+        "stats": [
+          {
+            "value": 4,
+            "label": "CORRIDAS RESTANTES",
+            "at_sec": 7.6
+          },
+          {
+            "value": 207,
+            "label": "PTS NA F2 (P3 FINAL)",
+            "at_sec": 15.2,
+            "highlight": true
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_right"
+      }
+    },
+    {
+      "scene_id": "s24_camara_4gps",
+      "chunk_index": 24,
+      "chapter": "Modelo 2: Câmara",
+      "target_start_sec": 378.04,
+      "target_end_sec": 390.88,
+      "duration_sec": 12.84,
+      "engine": "remotion",
+      "template_id": "growth_curve",
+      "a_b_roll": "Data",
+      "cut_keyword": "camara_4gps_evolucao",
+      "narration_text": "Sem pré-temporada: Brasil P20, Las Vegas P16, Catar P16, Abu Dhabi P15. Zero pontos, P25 na tabela.",
+      "visual_summary": "EVOLUÇÃO NAS 4 ETAPAS (P20 → P15)",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "P20→15",
+        "eyebrow": "ESTREIA HAAS • 4 GPS FINAIS DE 2026",
+        "title": "ESCALADA SEM PRÉ-TEMPORADA",
+        "odometer": {
+          "from": 20,
+          "value": 15,
+          "prefix": "P",
+          "start_sec": 7.2,
+          "dur_sec": 1.3,
+          "decimals": 0
+        },
+        "metric_label": "Melhor resultado: P15 em Abu Dhabi (0 pts • P25)",
+        "curve_points": [
+          {
+            "year": "BRASIL",
+            "value": 1.0,
+            "label": "P20",
+            "at_sec": 3.8
+          },
+          {
+            "year": "VEGAS",
+            "value": 2.6,
+            "label": "P16",
+            "at_sec": 5.2
+          },
+          {
+            "year": "CATAR",
+            "value": 2.6,
+            "label": "P16",
+            "at_sec": 6.6
+          },
+          {
+            "year": "ABU DHABI",
+            "value": 3.4,
+            "label": "P15",
+            "at_sec": 7.8,
+            "highlight": true
+          }
+        ],
+        "insights": [
+          {
+            "label": "Classificação final 2026",
+            "value": "P25 • 0 PTS"
+          },
+          {
+            "label": "Evolução em 4 etapas",
+            "value": "+5 POSIÇÕES"
+          }
+        ],
+        "transition_in": "whip_right",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s25_camara_contrato",
+      "chunk_index": 25,
+      "chapter": "Modelo 2: Câmara",
+      "target_start_sec": 390.88,
+      "target_end_sec": 405.64,
+      "duration_sec": 14.76,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Data",
+      "cut_keyword": "camara_salario_2028",
+      "narration_text": "Contrato na Haas pelo menos até 2028. Imprensa estima salário inicial entre US$ 1M e US$ 1,5M/ano (R$ 5,5M–8,25M).",
+      "visual_summary": "HAAS #50 ATÉ 2028 • EST. US$ 1–1,5M",
+      "template_props": {
+        "accent_color": "#E10600",
+        "ghost_word": "2028",
+        "eyebrow": "CONTRATO MULTI-ANOS • TGR HAAS #50",
+        "title": "SALÁRIO INICIAL ESTIMADO",
+        "odometer": {
+          "from": 0,
+          "value": 1.5,
+          "decimals": 1,
+          "prefix": "US$ ",
+          "suffix": "M",
+          "start_sec": 5.6,
+          "dur_sec": 1.4
+        },
+        "metric_label": "Faixa projetada: US$ 1M–1,5M/ano (≈ R$ 5,5M–8,25M)",
+        "sub_metrics": [
+          {
+            "label": "Vigência confirmada",
+            "value_text": "ATÉ 2028+",
+            "value_num": 9,
+            "max_num": 10,
+            "color": "#00A859",
+            "at_sec": 2.0
+          },
+          {
+            "label": "Valor oficial pela equipe",
+            "value_text": "NÃO DIVULGADO",
+            "value_num": 5,
+            "max_num": 10,
+            "color": "#64748B",
+            "at_sec": 11.4
+          }
+        ],
+        "source_note": "Fonte: Lance! (09/11/2026) / Wikipedia / Fórmula 1",
+        "transition_in": "whip_left",
+        "transition_out": "whip_up"
+      }
+    },
+    {
+      "scene_id": "s26_haas_vs_audi",
+      "chunk_index": 26,
+      "chapter": "Duelo 2027",
+      "target_start_sec": 405.64,
+      "target_end_sec": 442.36,
+      "duration_sec": 36.72,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Data",
+      "cut_keyword": "haas_vs_audi_2026",
+      "narration_text": "Construtores 2026: Haas P7 (32 pts) vs Audi P8 (29 pts). E Câmara encara Oliver Bearman (24 pts da Haas).",
+      "visual_summary": "HAAS P7 (32) × AUDI P8 (29)",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "32×29",
+        "eyebrow": "CONSTRUTORES & COLEGAS • F1 2026",
+        "title": "A HAAS TERMINOU À FRENTE DA AUDI",
+        "subtitle": "Pontos oficiais finais de 2026 (diferença de apenas 3 pontos)",
+        "top_badge": "BEARMAN FEZ 24 DE 32 PTS",
+        "top_badge_at_sec": 31.8,
+        "bar_max": 36,
+        "bars": [
+          {
+            "label": "Haas (Equipe)",
+            "sublabel": "Construtores • P7",
+            "value": 32,
+            "display_suffix": " pts",
+            "color": "#E10600",
+            "at_sec": 11.4,
+            "badge": "P7"
+          },
+          {
+            "label": "Audi (Equipe)",
+            "sublabel": "Construtores • P8",
+            "value": 29,
+            "display_suffix": " pts",
+            "color": "#64748B",
+            "at_sec": 16.0,
+            "badge": "P8"
+          },
+          {
+            "label": "O. Bearman",
+            "sublabel": "Haas • P13",
+            "value": 24,
+            "display_suffix": " pts",
+            "color": "#E5B84B",
+            "at_sec": 29.8
+          },
+          {
+            "label": "G. Bortoleto",
+            "sublabel": "Audi • P14",
+            "value": 15,
+            "display_suffix": " pts",
+            "color": "#00A859",
+            "at_sec": 22.0
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "whip_right"
+      }
+    },
+    {
+      "scene_id": "s27_ciclo_fechado",
+      "chunk_index": 27,
+      "chapter": "Ironia Final",
+      "target_start_sec": 442.36,
+      "target_end_sec": 468.32,
+      "duration_sec": 25.96,
+      "engine": "remotion",
+      "template_id": "donut_split",
+      "a_b_roll": "Data",
+      "cut_keyword": "ciclo_11_anos",
+      "narration_text": "Em 2016, Nasr rendeu R$ 135M e saiu com o banco. Em 2027, Bortoleto e Câmara entram por mérito contratual.",
+      "visual_summary": "2016 (1 BANCO) vs 2027 (2 FÁBRICAS)",
+      "template_props": {
+        "accent_color": "#00A859",
+        "ghost_word": "11 ANOS",
+        "eyebrow": "O NOVO MODELO BRASILEIRO",
+        "title": "CONTRATO > CHEQUE ESTATAL",
+        "center_value": 2,
+        "center_suffix": " BR",
+        "center_label": "POR MÉRITO",
+        "segments": [
+          {
+            "label": "Bortoleto • Audi",
+            "value": 50,
+            "display_value": "A14 / FÁBRICA",
+            "color": "#00A859",
+            "at_sec": 12.6
+          },
+          {
+            "label": "Câmara • Haas",
+            "value": 50,
+            "display_value": "FDA / CLIENTE",
+            "color": "#E10600",
+            "at_sec": 18.8
+          }
+        ],
+        "cards": [
+          {
+            "title": "2016 (Nasr)",
+            "value": "1 BANCO",
+            "detail": "Rendeu R$ 135M e caiu sem apoio",
+            "at_sec": 2.4
+          },
+          {
+            "title": "2027 (Dupla)",
+            "value": "2 CONTRATOS",
+            "detail": "Fábrica Audi + Academia Ferrari",
+            "at_sec": 9.8
+          }
+        ],
+        "transition_in": "whip_right",
+        "transition_out": "whip_left"
+      }
+    },
+    {
+      "scene_id": "s28_cta_duel",
+      "chunk_index": 28,
+      "chapter": "Fechamento",
+      "target_start_sec": 468.32,
+      "target_end_sec": 490.204,
+      "duration_sec": 21.884,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Kinetic",
+      "cut_keyword": "cta_bortoleto_vs_camara",
+      "narration_text": "Quem termina na frente em 2027: Bortoleto na Audi ou Câmara na Haas? Comenta só o nome.",
+      "visual_summary": "BORTOLETO vs CÂMARA — 2027",
+      "template_props": {
+        "bg_mode": "dark",
+        "cta_duel": true,
+        "accent_color": "#E5B84B",
+        "ghost_word": "2027",
+        "words": [
+          "BORTOLETO",
+          "OU",
+          "CÂMARA?"
+        ],
+        "cta_left_sub": "AUDI #5 • 3º ANO NA F1",
+        "cta_right_sub": "HAAS #50 • P7 EM 2026",
+        "cta_prompt": "COMENTA SÓ O NOME",
+        "beat_times_sec": [
+          6.4,
+          14.8
+        ],
+        "cta_at_sec": 19.6,
+        "transition_in": "whip_left",
+        "transition_out": "none"
+      }
+    }
+  ]
+}

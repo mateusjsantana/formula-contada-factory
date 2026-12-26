@@ -200,11 +200,13 @@ export const AnimatedBarRace: React.FC<{
                   style={{
                     marginTop: 6,
                     backgroundColor: barColor,
-                    color: '#0C0D10',
+                    color: ['#E5B84B', '#F59E0B', '#FBBF24', '#FACC15', '#60A5FA'].includes(barColor.toUpperCase())
+                      ? '#0C0D10'
+                      : '#FFFFFF',
                     fontFamily: monoFont,
-                    fontSize: 17,
+                    fontSize: 18,
                     fontWeight: 700,
-                    padding: '4px 12px',
+                    padding: '5px 12px',
                     borderRadius: 5,
                     textTransform: 'uppercase',
                     opacity: at(frame, startF + 18, 10, ease.expoOut),

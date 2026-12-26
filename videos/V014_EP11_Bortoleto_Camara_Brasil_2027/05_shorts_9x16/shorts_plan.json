@@ -1,0 +1,108 @@
+{
+  "episode_dir": "videos/V014_EP11_Bortoleto_Camara_Brasil_2027",
+  "voice_clean": "02_roteiro_e_audio/master_voice_clean.wav",
+  "bgm_bed": "02_roteiro_e_audio/master_bgm_bed.wav",
+  "whisper_words": "02_roteiro_e_audio/whisper_ep11_words_clean.json",
+  "shorts": [
+    {
+      "id": "ep11_short01_nasr_40m",
+      "output": "05_shorts_9x16/EP11_Short01_Nasr_40M_Banco_Brasil_9x16.mp4",
+      "hook_banner": "SALVOU US$ 40M E CAIU",
+      "cta_prompt": "INJUSTO OU NEGÓCIO? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 98.0,
+      "end_sec": 140.34,
+      "bgm_offset_sec": 18.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/interlagos_rain_hero.jpg",
+          "focus_y": 0.5
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/nasr.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/sauber_2016.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/contract_desk.jpg",
+          "focus_y": 0.5
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/manor_2016.jpg",
+          "focus_y": 0.55
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/interlagos.jpg",
+          "focus_y": 0.5
+        }
+      ]
+    },
+    {
+      "id": "ep11_short02_custo_f1",
+      "output": "05_shorts_9x16/EP11_Short02_Quanto_Custa_Chegar_F1_9x16.mp4",
+      "hook_banner": "R$ 50M PARA ENTRAR NA F1",
+      "cta_prompt": "MÉRITO OU DINHEIRO? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 148.64,
+      "end_sec": 192.2,
+      "bgm_offset_sec": 85.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/audi_haas_grid_hero.jpg",
+          "focus_y": 0.5
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/f3_car.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/f2_car.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/bortoleto_f2.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/contract_desk.jpg",
+          "focus_y": 0.5
+        }
+      ]
+    },
+    {
+      "id": "ep11_short03_camara_f2_haas",
+      "output": "05_shorts_9x16/EP11_Short03_Camara_Largou_F2_Haas_9x16.mp4",
+      "hook_banner": "LARGOU O TÍTULO DA F2",
+      "cta_prompt": "ACERTOU OU ARRISCOU? COMENTA",
+      "cta_tail_sec": 3.8,
+      "start_sec": 358.82,
+      "end_sec": 394.06,
+      "bgm_offset_sec": 170.0,
+      "slides": [
+        {
+          "path": "03_assets_e_qa/real_photos/f2_car.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/haas_car.jpg",
+          "focus_y": 0.48
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/interlagos_rain_hero.jpg",
+          "focus_y": 0.5
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/yas_marina.jpg",
+          "focus_y": 0.5
+        },
+        {
+          "path": "03_assets_e_qa/real_photos/audi_haas_grid_hero.jpg",
+          "focus_y": 0.5
+        }
+      ]
+    }
+  ]
+}
