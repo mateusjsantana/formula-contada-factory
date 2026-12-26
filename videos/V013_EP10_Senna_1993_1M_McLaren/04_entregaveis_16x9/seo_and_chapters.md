@@ -8,13 +8,13 @@
 
 ## 1. Packaging Final (`title.py` + `brand/THUMBNAIL_PLAYBOOK_F1.md`)
 
-- **Título Principal (Vencedor):** **`Por que Senna Cobrou US$ 1M por Corrida em 1993?`** *(48 chars · **`title.py 100/100`** — zero truncamento mobile/desktop)*
+- **Título Principal (Vencedor):** **`Senna: US$ 1M por Corrida e o V12 Oculto`** *(40 chars · **`title.py 100/100`** — zero truncamento mobile/desktop)*
 - **Alternativas testáveis:**
   - `A McLaren Branca de Senna Trancada por 33 Anos` *(46 chars)*
   - `Senna Testou um Lamborghini V12 na McLaren em 1993` *(50 chars)*
 - **Thumbnails A/B (`1280x720`, QA visual `PASS`, 0% duplicação com título):**
-  - **Primária (`Thumb B`):** [ep10_thumb_b_white_1280x720.jpg](ep10_thumb_b_white_1280x720.jpg) — Texto: **`V12 OCULTO`** (`title.py 100/100`, protótipo branco MP4/8B — reconstrução editorial).
-  - **Variante (`Thumb A`):** [ep10_thumb_a_vault_1280x720.jpg](ep10_thumb_a_vault_1280x720.jpg) — Texto: **`33 ANOS PRESO`** (`title.py 100/100`, contraste cofre de Woking / estreia Goodwood 2026).
+  - **Primária (`Thumb B v2` — `#44 Cutaway + Two Words`):** [ep10_thumb_b_white_1280x720.jpg](ep10_thumb_b_white_1280x720.jpg) — Texto: **`V12 PROIBIDO`** (rosto real Senna 1993 + cutaway dourado do Lamborghini V12 na MP4/8B branca).
+  - **Variante (`Thumb A v2` — `#99 Film Still` + `#38 Arrow`):** [ep10_thumb_a_vault_1280x720.jpg](ep10_thumb_a_vault_1280x720.jpg) — Texto: **`NUNCA CORREU`** (`title.py 100/100`, rosto real Senna + lona sendo puxada sobre a MP4/8B branca em Woking).
 
 ---
 
