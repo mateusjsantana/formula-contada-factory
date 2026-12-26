@@ -5,8 +5,8 @@
   "receipt_out": "04_entregaveis_16x9/youtube_publish_receipt.json",
   "long": {
     "file": "04_entregaveis_16x9/EP07_master_16x9_1080p.mp4",
-    "thumbnail": "04_entregaveis_16x9/ep07_thumb_c_santa_grid_1280x720.jpg",
-    "title": "Onde os Pilotos da F1 Passam o Fim de Ano (E o Custo)",
+    "thumbnail": "04_entregaveis_16x9/ep07_thumb_v3_1280x720.jpg",
+    "title": "Onde Pilotos da F1 Passam o Fim de Ano?",
     "publish_at_utc": "2026-12-23T00:30:00Z",
     "publish_at_brt": "Ter 22/12 21:30 BRT",
     "category_id": "17",
@@ -36,7 +36,17 @@
       "publish_at_utc": "2026-12-23T15:00:00Z",
       "publish_at_brt": "Qua 23/12 12:00 BRT",
       "category_id": "17",
-      "tags": ["formula 1", "f1", "monaco f1", "imposto monaco", "max verstappen", "charles leclerc", "lewis hamilton", "sob a viseira", "shorts"],
+      "tags": [
+        "formula 1",
+        "f1",
+        "monaco f1",
+        "imposto monaco",
+        "max verstappen",
+        "charles leclerc",
+        "lewis hamilton",
+        "sob a viseira",
+        "shorts"
+      ],
       "description": "0% de imposto de renda, 183 dias por ano e o metro quadrado mais caro do mundo. Você toparia? Comenta SIM ou NÃO 👇\n\n#Formula1 #F1 #Monaco #SobAViseira #Shorts",
       "pinned_comment": "Você toparia morar 183 dias por ano em Mônaco para zerar o imposto — ou preferiria pagar mais imposto e viver onde quiser? Comenta SIM ou NÃO 👇"
     },
@@ -47,7 +57,16 @@
       "publish_at_utc": "2026-12-23T22:00:00Z",
       "publish_at_brt": "Qua 23/12 19:00 BRT",
       "category_id": "17",
-      "tags": ["formula 1", "f1", "max verstappen jato", "falcon 8x", "iate verstappen", "luxo f1", "sob a viseira", "shorts"],
+      "tags": [
+        "formula 1",
+        "f1",
+        "max verstappen jato",
+        "falcon 8x",
+        "iate verstappen",
+        "luxo f1",
+        "sob a viseira",
+        "shorts"
+      ],
       "description": "Falcon 8X de US$ 50M ou iate de US$ 15M? Qual você compraria primeiro? Comenta aqui 👇\n\n#Formula1 #F1 #MaxVerstappen #SobAViseira #Shorts",
       "pinned_comment": "Com dinheiro de campeão de F1, qual você compraria primeiro: JATO de US$ 50M ou IATE de US$ 15M? 👇"
     },
@@ -58,7 +77,17 @@
       "publish_at_utc": "2026-12-24T15:00:00Z",
       "publish_at_brt": "Qui 24/12 12:00 BRT",
       "category_id": "17",
-      "tags": ["formula 1", "f1", "contratos f1", "lance stroll", "fernando alonso", "michael schumacher", "toto wolff", "sob a viseira", "shorts"],
+      "tags": [
+        "formula 1",
+        "f1",
+        "contratos f1",
+        "lance stroll",
+        "fernando alonso",
+        "michael schumacher",
+        "toto wolff",
+        "sob a viseira",
+        "shorts"
+      ],
       "description": "Schumacher, Alonso, Stroll e até Toto Wolff: por que equipes restringem esportes nas férias. Elas estão certas? Comenta SIM ou NÃO 👇\n\n#Formula1 #F1 #LanceStroll #SobAViseira #Shorts",
       "pinned_comment": "As equipes estão certas em proibir bicicleta, esqui e esportes radicais em contratos milionários? Comenta SIM ou NÃO 👇"
     }
