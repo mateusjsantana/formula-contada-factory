@@ -1,37 +1,66 @@
 {
   "episode_id": "V014_EP11_Bortoleto_Camara_Brasil_2027",
   "channel": "@sobaviseira",
-  "status": "awaiting_user_approval",
-  "publish_allowed": false,
+  "channel_id": "UC8VZO0fmT3mJ-h6DmShSL7A",
+  "playlist_id": "PLZbkwsVUF_38",
+  "playlist_position": 0,
+  "status": "approved_for_scheduling",
+  "publish_allowed": true,
+  "approved_by_user_at": "2026-12-26T19:53:49Z",
+  "drive_folder_id": "1Gsq2pB3kWjXUXNPNn8CXmrO6jPOZauMN",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1Gsq2pB3kWjXUXNPNn8CXmrO6jPOZauMN",
   "master": {
     "file": "04_entregaveis_16x9/EP11_master_16x9_1080p.mp4",
+    "drive_file_id": "1Ar1aSzO7ebXW70_SQBTQZPTW-fSez781",
     "title": "Bortoleto e Câmara: F1 2027",
     "title_ab": "Brasil Volta à F1 2027: A Conta Real",
     "thumb_a": "04_entregaveis_16x9/ep11_thumb_a_2_brasileiros_1280x720.jpg",
+    "thumb_a_drive_id": "1Qag8o9eBaS1kd3eg5ZgMrnTyzgEGEH0n",
     "thumb_b": "04_entregaveis_16x9/ep11_thumb_b_sem_cheque_1280x720.jpg",
+    "thumb_b_drive_id": "1nLfUf8IJfdr_iJFTrc-93rKiP41Zin_1",
     "seo_file": "04_entregaveis_16x9/seo_and_chapters.md",
+    "seo_drive_id": "1fHs0igrLktqAE1bstHM1_adZiqcb-WhO",
     "category_id": "17",
     "language": "pt-BR",
-    "privacy_status": "private"
+    "privacy_status": "private",
+    "publish_at_utc": "2027-01-03T22:00:00Z",
+    "publish_at_brt": "Dom 03/01/2027 19:00 BRT",
+    "pinned_comment": "Quem termina na frente no campeonato de 2027: Gabriel Bortoleto (Audi #5) ou Rafael Câmara (Haas #50)? Comenta só o nome."
   },
   "shorts": [
     {
       "id": "ep11_short01_nasr_40m",
       "file": "05_shorts_9x16/EP11_Short01_Nasr_40M_Banco_Brasil_9x16.mp4",
+      "drive_file_id": "1ea-dOJdunG5Ne-o-1YwAgqNcqGDzWLE6",
       "title": "Salvou US$ 40M e Caiu da F1 #shorts",
-      "privacy_status": "private"
+      "description": "Em 2016, Felipe Nasr marcou os únicos 2 pontos da Sauber no GP do Brasil e garantiu ~US$ 40M em premiação da FIA. Dias depois, o corte do Banco do Brasil encerrou sua vaga. #F1 #Formula1 #FelipeNasr #SobAViseira",
+      "privacy_status": "private",
+      "publish_at_utc": "2027-01-04T15:00:00Z",
+      "publish_at_brt": "Seg 04/01/2027 12:00 BRT",
+      "pinned_comment": "O corte do Banco do Brasil em 2016 foi injustiça ou pura decisão de negócio? Comenta."
     },
     {
       "id": "ep11_short02_custo_f1",
       "file": "05_shorts_9x16/EP11_Short02_Quanto_Custa_Chegar_F1_9x16.mp4",
+      "drive_file_id": "1Q_-EXf5qasui1xDMdscWLrX8rUQvVQ-a",
       "title": "R$ 50M Para Entrar na F1 #shorts",
-      "privacy_status": "private"
+      "description": "Segundo levantamentos da imprensa e estimativas de Toto Wolff, chegar à F1 pode custar de €4,5M a €10M antes de assinar o primeiro contrato. #F1 #Formula1 #Bortoleto #RafaelCamara #SobAViseira",
+      "privacy_status": "private",
+      "publish_at_utc": "2027-01-04T22:00:00Z",
+      "publish_at_brt": "Seg 04/01/2027 19:00 BRT",
+      "pinned_comment": "Hoje a F1 é mais mérito ou mais dinheiro? Comenta."
     },
     {
       "id": "ep11_short03_camara_f2_haas",
       "file": "05_shorts_9x16/EP11_Short03_Camara_Largou_F2_Haas_9x16.mp4",
+      "drive_file_id": "1doHYVA6LPs9VdmQnpP8Fo1dqD7A-A9wJ",
       "title": "Largou o Título da F2 Pela F1 #shorts",
-      "privacy_status": "private"
+      "description": "Pernambucano do Recife e cria da Ferrari Driver Academy, Rafael Câmara abriu mão de fechar o título da F2 2026 para garantir vaga titular na Haas até 2028. #F1 #RafaelCamara #HaasF1 #BrasilNaF1 #SobAViseira",
+      "privacy_status": "private",
+      "publish_at_utc": "2027-01-05T15:00:00Z",
+      "publish_at_brt": "Ter 05/01/2027 12:00 BRT",
+      "pinned_comment": "Câmara acertou ou arriscou demais ao largar o título da F2? Comenta."
     }
-  ]
+  ],
+  "shorts_metadata_drive_id": "10YIKTnLnqT1uJHHJnnjhu9_uEqiTpy9N"
 }
