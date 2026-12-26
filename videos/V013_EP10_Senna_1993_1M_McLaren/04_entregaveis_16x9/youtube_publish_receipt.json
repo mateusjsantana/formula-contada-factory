@@ -1,0 +1,42 @@
+{
+  "episode_id": "EP10",
+  "uploaded_at_utc": "2026-12-26T11:38:36.261671+00:00",
+  "playlist_id": "PLZbkwsVUF_38",
+  "long": {
+    "video_id": "MiwGmqC6zLI",
+    "url": "https://www.youtube.com/watch?v=MiwGmqC6zLI",
+    "title": "Senna: US$ 1M por Corrida e o V12 Oculto",
+    "publish_at_utc": "2027-01-01T00:30:00Z",
+    "publish_at_brt": "Qui 31/12 21:30 BRT",
+    "thumbnail": "04_entregaveis_16x9/ep10_thumb_b_white_1280x720.jpg"
+  },
+  "shorts": [
+    {
+      "id": "ep10_short01_contrato_1m",
+      "video_id": "OPIuSTDlNbo",
+      "url": "https://www.youtube.com/shorts/OPIuSTDlNbo",
+      "title": "Por que Senna Cobrou US$ 1M por Corrida?",
+      "publish_at_utc": "2027-01-01T15:00:00Z",
+      "publish_at_brt": "Sex 01/01 12:00 BRT",
+      "pinned_comment": "Recusar contrato anual e cobrar US$ 1M corrida a corrida (até US$ 16M em 1993) foi a jogada mais genial de negociação da F1 ou um blefe perigoso? Comenta: GENIAL ou BLEFE? 👇"
+    },
+    {
+      "id": "ep10_short02_donington_1993",
+      "video_id": "4f3rRlYD4eg",
+      "url": "https://www.youtube.com/shorts/4f3rRlYD4eg",
+      "title": "Senna em Donington 1993: 4 Ultrapassagens com -100 cv",
+      "publish_at_utc": "2027-01-01T22:00:00Z",
+      "publish_at_brt": "Sex 01/01 19:00 BRT",
+      "pinned_comment": "Largar com ~100 cv a menos, cair para 5º, passar 4 na volta 1 e ainda colocar uma volta em Prost (recorde de 7 pit stops). Donington 1993 é a maior volta da história da F1? Comenta 👇"
+    },
+    {
+      "id": "ep10_short03_mclaren_v12_secreto",
+      "video_id": "7DC8DLvjemQ",
+      "url": "https://www.youtube.com/shorts/7DC8DLvjemQ",
+      "title": "A McLaren Branca com Motor Lamborghini V12 de Senna",
+      "publish_at_utc": "2027-01-02T15:00:00Z",
+      "publish_at_brt": "Sáb 02/01 12:00 BRT",
+      "pinned_comment": "4,9 segundos mais rápido que a Larrousse com o mesmo V12 em Estoril — mas explodia com 19 voltas. Se fosse Ron Dennis, você arriscava correr com o Lamborghini V12 no Japão? Comenta 👇"
+    }
+  ]
+}
