@@ -1,0 +1,55 @@
+{
+  "description": "Batch de upgrade de Thumbnails V2.0 (Alto CTR Editorial) para episódios já publicados/agendados (EP01, EP02, EP06, EP07, EP08, EP09). EP03, EP04, EP05 e EP10 mantidos pois já performam no padrão V2.0; EP11 já atualizado em publish_manifest.json.",
+  "created_at_utc": "2026-12-28T15:16:30Z",
+  "approved_by_user": true,
+  "kept_unchanged": [
+    {"episode": "EP03", "video_id": "VXr5RRyiPlM", "reason": "Já está no padrão V2.0 (0% IMPOSTO, fundo azul vivo, jato/iate)"},
+    {"episode": "EP04", "video_id": "bpsfyIGAVbQ", "reason": "Campeã do canal (4.6k+ views, +US$ 7 BILHÕES, alta saturação)"},
+    {"episode": "EP05", "video_id": "6a6Gy6MLiCo", "reason": "Forte e aprovada pelo usuário (MALDIÇÃO, Vasseur P&B vs Horner)"},
+    {"episode": "EP10", "video_id": "MiwGmqC6zLI", "reason": "Padrão ouro (V12 PROIBIDO, Senna real + cutaway dourado)"}
+  ],
+  "items": [
+    {
+      "episode": "EP01",
+      "video_id": "BvkkoIGXLZQ",
+      "title_keep": true,
+      "thumbnail_path": "videos/V004_EP01_Brawn_GP_2009_1_Libra/04_entregaveis_16x9/ep01_thumb_v2_1280x720.jpg",
+      "thumb_text": "DIFUSOR | PROIBIDO"
+    },
+    {
+      "episode": "EP02",
+      "video_id": "uzp-n11jz0A",
+      "title_keep": true,
+      "thumbnail_path": "videos/V005_EP02_Lawrence_Stroll_Bilhoes_F1/04_entregaveis_16x9/ep02_thumb_v2_1280x720.jpg",
+      "thumb_text": "BILIONÁRIO | O IMPÉRIO"
+    },
+    {
+      "episode": "EP06",
+      "video_id": "8H_KQST4-Ek",
+      "title_keep": true,
+      "thumbnail_path": "videos/V009_EP06_Cadillac_F1_450M_Colapso_2026/04_entregaveis_16x9/ep06_thumb_v2_alto_ctr_1280x720.jpg",
+      "thumb_text": "0 PONTOS | COLAPSO"
+    },
+    {
+      "episode": "EP07",
+      "video_id": "ZsmyyxZNQLU",
+      "title_keep": true,
+      "thumbnail_path": "videos/V010_EP07_Fim_De_Ano_Pilotos_F1_2026/04_entregaveis_16x9/ep07_thumb_v4_alto_ctr_1280x720.jpg",
+      "thumb_text": "14 EM MÔNACO"
+    },
+    {
+      "episode": "EP08",
+      "video_id": "1Gpeb4CeLlY",
+      "title_keep": true,
+      "thumbnail_path": "videos/V011_EP08_Mercedes_Antonelli_Wolff_9B/04_entregaveis_16x9/ep08_thumb_v2_alto_ctr_1280x720.jpg",
+      "thumb_text": "$9,2 BI | A APOSTA"
+    },
+    {
+      "episode": "EP09",
+      "video_id": "b2fWD67V1Ic",
+      "title_keep": true,
+      "thumbnail_path": "videos/V012_EP09_Destruidores_F1_2026_30M/04_entregaveis_16x9/ep09_thumb_v2_alto_ctr_1280x720.jpg",
+      "thumb_text": "US$ 30M | EM BATIDAS"
+    }
+  ]
+}
