@@ -78,5 +78,35 @@
       "pinned_comment": "Câmara acertou ou arriscou demais ao largar o título da F2? Comenta."
     }
   ],
-  "shorts_metadata_drive_id": "10YIKTnLnqT1uJHHJnnjhu9_uEqiTpy9N"
+  "shorts_metadata_drive_id": "10YIKTnLnqT1uJHHJnnjhu9_uEqiTpy9N",
+  "episode_dir": "videos/V014_EP11_Bortoleto_Camara_Brasil_2027",
+  "receipt_out": "04_entregaveis_16x9/youtube_publish_receipt.json",
+  "long": {
+    "file": "04_entregaveis_16x9/EP11_master_16x9_1080p.mp4",
+    "thumbnail": "04_entregaveis_16x9/ep11_thumb_v2_a_diagonal_1280x720.jpg",
+    "thumbnail_ab_variant": "04_entregaveis_16x9/ep11_thumb_v2_b_split_1280x720.jpg",
+    "title": "Bortoleto e Câmara: F1 2027",
+    "description": "Pela primeira vez em 11 anos, o Brasil volta a largar na Fórmula 1 com dois titulares desde a primeira corrida: Gabriel Bortoleto na Audi (#5) e Rafael Câmara na Haas (#50).\nMas por que em 2016 Felipe Nasr salvou a Sauber por US$ 40 milhões e perdeu a vaga dias depois — e como Bortoleto e Câmara chegaram a 2027 sem depender de um cheque estatal de R$ 50 milhões por ano?\n\nNeste documentário investigativo, abrimos os números oficiais da FIA, os bastidores da base europeia (estimada entre €4,5M e €10M) e o comparativo direto entre Audi (P8, 29 pts) e Haas (P7, 32 pts) para a temporada 2027.\n\nCapítulos:\n00:00 O paradoxo de US$ 40M em 2016\n00:44 Austrália 2016 e o hiato de 7 anos\n01:14 O corte de R$ 750M que tirou Nasr\n02:20 Quanto custa chegar na F1 hoje\n03:31 Bortoleto, Alonso e a compra da Audi\n05:26 Rafael Câmara: Recife, Ferrari e Haas\n06:45 Haas P7 vs Audi P8 em 2026\n07:22 Quem termina na frente em 2027?\n\nFontes principais: formula1.com, BigDataF1, f1report.net, Grande Prêmio, Meio & Mensagem, Folha de S.Paulo, Estadão, Lance!, RacingNews365, GPFans, DriveLine e NotEnoughCylinders. Salários e custos de categorias de base são estimativas publicadas pela imprensa especializada (não divulgados oficialmente pelas equipes).\n\n#Formula1 #F12027 #GabrielBortoleto #RafaelCamara #AudiF1 #HaasF1 #Automobilismo #SobAViseira",
+    "tags": [
+      "Gabriel Bortoleto",
+      "Rafael Câmara",
+      "Bortoleto e Câmara F1 2027",
+      "dois brasileiros na F1",
+      "F1 2027",
+      "Audi F1",
+      "Haas F1",
+      "Felipe Nasr Sauber 2016",
+      "Banco do Brasil F1",
+      "quanto custa chegar na F1",
+      "Ferrari Driver Academy",
+      "A14 Management Alonso",
+      "Oliver Bearman Haas",
+      "Nico Hulkenberg Audi",
+      "Sob a Viseira"
+    ],
+    "category_id": "17",
+    "publish_at_utc": "2027-01-03T22:00:00Z",
+    "publish_at_brt": "Dom 03/01/2027 19:00 BRT",
+    "pinned_comment": "Quem termina na frente no campeonato de 2027: Gabriel Bortoleto (Audi #5) ou Rafael Câmara (Haas #50)? Comenta só o nome."
+  }
 }
