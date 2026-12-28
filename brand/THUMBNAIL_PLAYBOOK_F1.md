@@ -1,43 +1,51 @@
-# Playbook Oficial de Thumbnails — Sob a Viseira (Baseado nos 100 Formatos 2026 de @Richard_YTS)
+# Playbook Oficial de Thumbnails V2.0 — Sob a Viseira (Alto CTR Editorial)
 
-> **Regra da Fábrica:** O canal **Sob a Viseira** é um canal *faceless* (sem host na câmera) de documentário investigativo de Fórmula 1 (dinheiro, bastidores, engenharia e política). Portanto, **descartamos formatos dependentes de host/vlog/saúde/AI tools** e adotamos exclusivamente os **12 formatos de maior CTR adaptados para F1**, executados via **Nano Banana Pro (`models/gemini-3-pro-image`)**.
+> **Regra da Fábrica (Atualizado em 28/12/2026):** Evolução do playbook `@Richard_YTS` 2026 validada contra referências reais de alto CTR no feed de Fórmula 1 (`BR`). O canal **Sob a Viseira** é *faceless* documental (dinheiro, bastidores, engenharia e política), mas **abandona thumbs sombrias, cinzentas e rostos neutros "3x4"**. Toda capa deve saltar no **Dark Mode do YouTube** em `320px` (celular).
 
 ---
 
-## Os 12 Formatos Campeões por Pilar de Pauta
+## Os 5 Princípios Inegociáveis V2.0 (Anti-"RG Cinza")
+1. **Zero rosto neutro "3x4":** Sempre exigir **expressão e postura real** (confiança, sorriso de vitória, punho cerrado, choque, olhar tenso, mão no rosto). *Proibido* dois pilotos olhando reto com cara de passaporte.
+2. **Luminosidade que salta no Dark Mode:** Abandonar composições 80% preto/cinza chuva. Usar **vermelho vivo (`#E10600`), amarelo elétrico (`#FFD400`), luz solar natural de paddock ou pôr do sol saturado**.
+3. **Hierarquia clara (Quem ganha × Quem perde / Prova):** Quebrar simetria chapada `50/50`. Destacar o protagonista/vencedor maior à frente e em cor quente; deixar rival/era antiga menor, desfocado ou em tom frio atrás.
+4. **História em `0,2s` (0 a 4 palavras curtas):** Se a imagem sozinha já conta o choque (ex.: jato vs econômica, cheque `US$ 40M` rasgado `DEMITIDO` vs dois pilotos sorrindo `SEM CHEQUE`), o clique é imediato. **Zero duplicação com o título** (`title.py 100/100`).
+5. **Fotos reais como `ImagePaths` + auditoria de micro-texto:** Sempre passar fotos reais do elenco/carros para o gerador (`generate_image` / Nano Banana Pro) e **auditar visualmente** números de carro, anos em documentos e nomes nos macacões antes de aprovar.
 
-### Pilar 1 — Dinheiro, Contratos & Bilionários (Hamilton, Verstappen, Stroll, Horner)
-1. **`#11 Low to Big Number`** — Protagonista no centro; número pequeno/inicial à esquerda e número explosivo à direita (`£1 → £110M`, `£90M → US$ 3,2 BI`).
-2. **`#12 Red to Green`** — Protagonista centralizado com fundo dividido em gradiente/contraste **vermelho (crise/prejuízo/rejeição) → verde (lucro/ações/valorização)** + números antes/depois (ideal para viradas financeiras como Ferrari `+US$ 7 BI` ou Brawn GP).
-3. **`#14 The Economics Of…`** — Um ativo de luxo ou equipe de F1 (jato Falcon 8X, superiate, fábrica de Maranello, carro de F1) com **2 a 3 etiquetas cirúrgicas de custo** estilo diagrama VOX.
-4. **`#02 The Credential Arrow`** — Retrato editorial de alto contraste do bilionário/piloto + seta limpa apontando para um rótulo curto de impacto (`0% IMPOSTO`, `US$ 100M/ANO`).
+---
 
-### Pilar 2 — Engenharia Proibida, Brechas & Carros Icônicos (Brawn GP, Newey, DAS, Ferrari F2004)
-5. **`#44 The Cutaway + One Word`** *(OURO PURO PARA F1)* — Render técnico *cutaway*/raio-X do carro de F1 destacando a peça secreta (difusor duplo, assoalho, motor) + **1 única palavra bold** (`BANIDO`, `ILEGAL`, `GENIAL`).
-6. **`#38 The Understated Arrow`** — Foto real em close-up do carro + seta vermelha/amarela fina apontando o detalhe oculto + rótulo minimalista (`A BRECHA`, `2 LINHAS`).
-7. **`#43 The Spotlight Object`** — Um único objeto icônico sob luz dramática em fundo escuro absoluto (um capacete, uma nota de £1, um volante de F1, uma Ferrari F40).
+## Os 2 Moldes Principais de Teste A/B (Obrigatórios por Episódio)
 
-### Pilar 3 — Rivalidades, Demissões & Guerra Política no Paddock
-8. **`#49 The Center Headline`** — Duas faces reais em confronto (ex.: Toto Wolff vs John Elkann, Hamilton vs Leclerc, Horner vs Marko) com **2 palavras de choque** centralizadas.
-9. **`#48 The One in the Crowd`** — Grid inteiro ou fileira de pilotos/chefes em **preto e branco**, com **apenas 1 pessoa destacada em cor viva** (perfeito para *"O único piloto que..."* ou *"O maior erro do grid"*).
-10. **`#20 Cheap vs Expensive`** — Split screen direto barato vs caro (ex.: carro de £1 vs Ferrari de US$ 400M; estilo simples de Verstappen vs império de Hamilton).
-11. **`#35 Then vs Now`** — Split screen de duas eras icônicas (ex.: Schumacher 1996 vs Hamilton 2025; F1 2009 vs F1 2026).
+### Molde A — **Diagonal Carro/Prova + Protagonista(s)** *(Alta Energia Editorial)*
+- **Esquerda:** carro 3/4 iluminado em ação (pôr do sol/faíscas) ou objeto/prova técnica em destaque com seta amarela.
+- **Divisor:** **diagonal luminosa** vermelha/amarela cortando o quadro.
+- **Direita:** close expressivo (1 rosto grande ou dupla em profundidade, nunca 3x4 neutro) com macacões reais e rim light quente.
+- **Base:** **2 blocos curtos itálicos pesados** — esquerda **Amarelo `#FFD400`** (dado numérico: `R$ 50M`, `+25 CV`, `US$ 100M`) + direita **Branco `#FFFFFF`** (gancho: `SEM CHEQUE`, `BANIDO`, `FORA`).
+- *Proibido:* selo `NOTÍCIAS` ou barra de plantão jornalístico.
 
-### Pilar 4 — Geopolítica, Impostos & Escândalos Históricos
-12. **`#40 The Red Arrow Map` / `#99 One Word on a Film Still`** — Mapa editorial VOX com seta vermelha (Mônaco `0%`, Maranello, Silverstone) **OU** um frame cinematográfico ultra dramático de corrida/paddock com **1 única palavra gigante** (`TRAIÇÃO`, `PROIBIDO`, `FALÊNCIA`).
+### Molde B — **Split Contraste Visceral** *(Narrativa Instantânea `0,2s`)*
+- **Divisor:** linha branca fina vertical no centro.
+- **Lado Esquerdo vs Direito:** contraste extremo de **era, status ou dinheiro** com **alta luminosidade** (ex.: cheque rasgado `US$ 40M` `DEMITIDO` vs dupla sorrindo no paddock claro `SEM CHEQUE`; luxo de jato vs classe econômica; `#12` Sauber vs `#20` era nova).
+- **Texto:** **0 a 2 etiquetas curtas** (1 em cada metade, amarelo + branco, sem poluição de jornal).
+
+---
+
+## Formatos Complementares Validados (por Pilar)
+- **Dinheiro/Contratos:** `#11 Low to Big Number`, `#12 Red to Green`, `#14 Economics Of…`
+- **Engenharia/Proibido:** `#44 Cutaway + One Word` *(ex.: EP10 `V12 PROIBIDO`)*, `#38 Understated Arrow`, `#43 Spotlight Object`
+- **Elenco/Grid (ex.: rankings, fim de ano):** **Camadas Expressivas** (1 rosto grande à frente + 4 menores em profundidade, expressões genuínas e cor quente — *zero* fundo cinza vazio)
+- **Rivalidade/Escândalo:** **Status & Hierarquia Saturada** (vencedor sorrindo em destaque à esquerda × rival/era antiga em tom frio à direita + 1 linha curta `FIM DO` [caixa amarela] + `CHEQUE` [branco])
 
 ---
 
 ## Formatos PROIBIDOS no Sob a Viseira
-- **Selfie/Vlog/Host (`#06–#08`, `#86–#90`)**: Não usamos host na câmera.
-- **Saúde/Fitness/Lab (`#62–#71`)** e **Tech/AI Tools (`#73–#82`)**: Fora do nicho.
-- **`#98 Breaking News`**: Barra falsa de plantão jornalístico parece clickbait barato e destrói o posicionamento premium VOX/Netflix do canal.
+- **Selfie/Vlog/Host**, **Saúde/AI Tools**, **`NOTÍCIAS` / Breaking News** (quebra o posicionamento investigativo) e **Excesso de texto** (3 camadas de manchete / resumo diário).
+- **Canto inferior direito:** sempre livre de texto/rosto crítico (área do selo de duração do YouTube).
 
 ---
 
-## Regras de Execução (Nano Banana Pro + `title.py`)
-- **0% duplicação com o título:** Se o título tem o número (`US$ 100M`), a thumbnail mostra o contraste (`+US$ 7 BILHÕES`, `0% IMPOSTO`, `BANIDO`).
-- **Máximo 1 a 3 palavras** na thumbnail, legíveis em tela de celular (`320px`).
-- **Canto inferior direito sempre limpo/escuro** (zona do selo de duração do YouTube).
-- **Zero logos trocados ou poluição de patrocinadores** (auditoria visual obrigatória).
-- **A/B Testing (YouTube Studio "Testar e Comparar"):** Para cada episódio a partir do EP05, podemos gerar **2 variações de formatos diferentes da lista acima** (ex.: `#44 Cutaway + One Word` vs `#11 Low to Big Number`) para testar CTR real!
+## Checklist Obrigatório Pré-Aprovação
+- [ ] Passou em `title.py --title "..." --thumb "..."` (`100/100`, 0% duplicação com o título).
+- [ ] Expressões faciais reais/energéticas (zero 3x4 neutro).
+- [ ] Salta no Dark Mode em miniatura `320px` (não parece cinza/chuva).
+- [ ] Zero erros de IA: número do carro, ano, bandeira, nome no cinto/macacão e patrocinador principal conferidos.
+- [ ] Contact sheet `A vs B` lado a lado salvo e aprovado antes de subir ao Drive/YouTube.
