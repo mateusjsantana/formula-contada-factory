@@ -1,0 +1,310 @@
+{
+  "episode_dir": "videos/V014_EP11_Bortoleto_Camara_Brasil_2027",
+  "bgm_bed": "02_roteiro_e_audio/master_bgm_bed.wav",
+  "shorts": [
+    {
+      "id": "ep11_short01_nasr_v4",
+      "output": "05_shorts_9x16/EP11_Short01_V4_Nasr_40M_Loop_9x16.mp4",
+      "voice_wav": "05_shorts_9x16/v4_audio/s01_nasr_v4_voice.wav",
+      "whisper_words": "05_shorts_9x16/v4_audio/s01_nasr_v4_words.json",
+      "bgm_offset_sec": 18.0,
+      "loop_mode": true,
+      "hook_banner": "US$ 40M → DEMITIDO",
+      "hook_banner_sec": 2.4,
+      "caption_size": 56,
+      "max_caption_chars": 18,
+      "media": [
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_03_2021_russian_grand_prix___st.mp4",
+          "start_sec": 0.6,
+          "dur_sec": 2.6,
+          "crop": "cover",
+          "focus_x": 0.35
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s01_hook_40m.mp4",
+          "start_sec": 0.5,
+          "dur_sec": 2.9,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_04_alonsos_car_tested_in_garage.mp4",
+          "start_sec": 1.5,
+          "dur_sec": 2.6,
+          "crop": "cover",
+          "focus_x": 0.5,
+          "focus_y": 0.2
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/nasr.jpg",
+          "dur_sec": 2.2,
+          "crop": "card",
+          "focus_y": 0.45
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s07_nasr_ericsson.mp4",
+          "start_sec": 0.8,
+          "dur_sec": 4.2,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_05_jan_charouz__f1__2010_brno_w.mp4",
+          "start_sec": 0.1,
+          "dur_sec": 2.0,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s09_interlagos_40m.mp4",
+          "start_sec": 0.6,
+          "dur_sec": 4.0,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/sauber_2016.jpg",
+          "dur_sec": 2.4,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s08_bb_50m.mp4",
+          "start_sec": 0.8,
+          "dur_sec": 3.4,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s10_corte_750m.mp4",
+          "start_sec": 1.5,
+          "dur_sec": 4.0,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_04_alonsos_car_tested_in_garage.mp4",
+          "start_sec": 4.8,
+          "dur_sec": 2.4,
+          "crop": "cover",
+          "focus_x": 0.5,
+          "focus_y": 0.2
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/manor_2016.jpg",
+          "dur_sec": 2.2,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_03_2021_russian_grand_prix___st.mp4",
+          "start_sec": 4.2,
+          "dur_sec": 2.16,
+          "crop": "cover",
+          "focus_x": 0.35
+        }
+      ]
+    },
+    {
+      "id": "ep11_short02_custo_v4",
+      "output": "05_shorts_9x16/EP11_Short02_V4_Custo_10M_Loop_9x16.mp4",
+      "voice_wav": "05_shorts_9x16/v4_audio/s02_custo_v4_voice.wav",
+      "whisper_words": "05_shorts_9x16/v4_audio/s02_custo_v4_words.json",
+      "bgm_offset_sec": 92.0,
+      "loop_mode": true,
+      "hook_banner": "€10M ANTES DA F1",
+      "hook_banner_sec": 2.4,
+      "caption_size": 56,
+      "max_caption_chars": 18,
+      "media": [
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_13_kart_2023_a.mp4",
+          "start_sec": 5.8,
+          "dur_sec": 2.3,
+          "crop": "cover",
+          "focus_x": 0.35
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_10_2018_montevideo_karting_gran.mp4",
+          "start_sec": 3.8,
+          "dur_sec": 2.2,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_07_2018_montevideo_karting_gran.mp4",
+          "start_sec": 4.2,
+          "dur_sec": 2.6,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_08_2018_montevideo_karting_gran.mp4",
+          "start_sec": 6.2,
+          "dur_sec": 2.6,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s12_escada_f4_f2.mp4",
+          "start_sec": 0.8,
+          "dur_sec": 4.5,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_05_jan_charouz__f1__2010_brno_w.mp4",
+          "start_sec": 0.1,
+          "dur_sec": 2.0,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s12_escada_f4_f2.mp4",
+          "start_sec": 12.0,
+          "dur_sec": 4.8,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_03_2021_russian_grand_prix___st.mp4",
+          "start_sec": 2.0,
+          "dur_sec": 2.8,
+          "crop": "cover",
+          "focus_x": 0.35
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s13_total_escada.mp4",
+          "start_sec": 2.0,
+          "dur_sec": 5.5,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_13_kart_2023_a.mp4",
+          "start_sec": 5.6,
+          "dur_sec": 2.96,
+          "crop": "cover",
+          "focus_x": 0.35
+        }
+      ]
+    },
+    {
+      "id": "ep11_short03_camara_v4",
+      "output": "05_shorts_9x16/EP11_Short03_V4_Camara_F2_Haas_Loop_9x16.mp4",
+      "voice_wav": "05_shorts_9x16/v4_audio/s03_camara_v4_voice.wav",
+      "whisper_words": "05_shorts_9x16/v4_audio/s03_camara_v4_words.json",
+      "bgm_offset_sec": 165.0,
+      "loop_mode": true,
+      "hook_banner": "LARGOU A LIDERANÇA",
+      "hook_banner_sec": 2.4,
+      "caption_size": 56,
+      "max_caption_chars": 18,
+      "media": [
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_05_jan_charouz__f1__2010_brno_w.mp4",
+          "start_sec": 0.0,
+          "dur_sec": 2.1,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/camara_v12_framed.jpg",
+          "dur_sec": 2.6,
+          "crop": "card",
+          "focus_y": 0.48
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_07_2018_montevideo_karting_gran.mp4",
+          "start_sec": 4.2,
+          "dur_sec": 2.6,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s22_camara_base.mp4",
+          "start_sec": 1.5,
+          "dur_sec": 4.2,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_04_alonsos_car_tested_in_garage.mp4",
+          "start_sec": 2.2,
+          "dur_sec": 2.6,
+          "crop": "cover",
+          "focus_x": 0.5,
+          "focus_y": 0.2
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/haas_car.jpg",
+          "dur_sec": 2.3,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_08_2018_montevideo_karting_gran.mp4",
+          "start_sec": 6.0,
+          "dur_sec": 2.6,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/interlagos_rain_hero.jpg",
+          "dur_sec": 2.4,
+          "crop": "cover",
+          "focus_y": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s24_camara_4gps.mp4",
+          "start_sec": 1.0,
+          "dur_sec": 4.2,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s25_camara_2028.mp4",
+          "start_sec": 1.5,
+          "dur_sec": 3.7,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/anim_s26_haas_audi.mp4",
+          "start_sec": 2.0,
+          "dur_sec": 3.3,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/video_broll/wm_05_jan_charouz__f1__2010_brno_w.mp4",
+          "start_sec": 0.2,
+          "dur_sec": 2.07,
+          "crop": "cover",
+          "focus_x": 0.5
+        }
+      ]
+    }
+  ]
+}
