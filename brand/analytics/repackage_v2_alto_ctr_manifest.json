@@ -57,5 +57,25 @@
       "thumbnail_path": "videos/V013_EP10_Senna_1993_1M_McLaren/04_entregaveis_16x9/ep10_thumb_v2_alto_ctr_1280x720.jpg",
       "thumb_text": "NUNCA | CORREU"
     }
+  ],
+  "title_updates": [
+    {
+      "episode": "EP01",
+      "video_id": "BvkkoIGXLZQ",
+      "new_title": "Brawn GP: O Golpe de £1 Que Venceu a F1",
+      "title_score": 100
+    },
+    {
+      "episode": "EP02",
+      "video_id": "uzp-n11jz0A",
+      "new_title": "Por Que Stroll Pagou US$ 2 BI na F1?",
+      "title_score": 100
+    },
+    {
+      "episode": "EP11",
+      "video_id": "Dqhhvdhn_5I",
+      "new_title": "Como Bortoleto e Câmara Chegaram à F1",
+      "title_score": 100
+    }
   ]
 }
