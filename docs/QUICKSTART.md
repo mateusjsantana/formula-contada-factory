@@ -13,6 +13,7 @@
 - **Master `16:9` (V6.0 Cinetic-VOX):** 6–8 min, Remotion `VoxEpisodeEngine` + `src/cinetic/` via `scene_plan.json`, **ZERO legendas**, narração pura Gemini TTS (`Algenib`, sem vazar prompt), `-14 LUFS`, `TP <= -1.0 dBTP`, `drift <= 0.05s`, `mean_diff > 0.25` em 100% das cenas.
 - **Shorts `9:16` (V4 Híbrido em Loop):** 3 por episódio (`32–37s`), vídeos reais CC + cortes `fit` (`contain 1048px`) do Master, legendas `InterVariable ExtraBold` com sombra suave em `y=1260` (quebra sintática, zero borda/bloco preto), `hook_banner <= 2.4s`, loop `Algenib` (`hookscore >= 70`).
 - **Thumbnails (V2.0 Alto CTR):** `brand/THUMBNAIL_PLAYBOOK_F1.md` — fotos reais como referência, zero rosto neutro 3×4, alto contraste Dark Mode, 0–4 palavras, `title.py 100/100` (0% duplicação com título `<= 40c`).
+- **YouTube Download (`Deno` + `yt-dlp[default]`/`yt-dlp-ejs`):** Na VM usar apenas para `--simulate`, metadados e legendas (IP da VM toma `HTTP 403` em `googlevideo.com`). Para baixar MP4 `1080p` (`137+140`), rodar no **Colab T4 SEM `--cookies`** com `--js-runtimes deno:$HOME/.deno/bin/deno` (`--download-sections "*INI-FIM"` para trechos); se der login/403, não tentar contornar — usar arquivo autorizado do Drive; encerrar com `colab stop --all && colab usage` → `Active assignments: 0`.
 - **QA Obrigatório:** `scripts/pre_qa_gate.py` + inspeção visual via subagente em contact sheets `<= 1280px` (nunca acumular PNGs full-res no chat principal).
 
 ## 3. Google Drive — IDs Fixos (`owner-only: mateusjosesan@gmail.com`)

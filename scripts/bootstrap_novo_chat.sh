@@ -29,7 +29,26 @@ if ! "$PY_BIN" -c "import google.auth, requests" >/dev/null 2>&1; then
   echo "Instalando google-auth e requests..."
   "$PY_BIN" -m pip install -q google-auth google-auth-oauthlib google-api-python-client requests >/dev/null 2>&1
 fi
-echo "TOOLS_OK: gdrive, python3 ($PY_BIN), ffmpeg, google-auth, requests"
+
+# Deno + yt-dlp[default] (yt-dlp-ejs) para metadados/legendas na VM
+mkdir -p "$HOME/.local/bin" "$HOME/.config/yt-dlp"
+if [ ! -x "$HOME/.deno/bin/deno" ]; then
+  echo "Instalando Deno..."
+  curl -fsSL https://deno.land/install.sh | sh -s -- -y >/dev/null 2>&1
+fi
+export PATH="$HOME/.deno/bin:$HOME/.local/bin:$PATH"
+ln -sf "$HOME/.deno/bin/deno" "$HOME/.local/bin/deno"
+echo "--js-runtimes deno:$HOME/.deno/bin/deno" > "$HOME/.config/yt-dlp/config"
+
+if ! "$PY_BIN" -m pip show yt-dlp-ejs >/dev/null 2>&1; then
+  echo "Instalando yt-dlp[default] (yt-dlp-ejs)..."
+  "$PY_BIN" -m pip install -q -U "yt-dlp[default]" >/dev/null 2>&1
+fi
+
+DENO_VER="$(deno --version 2>/dev/null | head -n 1 | awk '{print $2}' || echo '?')"
+YTDLP_VER="$("$PY_BIN" -m yt_dlp --version 2>/dev/null || echo '?')"
+EJS_VER="$("$PY_BIN" -m pip show yt-dlp-ejs 2>/dev/null | awk '/^Version:/{print $2}' || echo '?')"
+echo "TOOLS_OK: gdrive, python3 ($PY_BIN), ffmpeg, google-auth, requests, deno=$DENO_VER, yt-dlp=$YTDLP_VER, yt-dlp-ejs=$EJS_VER"
 
 echo "=== [2/5] Restaurando credenciais privadas do Drive (chmod 700/600) ==="
 mkdir -p "$REPO_ROOT/secrets" "$HOME/.config/python_keyring" "$HOME/.local/share/python_keyring"
