@@ -45,13 +45,23 @@ projects/*/assets/audio/*.pcm
 templates/remotion/public/ferrari_lambo/*.wav
 templates/remotion/public/ep01_hook/*.wav
 
-# OAuth credentials & YouTube API tokens (NEVER commit!)
+# OAuth credentials, cookies, keyrings & env secrets (NEVER commit!)
 secrets/
+client_secrets.json
 *client_secret*.json
+yt_upload_token.json
+yt_analytics_token.json
 *yt_*token*.json
 token*.json
+cookies.txt
+*cookies*.txt
+*keyring*.cfg
+.env
+.env.*
+*.m4a
 
 # Local episode scratch assets (hosted in Google Drive)
 videos/*/02_roteiro_e_audio/_tts_blocks/
 videos/*/03_assets_e_qa/real_photos/
+videos/*/03_assets_e_qa/video_broll/
 templates/remotion/public/vox_ep*/
