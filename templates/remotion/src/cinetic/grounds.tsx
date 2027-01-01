@@ -1,7 +1,7 @@
 // Cinetic-VOX living grounds (adapted from Leonxlnx/cinetic, MIT).
 // Fast CPU-renderable SVG + CSS gradients (zero feGaussianBlur, zero canvas loops).
 import React from 'react';
-import { AbsoluteFill, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, useCurrentFrame } from 'remotion';
 import { ease, at } from './motion';
 
 /** Subtle drifting oversized background watermark word bleeding off edges. */
@@ -47,36 +47,8 @@ export const GhostWord: React.FC<{
   );
 };
 
-/** Subtle top chapter progress rail showing exact scene progression. */
-export const ProgressRail: React.FC<{ accentColor?: string; dark?: boolean }> = ({
-  accentColor = '#E10600',
-  dark = true,
-}) => {
-  const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
-  const p = Math.min(1, frame / Math.max(1, durationInFrames));
-  return (
-    <div
-      style={{
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        right: 0,
-        height: 4,
-        backgroundColor: dark ? 'rgba(255,255,255,0.08)' : 'rgba(20,20,19,0.08)',
-        zIndex: 50,
-      }}
-    >
-      <div
-        style={{
-          height: '100%',
-          width: `${(p * 100).toFixed(2)}%`,
-          backgroundColor: accentColor,
-        }}
-      />
-    </div>
-  );
-};
+/** Disabled per editorial rule: keep top edge completely clean without scene progress rail. */
+export const ProgressRail: React.FC<{ accentColor?: string; dark?: boolean }> = () => null;
 
 /** Dark F1 carbon telemetry stage with scrolling 3D perspective floor grid & spotlight. */
 export const TelemetryGrid: React.FC<{

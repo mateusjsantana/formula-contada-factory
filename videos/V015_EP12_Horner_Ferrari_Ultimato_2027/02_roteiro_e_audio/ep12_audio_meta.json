@@ -1,0 +1,23 @@
+{
+  "voice": "Algenib",
+  "models": [
+    "block_01:cached(105.12s)",
+    "block_02:cached(79.33s)",
+    "block_03:cached(119.77s)",
+    "block_04:gemini-3.8-flash-tts(109.01s)"
+  ],
+  "voice_dur_sec": 413.23,
+  "act_cuts_sec": [
+    105.125,
+    184.455,
+    304.221
+  ],
+  "loudnorm": {
+    "input_i": "-14.05",
+    "input_tp": "-1.48",
+    "input_lra": "2.90"
+  },
+  "voice_clean": "videos/V015_EP12_Horner_Ferrari_Ultimato_2027/02_roteiro_e_audio/ep12_voice_clean.wav",
+  "bgm_bed": "videos/V015_EP12_Horner_Ferrari_Ultimato_2027/02_roteiro_e_audio/ep12_bgm_bed.wav",
+  "master_mix": "videos/V015_EP12_Horner_Ferrari_Ultimato_2027/02_roteiro_e_audio/ep12_master_mix.wav"
+}

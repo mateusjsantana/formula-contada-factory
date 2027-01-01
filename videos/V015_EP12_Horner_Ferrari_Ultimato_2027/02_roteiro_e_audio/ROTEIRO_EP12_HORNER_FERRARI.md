@@ -1,0 +1,46 @@
+# ROTEIRO — EP12: Horner na Ferrari: O Ultimato de 2027
+
+- **Status:** **APROVADO (01/01/2027)**
+- **Duração estimada:** `7m28s` (`448s`) @ 150 WPM (`7m14s–7m44s` entre 145–155 WPM) · `1.121` palavras · `95` frases (`11,8` palavras/frase) · `0` clichês banidos · `0` lixo TTS
+- **Engine visual alvo:** `VoxEpisodeEngine` V6.0 (Cinetic-VOX, **zero legendas** no Master `16:9`)
+- **Texto TTS puro:** `02_roteiro_e_audio/ep12_script_tts.txt` (voz `Algenib`)
+
+---
+
+## ATO 1 — Gancho & A Virada (`0:00 – 0:54`)
+- **Beat 1 (`titlestack`)** — `"-37%"` / `"ULTIMATO"` / `"2027"` + Horner vs Vigna.
+  > A Ferrari pode oferecer a Christian Horner o cargo de chefe de equipe, pagando até trinta e sete por cento menos do que a Red Bull, e perder o seu próprio CEO. Porque quem teria ameaçado ir embora não foi o inglês. Foi Benedetto Vigna.
+- **Beat 2 (`printcutaway`)** — 14 dez saída Vasseur → manchete italiana descartando Horner → 28 dez BBC Sport confirmando conversas.
+  > Volte apenas duas semanas. Em quatorze de dezembro de 2026, Frédéric Vasseur deixou a Ferrari. A imprensa italiana garantiu que Horner estava descartado. Doze dias depois, a BBC Sport confirmou o oposto: Maranello abriu negociações diretas com o ex-chefe da Red Bull.
+- **Beat 3 (`bigwords`)** — `"O SALÁRIO NUNCA FOI O BLOQUEIO"`.
+  > No papel, a oferta parece pequena perto do currículo dele. Mas o detalhe que quase ninguém percebeu fica longe do holerite: o salário nunca foi o verdadeiro bloqueio.
+
+## ATO 2 — O Contrato: Dinheiro, Prazo e o Paradoxo de Maranello (`0:54 – 2:58`)
+- **Beat 4 (`card_financeiro`)** — Companies House 2025: `£66.988.000` *loss of office* + `Edgcote House` `£52M`.
+  > Primeiro, olhe para os registros da Red Bull Technology na Companies House, no Reino Unido. O balanço de 2025 registra quase sessenta e sete milhões de libras por perda de cargo. Foram sessenta e seis milhões, novecentas e oitenta e oito mil libras na saída. Isso depois de vinte anos e quatorze títulos mundiais: oito de pilotos e seis de construtores. Em dezembro de 2026, Horner ainda comprou Edgcote House, na Inglaterra, por cinquenta e dois milhões de libras. Ele não precisa voltar ao padóque pelo dinheiro.
+- **Beat 5 (`bar_compare`)** — Salário fixo: Red Bull `~£8M` (`~US$ 10M`) vs Ferrari `£5M–£6,7M` (`~US$ 6,4M–8,5M`), odômetro `-37,5%`.
+  > Agora faça as contas da proposta apurada por Andrew Benson, na BBC Sport. Na Red Bull, Horner recebia cerca de oito milhões de libras por ano. Isso equivale a aproximadamente dez milhões de dólares. A Ferrari ofereceria entre cinco milhões e seis milhões e setecentas mil libras anuais. Em dólares, algo entre seis vírgula quatro e oito vírgula cinco milhões. No piso da mesa, o corte chega a três milhões de libras por temporada. Uma queda de trinta e sete vírgula cinco por cento no fixo. Para compensar, entraria um bônus pesado se ele quebrar o jejum de títulos.
+- **Beat 6 (`timeline` + `card_financeiro`)** — `2` anos iniciais → extensão até `5` anos | Ferrari 2025: `€7,146 bi` receita, `€1,597 bi` lucro, `5.718` func., `19` anos sem Pilotos.
+  > O segundo atrito está no prazo. Segundo a BBC, a Ferrari prefere um contrato inicial curto, de dois anos. A extensão chegaria a cinco temporadas, conforme os resultados. Maranello quer proteção antes de prometer uma dinastia. Para Horner, dois anos em uma reestruturação inteira parecem uma armadilha. A Ferrari faturou sete vírgula um bilhões de euros em 2025. Teve quase um bilhão e seiscentos milhões de lucro líquido e cinco mil setecentos e dezoito funcionários. Mesmo assim, abre 2027 completando dezenove anos sem título de pilotos. O último foi em 2007, e o de construtores em 2008.
+
+## ATO 3 — Guerra Política: Vigna vs. Elkann (`2:58 – 4:52`)
+- **Beat 7 (`printcutaway`)** — Organograma: `Chefe F1 → Vigna → Elkann` com seta vermelha pulando o CEO.
+  > É aí que explode a guerra política na Itália. No organograma atual, o chefe da equipe responde ao CEO Benedetto Vigna. Só acima dele está o presidente John Elkann. Horner não quer esse filtro corporativo. Segundo a BBC, ele exige autonomia esportiva e linha direta com Elkann.
+- **Beat 8 (`donut_split`)** — Poder de voto: `Exor 36,48%` + `Piero Ferrari 15,51%` = `51,99%` vs Mercado `48,01%`.
+  > Olhe para quem manda no voto. Nos registros públicos da Ferrari, a holding Exor, de John Elkann, controla trinta e seis vírgula quarenta e oito por cento dos votos. O vice-presidente Piero Ferrari, filho do fundador, detém quinze vírgula cinquenta e um por cento. Juntos, somam cinquenta e um vírgula noventa e nove por cento: maioria absoluta. E os dois apoiam Horner como o único nome livre com pedigree campeão.
+- **Beat 9 (`topimages` + `photo_sequence`)** — Spotlight Vigna + matéria 31 dez Zapelloni + candidatos Coletta / Rivola / D'Ambrosio.
+  > Do outro lado está Benedetto Vigna, CEO desde 2021 e chefe interino desde quatorze de dezembro. Em público, ele mandou dois recados curtos. Disse que John e ele decidem juntos. E pediu humildade confiante para o próximo comandante. Nos bastidores, o clima virou ruptura. Em trinta e um de dezembro, o jornalista Umberto Zapelloni, ex-diretor da Gazzetta dello Sport, reportou o ultimato. Vigna teria avisado que pode sair se Horner assumir pulando o CEO. Não há confirmação oficial da Ferrari, mas o impasse é claro. Enquanto isso, as alternativas encolheram. Antonello Coletta, líder em Le Mans, recusou a vaga mais de uma vez. Massimo Rivola, chefe da Aprilia na MotoGP, perdeu força. Resta Jérôme D'Ambrosio, vice de Vasseur e ex-Mercedes, preferido de Vigna.
+- **Beat 10 (`bar_compare`)** — Era Jean Todt (`98` vitórias / `13` títulos) vs 5 chefes pós-2008 (`49` vitórias / `1` Construtores).
+  > E aqui entra a ironia histórica de Maranello. Entre 1993 e 2007, Jean Todt conquistou noventa e oito vitórias e treze títulos somados. Ele venceu porque teve blindagem total de cima. Desde 2008, passaram Domenicali, Mattiacci, Arrivabene, Binotto e Vasseur. Juntos, somaram quarenta e nove vitórias e apenas um título de construtores. Toda vez que o poder se dividiu, a pista pagou a conta.
+
+## ATO 4 — Hamilton vs. Leclerc, o Relógio de 2027 & CTA (`4:52 – 7:28`)
+- **Beat 11 (`growth_curve`)** — Virada Hamilton vs Leclerc 2025 → 2026: `156→283` vs `242→262` (`+107 pts`).
+  > Se Horner vencer essa queda de braço, herdará um conflito pronto dentro da garagem: Lewis Hamilton contra Charles Leclerc. Veja os números oficiais da Fórmula 1. Em 2025, Hamilton somou cento e cinquenta e seis pontos e nenhum pódio em Grandes Prêmios. Terminou oitenta e seis pontos atrás de Leclerc, que fez duzentos e quarenta e dois. Em 2026, o britânico virou o jogo em cento e sete pontos. Hamilton fechou em quinto, com duzentos e oitenta e três pontos e sete pódios. Venceu sua primeira corrida em vermelho, em Barcelona, e fez a pole no México. Leclerc caiu para sexto, com duzentos e sessenta e dois pontos, seis pódios e nenhuma pole.
+- **Beat 12 (`bar_compare` divergente `+/-`)** — Qualy `10–13` (`0,0045s`), Corrida `13–10`, Pontos `51,9%` vs `48,1%` (`545` vs `736` Mercedes), Chefes `4º` vs `8º`.
+  > Ainda assim, o duelo é microscópico. Em 2026, Leclerc venceu as classificações por treze a dez. Segundo o Grande Prêmio, sua vantagem média foi de apenas quatro milésimos e meio. Nas corridas, Hamilton devolveu o treze a dez. Fez cinquenta e um vírgula nove por cento dos quinhentos e quarenta e cinco pontos da Ferrari. A equipe foi vice de construtores, atrás dos setecentos e trinta e seis da Mercedes. No ranking dos chefes divulgado em vinte e nove de dezembro, sem votos de Ferrari e Cadillac, o contraste ficou maior. Hamilton subiu para quarto. Leclerc caiu para oitavo.
+- **Beat 13 (`photo_sequence`)** — Catar vs Abu Dhabi (`6º/7º`) → precedentes Multi 21 (`2013`) & Baku (`2018`).
+  > Sem regras claras, o fim de 2026 virou confusão pública. Após atritos em Monza, México e Las Vegas, veio o Catar. Lá, a equipe mandou manter posições: Hamilton em sexto, Leclerc em sétimo. Sete dias depois, em Abu Dhabi, liberou a briga. O resultado foi exatamente igual. Por isso, segundo a imprensa italiana, o estafe de Hamilton vê Horner com bons olhos. Ele não promete favoritismo, mas impõe hierarquia antes da largada. O risco já é conhecido no currículo do britânico. Do Multi 21 entre Vettel e Webber, na Malásia em 2013, ao choque de Ricciardo e Verstappen em Baku, em 2018.
+- **Beat 14 (`timeline`)** — `6 jan` Maranello → `7 jan` Hamilton 42 anos → `17 fev` SF-27 → `14 mar` Bahrein.
+  > Enquanto isso, o relógio aperta. Maranello reabre em seis de janeiro de 2027. No dia sete, Hamilton completa quarenta e dois anos. Em dezessete de fevereiro, a Ferrari apresenta o novo carro, na véspera do evento oficial da categoria em Milão. E em quatorze de março, as luzes apagam no Bahrein.
+- **Beat 15 (`bigwords` + `cta_duel`)** — `"HORNER + ELKANN"` vs `"VIGNA + D'AMBROSIO"`.
+  > No fim, Christian Horner na Ferrari nunca foi sobre três milhões de libras a menos. É sobre quem aceita perder poder para encerrar uma seca de dezenove anos. Agora eu pergunto: você daria a chave de Maranello a Christian Horner acima de Benedetto Vigna, ou apostaria na continuidade com Jérôme D'Ambrosio? Comenta aqui embaixo.

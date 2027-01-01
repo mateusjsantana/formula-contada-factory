@@ -1,0 +1,372 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.3,
+    "word": "Veja"
+  },
+  {
+    "start": 0.3,
+    "end": 0.4,
+    "word": "os"
+  },
+  {
+    "start": 0.4,
+    "end": 0.6,
+    "word": "números"
+  },
+  {
+    "start": 0.6,
+    "end": 1.26,
+    "word": "oficiais"
+  },
+  {
+    "start": 1.26,
+    "end": 1.36,
+    "word": "da"
+  },
+  {
+    "start": 1.36,
+    "end": 1.76,
+    "word": "Fórmula"
+  },
+  {
+    "start": 1.76,
+    "end": 1.92,
+    "word": "1."
+  },
+  {
+    "start": 2.34,
+    "end": 2.7,
+    "word": "Em"
+  },
+  {
+    "start": 2.7,
+    "end": 3.14,
+    "word": "2025,"
+  },
+  {
+    "start": 3.82,
+    "end": 4.04,
+    "word": "Hamilton"
+  },
+  {
+    "start": 4.04,
+    "end": 4.58,
+    "word": "somou"
+  },
+  {
+    "start": 4.58,
+    "end": 5.46,
+    "word": "156"
+  },
+  {
+    "start": 5.46,
+    "end": 5.78,
+    "word": "pontos"
+  },
+  {
+    "start": 5.78,
+    "end": 6.28,
+    "word": "e"
+  },
+  {
+    "start": 6.28,
+    "end": 6.5,
+    "word": "nenhum"
+  },
+  {
+    "start": 6.5,
+    "end": 6.98,
+    "word": "pódio"
+  },
+  {
+    "start": 6.98,
+    "end": 7.16,
+    "word": "em"
+  },
+  {
+    "start": 7.16,
+    "end": 7.42,
+    "word": "grandes"
+  },
+  {
+    "start": 7.42,
+    "end": 7.86,
+    "word": "prêmios."
+  },
+  {
+    "start": 8.22,
+    "end": 8.62,
+    "word": "Terminou"
+  },
+  {
+    "start": 8.62,
+    "end": 9.16,
+    "word": "86"
+  },
+  {
+    "start": 9.16,
+    "end": 9.68,
+    "word": "pontos"
+  },
+  {
+    "start": 9.68,
+    "end": 10.06,
+    "word": "atrás"
+  },
+  {
+    "start": 10.06,
+    "end": 10.26,
+    "word": "de"
+  },
+  {
+    "start": 10.26,
+    "end": 10.52,
+    "word": "Leclerc,"
+  },
+  {
+    "start": 10.8,
+    "end": 10.94,
+    "word": "que"
+  },
+  {
+    "start": 10.94,
+    "end": 11.14,
+    "word": "fez"
+  },
+  {
+    "start": 11.14,
+    "end": 12.02,
+    "word": "242."
+  },
+  {
+    "start": 12.68,
+    "end": 13.08,
+    "word": "Em"
+  },
+  {
+    "start": 13.08,
+    "end": 13.7,
+    "word": "2026,"
+  },
+  {
+    "start": 14.16,
+    "end": 14.22,
+    "word": "o"
+  },
+  {
+    "start": 14.22,
+    "end": 14.56,
+    "word": "britânico"
+  },
+  {
+    "start": 14.56,
+    "end": 14.92,
+    "word": "virou"
+  },
+  {
+    "start": 14.92,
+    "end": 15.08,
+    "word": "o"
+  },
+  {
+    "start": 15.08,
+    "end": 15.28,
+    "word": "jogo"
+  },
+  {
+    "start": 15.28,
+    "end": 15.56,
+    "word": "em"
+  },
+  {
+    "start": 15.56,
+    "end": 16.14,
+    "word": "107"
+  },
+  {
+    "start": 16.14,
+    "end": 16.5,
+    "word": "pontos."
+  },
+  {
+    "start": 17.04,
+    "end": 17.34,
+    "word": "Hamilton"
+  },
+  {
+    "start": 17.34,
+    "end": 17.78,
+    "word": "fechou"
+  },
+  {
+    "start": 17.78,
+    "end": 17.92,
+    "word": "em"
+  },
+  {
+    "start": 17.92,
+    "end": 18.36,
+    "word": "5º"
+  },
+  {
+    "start": 18.36,
+    "end": 18.54,
+    "word": "com"
+  },
+  {
+    "start": 18.54,
+    "end": 19.52,
+    "word": "283"
+  },
+  {
+    "start": 19.52,
+    "end": 19.8,
+    "word": "pontos"
+  },
+  {
+    "start": 19.8,
+    "end": 20.12,
+    "word": "e"
+  },
+  {
+    "start": 20.12,
+    "end": 20.4,
+    "word": "7"
+  },
+  {
+    "start": 20.4,
+    "end": 20.8,
+    "word": "pódios."
+  },
+  {
+    "start": 21.36,
+    "end": 21.62,
+    "word": "Venceu"
+  },
+  {
+    "start": 21.62,
+    "end": 21.74,
+    "word": "sua"
+  },
+  {
+    "start": 21.74,
+    "end": 22.06,
+    "word": "primeira"
+  },
+  {
+    "start": 22.06,
+    "end": 22.48,
+    "word": "corrida"
+  },
+  {
+    "start": 22.48,
+    "end": 22.6,
+    "word": "em"
+  },
+  {
+    "start": 22.6,
+    "end": 22.98,
+    "word": "vermelho"
+  },
+  {
+    "start": 22.98,
+    "end": 23.16,
+    "word": "em"
+  },
+  {
+    "start": 23.16,
+    "end": 23.56,
+    "word": "Barcelona"
+  },
+  {
+    "start": 23.56,
+    "end": 23.98,
+    "word": "e"
+  },
+  {
+    "start": 23.98,
+    "end": 24.12,
+    "word": "fez"
+  },
+  {
+    "start": 24.12,
+    "end": 24.28,
+    "word": "a"
+  },
+  {
+    "start": 24.28,
+    "end": 24.46,
+    "word": "pole"
+  },
+  {
+    "start": 24.46,
+    "end": 24.64,
+    "word": "no"
+  },
+  {
+    "start": 24.64,
+    "end": 24.92,
+    "word": "México."
+  },
+  {
+    "start": 25.5,
+    "end": 25.96,
+    "word": "Leclerc"
+  },
+  {
+    "start": 25.96,
+    "end": 26.32,
+    "word": "caiu"
+  },
+  {
+    "start": 26.32,
+    "end": 26.48,
+    "word": "para"
+  },
+  {
+    "start": 26.48,
+    "end": 26.9,
+    "word": "sexto,"
+  },
+  {
+    "start": 27.04,
+    "end": 27.24,
+    "word": "com"
+  },
+  {
+    "start": 27.24,
+    "end": 28.28,
+    "word": "262"
+  },
+  {
+    "start": 28.28,
+    "end": 28.64,
+    "word": "pontos,"
+  },
+  {
+    "start": 29.08,
+    "end": 29.24,
+    "word": "6"
+  },
+  {
+    "start": 29.24,
+    "end": 29.68,
+    "word": "pódios"
+  },
+  {
+    "start": 29.68,
+    "end": 30.08,
+    "word": "e"
+  },
+  {
+    "start": 30.08,
+    "end": 30.28,
+    "word": "nenhuma"
+  },
+  {
+    "start": 30.28,
+    "end": 30.62,
+    "word": "pole."
+  }
+]

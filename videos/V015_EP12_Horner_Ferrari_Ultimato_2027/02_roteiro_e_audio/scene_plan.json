@@ -1,0 +1,1750 @@
+{
+  "episode_id": "EP12",
+  "title": "Horner na Ferrari: O Ultimato de 2027",
+  "language": "pt-BR",
+  "dub_ready_languages": [
+    "pt-BR",
+    "en-US"
+  ],
+  "fps": 30,
+  "resolution": "1920x1080",
+  "target_duration_sec": 413.23,
+  "scenes": [
+    {
+      "scene_id": "s01a_ferrari_daylight",
+      "chunk_index": 1,
+      "chapter": "hero_plate",
+      "target_start_sec": 0.0,
+      "target_end_sec": 5.0,
+      "duration_sec": 5.0,
+      "engine": "remotion",
+      "template_id": "hero_plate",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s01a_ferrari_daylight",
+      "narration_text": "EP12 s01a_ferrari_daylight (0.00s-5.00s)",
+      "visual_summary": "FERRARI 2027",
+      "template_props": {
+        "hero_layout": "headline_bottom",
+        "bg_image": "vox_ep12/sf25_ham_japan.jpg",
+        "title": "FERRARI",
+        "subtitle": "2027",
+        "accent_color": "#B91C1C",
+        "transition_in": "none",
+        "transition_out": "whip_left",
+        "source_note": "Foto: Wikimedia CC • Ferrari SF-25 (2025)"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "sf25_ham_japan",
+          "license": "CC BY-SA Wikimedia",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s01b_horner_paper_cut",
+      "chunk_index": 2,
+      "chapter": "hero_plate",
+      "target_start_sec": 5.0,
+      "target_end_sec": 10.0,
+      "duration_sec": 5.0,
+      "engine": "remotion",
+      "template_id": "hero_plate",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s01b_horner_paper_cut",
+      "narration_text": "EP12 s01b_horner_paper_cut (5.00s-10.00s)",
+      "visual_summary": "-37% £8M → £5M",
+      "template_props": {
+        "hero_layout": "paper_stat_right",
+        "bg_image": "vox_ep12/hook_p2_horner_plate.jpg",
+        "hero_stat_value": 37,
+        "hero_stat_prefix": "-",
+        "hero_stat_suffix": "%",
+        "hero_box_text": "£8M → £5M",
+        "accent_color": "#B91C1C",
+        "transition_in": "whip_right",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "hook_p2_horner_plate",
+          "license": "CC BY-SA Derived Editorial",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s01c_vigna_reveal",
+      "chunk_index": 3,
+      "chapter": "hero_plate",
+      "target_start_sec": 10.0,
+      "target_end_sec": 15.9,
+      "duration_sec": 5.9,
+      "engine": "remotion",
+      "template_id": "hero_plate",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s01c_vigna_reveal",
+      "narration_text": "EP12 s01c_vigna_reveal (10.00s-15.90s)",
+      "visual_summary": "BENEDETTO VIGNA CEO SAI?",
+      "template_props": {
+        "hero_layout": "portrait_badge_bottom",
+        "bg_image": "vox_ep12/hook_p3_vigna_plate.jpg",
+        "title": "BENEDETTO",
+        "subtitle": "VIGNA",
+        "hero_badge": "CEO SAI?",
+        "hero_badge_at_sec": 1.15,
+        "accent_color": "#FACC15",
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "hook_p3_vigna_plate",
+          "license": "CC BY-SA Derived Editorial",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s02_turn_topimages",
+      "chunk_index": 4,
+      "chapter": "topimages",
+      "target_start_sec": 15.9,
+      "target_end_sec": 30.6,
+      "duration_sec": 14.7,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s02_turn_topimages",
+      "narration_text": "EP12 s02_turn_topimages (15.90s-30.60s)",
+      "visual_summary": "12 DIAS QUE VIRARAM A F1",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "title": "12 DIAS QUE VIRARAM A F1",
+        "subtitle": "De descartado na Itália a negociado pela cúpula",
+        "beat_times_sec": [
+          0.3,
+          4.6,
+          8.0
+        ],
+        "images": [
+          {
+            "src": "vox_ep12/vasseur.jpg",
+            "label": "14 DEZ • SAÍDA VASSEUR",
+            "credit": "Wikimedia CC",
+            "focusY": 0.12,
+            "at_sec": 0.3
+          },
+          {
+            "src": "vox_ep12/horner.jpg",
+            "label": "DESCARTADO NA ITÁLIA",
+            "credit": "Wikimedia CC",
+            "focusY": 0.1,
+            "at_sec": 4.6
+          },
+          {
+            "src": "vox_ep12/elkann.jpg",
+            "label": "28 DEZ • BBC CONFIRMA",
+            "credit": "Wikimedia CC",
+            "focusY": 0.12,
+            "at_sec": 8.0
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s02_turn_topimages",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s03_bigwords_turn",
+      "chunk_index": 5,
+      "chapter": "bigwords",
+      "target_start_sec": 30.6,
+      "target_end_sec": 41.2,
+      "duration_sec": 10.6,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s03_bigwords_turn",
+      "narration_text": "EP12 cena 03 sincronizada ao Whisper (30.60s-41.20s)",
+      "visual_summary": "OFERTA PEQUENA",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "PODER",
+        "words": [
+          "OFERTA PEQUENA",
+          "LONGE DO HOLERITE",
+          "SALÁRIO NÃO TRAVA"
+        ],
+        "beat_times_sec": [
+          0.4,
+          4.3,
+          8.0
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 360,
+            "y": 736,
+            "tx": 1560,
+            "ty": 736,
+            "color": "#E10600",
+            "at_sec": 8.4,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_right",
+        "bg_video": "vox_ep12/vid_f1_sochi_start.mp4",
+        "bg_video_start_sec": 0.5,
+        "bg_video_scrim": 0.72,
+        "bg_video_credit": "Vídeo: Wikimedia CC"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s03_bigwords_turn",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s04_companies_house",
+      "chunk_index": 6,
+      "chapter": "card_financeiro",
+      "target_start_sec": 41.2,
+      "target_end_sec": 62.1,
+      "duration_sec": 20.9,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s04_companies_house",
+      "narration_text": "EP12 cena 04 sincronizada ao Whisper (41.20s-62.10s)",
+      "visual_summary": "A RESCISÃO NA RED BULL",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "£67M",
+        "eyebrow": "COMPANIES HOUSE UK • BALANÇO 2025",
+        "title": "A RESCISÃO NA RED BULL",
+        "odometer": {
+          "from": 0,
+          "value": 66.988,
+          "decimals": 3,
+          "prefix": "£ ",
+          "suffix": "M",
+          "start_sec": 5.6,
+          "dur_sec": 1.8
+        },
+        "metric_label": "Indenização por perda de cargo (2025)",
+        "sub_metrics": [
+          {
+            "label": "Anos no comando (2005–2025)",
+            "value_text": "20 ANOS",
+            "value_num": 20,
+            "max_num": 20,
+            "color": "#E5B84B",
+            "at_sec": 14.8
+          },
+          {
+            "label": "Títulos de Pilotos",
+            "value_text": "8 TÍTULOS",
+            "value_num": 8,
+            "max_num": 14,
+            "color": "#E10600",
+            "at_sec": 16.5
+          },
+          {
+            "label": "Títulos de Construtores",
+            "value_text": "6 TÍTULOS",
+            "value_num": 6,
+            "max_num": 14,
+            "color": "#64748B",
+            "at_sec": 18.2
+          }
+        ],
+        "source_note": "Fonte: Red Bull Technology Ltd. — Companies House (2025)",
+        "transition_in": "whip_right",
+        "transition_out": "zoom_punch",
+        "bg_video": "vox_ep12/vid_rb_pitstop.mp4",
+        "bg_video_start_sec": 12.0,
+        "bg_video_scrim": 0.58,
+        "bg_video_credit": "Vídeo: Wikimedia CC • Red Bull"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s04_companies_house",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s05_edgcote_cutaway",
+      "chunk_index": 7,
+      "chapter": "printcutaway",
+      "target_start_sec": 62.1,
+      "target_end_sec": 71.7,
+      "duration_sec": 9.6,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s05_edgcote_cutaway",
+      "narration_text": "EP12 cena 05 sincronizada ao Whisper (62.10s-71.70s)",
+      "visual_summary": "EDGCOTE HOUSE",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "£52M",
+        "eyebrow": "DEZEMBRO 2026 • INGLATERRA",
+        "title": "EDGCOTE HOUSE",
+        "metric_value": "£ 52M",
+        "metric_label": "PROPRIEDADE HISTÓRICA ADQUIRIDA",
+        "marker_phrase": "NÃO VOLTA PELO DINHEIRO",
+        "secondary_badge": "ZERO APERTO FINANCEIRO",
+        "secondary_badge_at_sec": 6.8,
+        "images": [
+          {
+            "src": "vox_ep12/edgcote_house.jpg",
+            "label": "Edgcote House, Northamptonshire",
+            "credit": "Geograph / CC BY-SA",
+            "focusY": 0.45
+          }
+        ],
+        "source_note": "Imprensa britânica (dez/2026)",
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s05_edgcote_cutaway",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s06a_salary_bars",
+      "chunk_index": 8,
+      "chapter": "bar_compare",
+      "target_start_sec": 71.7,
+      "target_end_sec": 93.4,
+      "duration_sec": 21.7,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s06a_salary_bars",
+      "narration_text": "EP12 s06a_salary_bars (71.70s-93.40s)",
+      "visual_summary": "O CORTE NO SALÁRIO FIXO",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "BBC",
+        "eyebrow": "BBC SPORT • ANDREW BENSON (28/12/2026)",
+        "title": "O CORTE NO SALÁRIO FIXO",
+        "subtitle": "Salário anual estimado antes de bônus por título",
+        "top_badge": "£5M–£6,7M (~US$ 6,4–8,5M)",
+        "top_badge_at_sec": 17.3,
+        "bar_max": 10.0,
+        "bars": [
+          {
+            "label": "Red Bull",
+            "sublabel": "~US$ 10M/ano",
+            "value": 8.0,
+            "display_prefix": "£ ",
+            "display_suffix": "M",
+            "decimals": 1,
+            "color": "#475569",
+            "avatar_src": "vox_ep12/horner.jpg",
+            "at_sec": 5.0
+          },
+          {
+            "label": "Teto Ferrari",
+            "sublabel": "~US$ 8,5M/ano",
+            "value": 6.7,
+            "display_prefix": "£ ",
+            "display_suffix": "M",
+            "decimals": 1,
+            "color": "#E5B84B",
+            "avatar_src": "vox_ep12/ferrari_car.jpg",
+            "at_sec": 11.6
+          },
+          {
+            "label": "Piso Ferrari",
+            "sublabel": "~US$ 6,4M/ano",
+            "value": 5.0,
+            "display_prefix": "£ ",
+            "display_suffix": "M",
+            "decimals": 1,
+            "color": "#EF4444",
+            "highlight": true,
+            "avatar_src": "vox_ep12/maranello.jpg",
+            "at_sec": 13.5
+          }
+        ],
+        "source_note": "Fonte: apuração BBC Sport (não confirmado pela Ferrari)",
+        "transition_in": "whip_up",
+        "transition_out": "shutter_wipe",
+        "bg_video": "vox_ep12/vid_rb_pitstop.mp4",
+        "bg_video_start_sec": 1.0,
+        "bg_video_scrim": 0.82,
+        "bg_video_credit": "Vídeo: Wikimedia CC • Red Bull"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s06a_salary_bars",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s06b_paycut_bigwords",
+      "chunk_index": 9,
+      "chapter": "bigwords",
+      "target_start_sec": 93.4,
+      "target_end_sec": 104.9,
+      "duration_sec": 11.5,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s06b_paycut_bigwords",
+      "narration_text": "EP12 s06b_paycut_bigwords (93.40s-104.90s)",
+      "visual_summary": "-£3M POR TEMPORADA",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "ghost_word": "-37,5%",
+        "words": [
+          "-£3M POR TEMPORADA",
+          "-37,5% NO FIXO",
+          "BÔNUS DE TÍTULO"
+        ],
+        "beat_times_sec": [
+          0.3,
+          4.3,
+          7.3
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 360,
+            "y": 736,
+            "tx": 1560,
+            "ty": 736,
+            "color": "#E10600",
+            "at_sec": 7.8,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_left",
+        "bg_video": "vox_ep12/vid_f1_turkey_1.mp4",
+        "bg_video_start_sec": 5.0,
+        "bg_video_scrim": 0.48,
+        "bg_video_credit": "Vídeo: Wikimedia CC"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s06b_paycut_bigwords",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s07_contract_timeline",
+      "chunk_index": 10,
+      "chapter": "timeline",
+      "target_start_sec": 104.9,
+      "target_end_sec": 124.2,
+      "duration_sec": 19.3,
+      "engine": "remotion",
+      "template_id": "timeline",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s07_contract_timeline",
+      "narration_text": "EP12 cena 07 sincronizada ao Whisper (104.90s-124.20s)",
+      "visual_summary": "O ATRITO NO PRAZO",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
+        "title": "O ATRITO NO PRAZO",
+        "beat_times_sec": [
+          2.4,
+          7.3,
+          11.4,
+          14.9
+        ],
+        "timeline": [
+          {
+            "year": "2 ANOS",
+            "title": "INICIAL CURTO",
+            "detail": "Ferrari quer testar resultados antes.",
+            "at_sec": 2.4
+          },
+          {
+            "year": "METAS",
+            "title": "BÔNUS TÍTULO",
+            "detail": "Prêmio pesado para encerrar jejum.",
+            "at_sec": 7.3
+          },
+          {
+            "year": "5 ANOS",
+            "title": "OPÇÃO LONGA",
+            "detail": "Extensão condicionada à pista.",
+            "highlight": true,
+            "at_sec": 11.4
+          },
+          {
+            "year": "RISCO",
+            "title": "ARMADILHA?",
+            "detail": "Pouco tempo para reconstrução.",
+            "at_sec": 14.9
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s07_contract_timeline",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s08_ferrari_balance",
+      "chunk_index": 11,
+      "chapter": "card_financeiro",
+      "target_start_sec": 124.2,
+      "target_end_sec": 143.2,
+      "duration_sec": 19.0,
+      "engine": "remotion",
+      "template_id": "card_financeiro",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s08_ferrari_balance",
+      "narration_text": "EP12 cena 08 sincronizada ao Whisper (124.20s-143.20s)",
+      "visual_summary": "GIGANTE NO CAIXA, SECA NA PISTA",
+      "template_props": {
+        "accent_color": "#E10600",
+        "ghost_word": "€7,1 BI",
+        "eyebrow": "BALANÇO ANUAL • FERRARI N.V. (2025)",
+        "title": "GIGANTE NO CAIXA, SECA NA PISTA",
+        "odometer": {
+          "from": 0,
+          "value": 7.146,
+          "decimals": 3,
+          "prefix": "€ ",
+          "suffix": " BI",
+          "start_sec": 0.6,
+          "dur_sec": 1.6
+        },
+        "metric_label": "Receita total em 2025 (€1,597 bi lucro líquido)",
+        "sub_metrics": [
+          {
+            "label": "Lucro líquido 2025",
+            "value_text": "€ 1,60 BI",
+            "value_num": 1.597,
+            "max_num": 7.2,
+            "color": "#E5B84B",
+            "at_sec": 4.3
+          },
+          {
+            "label": "Força de trabalho",
+            "value_text": "5.718 FUNC.",
+            "value_num": 5.7,
+            "max_num": 7.2,
+            "color": "#64748B",
+            "at_sec": 7.2
+          },
+          {
+            "label": "Jejum de Pilotos (2007→2027)",
+            "value_text": "19 ANOS",
+            "value_num": 6.8,
+            "max_num": 7.2,
+            "color": "#E10600",
+            "at_sec": 11.2
+          }
+        ],
+        "source_note": "Último Pilotos: 2007 • Último Construtores: 2008",
+        "transition_in": "iris_circle",
+        "transition_out": "whip_right",
+        "bg_video": "vox_ep12/vid_ferrari_f430_fpv.mp4",
+        "bg_video_start_sec": 10.0,
+        "bg_video_scrim": 0.42,
+        "bg_video_credit": "Vídeo: Wikimedia CC • Ferrari"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s08_ferrari_balance",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s09_org_cutaway",
+      "chunk_index": 12,
+      "chapter": "printcutaway",
+      "target_start_sec": 143.2,
+      "target_end_sec": 160.7,
+      "duration_sec": 17.5,
+      "engine": "remotion",
+      "template_id": "printcutaway",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s09_org_cutaway",
+      "narration_text": "EP12 cena 09 sincronizada ao Whisper (143.20s-160.70s)",
+      "visual_summary": "PULAR O CEO",
+      "template_props": {
+        "accent_color": "#E10600",
+        "ghost_word": "BYPASS",
+        "eyebrow": "CADEIA DE COMANDO EM MARANELLO",
+        "title": "PULAR O CEO",
+        "metric_value": "DIRETO",
+        "metric_label": "HORNER → ELKANN (SEM VIGNA)",
+        "marker_phrase": "AUTONOMIA TOTAL",
+        "secondary_badge": "BLOQUEIO PRINCIPAL",
+        "secondary_badge_at_sec": 10.6,
+        "images": [
+          {
+            "src": "vox_ep12/maranello.jpg",
+            "label": "Sede da Ferrari em Maranello",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45
+          }
+        ],
+        "source_note": "Organograma atual: Chefe F1 → Vigna → Elkann",
+        "transition_in": "whip_right",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s09_org_cutaway",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s10_voting_donut",
+      "chunk_index": 13,
+      "chapter": "donut_split",
+      "target_start_sec": 160.7,
+      "target_end_sec": 184.2,
+      "duration_sec": 23.5,
+      "engine": "remotion",
+      "template_id": "donut_split",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s10_voting_donut",
+      "narration_text": "EP12 cena 10 sincronizada ao Whisper (160.70s-184.20s)",
+      "visual_summary": "QUEM MANDA NA DECISÃO",
+      "template_props": {
+        "accent_color": "#E10600",
+        "ghost_word": "",
+        "eyebrow": "GOVERNANÇA • DIREITOS DE VOTO FERRARI",
+        "title": "QUEM MANDA NA DECISÃO",
+        "center_value": 51.99,
+        "center_decimals": 2,
+        "center_suffix": "%",
+        "center_label": "MAIORIA",
+        "segments": [
+          {
+            "label": "Exor (Elkann)",
+            "value": 36.48,
+            "display_value": "36,48%",
+            "color": "#E10600",
+            "at_sec": 1.8
+          },
+          {
+            "label": "Piero Ferrari",
+            "value": 15.51,
+            "display_value": "15,51%",
+            "color": "#E5B84B",
+            "at_sec": 9.4
+          },
+          {
+            "label": "Mercado",
+            "value": 48.01,
+            "display_value": "48,01%",
+            "color": "#475569",
+            "at_sec": 14.3
+          }
+        ],
+        "cards": [
+          {
+            "title": "Exor (John Elkann)",
+            "value": "36,48%",
+            "detail": "24,65% do capital • pró-Horner",
+            "at_sec": 4.0,
+            "highlight": true
+          },
+          {
+            "title": "Piero Ferrari",
+            "value": "15,51%",
+            "detail": "10,48% do capital • pró-Horner",
+            "at_sec": 11.0,
+            "highlight": false
+          },
+          {
+            "title": "Soma do bloco",
+            "value": "51,99%",
+            "detail": "Maioria absoluta de votos",
+            "at_sec": 15.0
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s10_voting_donut",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s11_vigna_spotlight",
+      "chunk_index": 14,
+      "chapter": "topimages",
+      "target_start_sec": 184.2,
+      "target_end_sec": 201.1,
+      "duration_sec": 16.9,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s11_vigna_spotlight",
+      "narration_text": "EP12 cena 11 sincronizada ao Whisper (184.20s-201.10s)",
+      "visual_summary": "O RECADO DE VIGNA",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "title": "O RECADO DE VIGNA",
+        "subtitle": "\"John e eu decidimos\" • \"Humildade confiante\"",
+        "beat_times_sec": [
+          0.4,
+          10.2,
+          13.0
+        ],
+        "images": [
+          {
+            "src": "vox_ep12/vigna.jpg",
+            "label": "VIGNA • CEO INTERINO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 0.4
+          },
+          {
+            "src": "vox_ep12/elkann.jpg",
+            "label": "JOHN ELKANN • CHAIRMAN",
+            "credit": "Wikimedia CC",
+            "focusY": 0.12,
+            "at_sec": 10.2
+          },
+          {
+            "src": "vox_ep12/piero_ferrari.jpg",
+            "label": "PIERO FERRARI • VICE",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 13.0
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s11_vigna_spotlight",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s12_ultimatum_bigwords",
+      "chunk_index": 15,
+      "chapter": "bigwords",
+      "target_start_sec": 201.1,
+      "target_end_sec": 220.6,
+      "duration_sec": 19.5,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s12_ultimatum_bigwords",
+      "narration_text": "EP12 cena 12 sincronizada ao Whisper (201.10s-220.60s)",
+      "visual_summary": "CLIMA DE RUPTURA",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "ghost_word": "31 DEZ",
+        "words": [
+          "CLIMA DE RUPTURA",
+          "AMEAÇA DE DEMISSÃO",
+          "SEM CONFIRMAÇÃO OFICIAL"
+        ],
+        "beat_times_sec": [
+          0.4,
+          10.2,
+          15.4
+        ],
+        "pen_marks": [
+          {
+            "kind": "underline",
+            "x": 280,
+            "y": 736,
+            "tx": 1640,
+            "ty": 736,
+            "color": "#E5B84B",
+            "at_sec": 15.8,
+            "dur_sec": 0.5
+          }
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_left",
+        "bg_video": "vox_ep12/vid_f1_turkey_1.mp4",
+        "bg_video_start_sec": 14.0,
+        "bg_video_scrim": 0.48,
+        "bg_video_credit": "Vídeo: Wikimedia CC"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s12_ultimatum_bigwords",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s13_candidates_top",
+      "chunk_index": 16,
+      "chapter": "topimages",
+      "target_start_sec": 220.6,
+      "target_end_sec": 237.6,
+      "duration_sec": 17.0,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s13_candidates_top",
+      "narration_text": "EP12 cena 13 sincronizada ao Whisper (220.60s-237.60s)",
+      "visual_summary": "PLANO B ENCOLHEU",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "title": "PLANO B ENCOLHEU",
+        "subtitle": "Quem sobrou na disputa por Maranello",
+        "beat_times_sec": [
+          3.5,
+          7.8,
+          12.0
+        ],
+        "images": [
+          {
+            "src": "vox_ep12/coletta.jpg",
+            "label": "COLETTA • RECUSOU",
+            "credit": "Ferrari / GP",
+            "focusY": 0.15,
+            "at_sec": 3.5
+          },
+          {
+            "src": "vox_ep12/rivola.jpg",
+            "label": "RIVOLA • PERDEU FORÇA",
+            "credit": "Grande Prêmio",
+            "focusY": 0.12,
+            "at_sec": 7.8
+          },
+          {
+            "src": "vox_ep12/dambrosio.jpg",
+            "label": "D'AMBROSIO • PREFERIDO",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 12.0
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "shutter_wipe"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s13_candidates_top",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s14a_todt_vs_post2008",
+      "chunk_index": 17,
+      "chapter": "bar_compare",
+      "target_start_sec": 237.6,
+      "target_end_sec": 251.1,
+      "duration_sec": 13.5,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s14a_todt_vs_post2008",
+      "narration_text": "EP12 cena 14 sincronizada ao Whisper (237.60s-251.10s)",
+      "visual_summary": "BLINDAGEM VS DIVISÃO",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "1993–07",
+        "eyebrow": "FERRARI • COMPARATIVO HISTÓRICO DE VITÓRIAS",
+        "title": "BLINDAGEM VS DIVISÃO",
+        "subtitle": "Vitórias em GPs e títulos somados por era",
+        "top_badge": "13 TÍTULOS × 1",
+        "top_badge_at_sec": 7.5,
+        "bar_max": 110,
+        "bars": [
+          {
+            "label": "Jean Todt",
+            "sublabel": "1993–2007 • 13 tít.",
+            "value": 98,
+            "display_suffix": " vit.",
+            "color": "#E5B84B",
+            "highlight": true,
+            "avatar_src": "vox_ep12/todt.jpg",
+            "at_sec": 3.6
+          },
+          {
+            "label": "Pós-2008",
+            "sublabel": "5 chefes • 1 constr.",
+            "value": 49,
+            "display_suffix": " vit.",
+            "color": "#E10600",
+            "avatar_src": "vox_ep12/vasseur.jpg",
+            "at_sec": 9.8
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "zoom_punch",
+        "bg_video": "vox_ep12/vid_f1_sochi_start.mp4",
+        "bg_video_start_sec": 2.0,
+        "bg_video_scrim": 0.82,
+        "bg_video_credit": "Vídeo: Wikimedia CC"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s14a_todt_vs_post2008",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s14b_five_bosses_seq",
+      "chunk_index": 18,
+      "chapter": "photo_sequence",
+      "target_start_sec": 251.1,
+      "target_end_sec": 265.5,
+      "duration_sec": 14.4,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s14b_five_bosses_seq",
+      "narration_text": "EP12 cena 15 sincronizada ao Whisper (251.10s-265.50s)",
+      "visual_summary": "5 CHEFES DESDE 2008",
+      "template_props": {
+        "accent_color": "#E10600",
+        "title": "5 CHEFES DESDE 2008",
+        "images": [
+          {
+            "src": "vox_ep12/domenicali.jpg",
+            "label": "Domenicali • 2008–2014 (20 vit.)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep12/mattiacci.jpg",
+            "label": "Mattiacci • 2014 (0 vit.)",
+            "credit": "ESPN F1",
+            "focusY": 0.16,
+            "at_sec": 2.1
+          },
+          {
+            "src": "vox_ep12/arrivabene.jpg",
+            "label": "Arrivabene • 2015–2018 (14 vit.)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.12,
+            "at_sec": 3.2
+          },
+          {
+            "src": "vox_ep12/binotto.jpg",
+            "label": "Binotto • 2019–2022 (7 vit.)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 4.3
+          },
+          {
+            "src": "vox_ep12/vasseur.jpg",
+            "label": "Vasseur • 2023–2026 (8 vit.)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 5.4
+          }
+        ],
+        "stats": [
+          {
+            "label": "VITÓRIAS SOMADAS",
+            "value": "49",
+            "sublabel": "2008–2026",
+            "color": "#E5B84B",
+            "at_sec": 6.4
+          },
+          {
+            "label": "TÍTULOS CONSTR.",
+            "value": "1",
+            "sublabel": "Último em 2008",
+            "color": "#E10600",
+            "at_sec": 8.4
+          }
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s14b_five_bosses_seq",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s15a_duelo_2025",
+      "chunk_index": 19,
+      "chapter": "topimages",
+      "target_start_sec": 265.5,
+      "target_end_sec": 285.5,
+      "duration_sec": 20.0,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s15a_duelo_2025",
+      "narration_text": "EP12 s15a_duelo_2025 (265.50s-285.50s)",
+      "visual_summary": "TEMPORADA 2025: -86 PONTOS",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "title": "TEMPORADA 2025: -86 PONTOS",
+        "subtitle": "Ano de estreia de Hamilton em vermelho",
+        "beat_times_sec": [
+          5.2,
+          10.2,
+          15.9
+        ],
+        "images": [
+          {
+            "src": "vox_ep12/hamilton.jpg",
+            "label": "HAMILTON • 156 PTS (6º)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 10.2
+          },
+          {
+            "src": "vox_ep12/leclerc.jpg",
+            "label": "LECLERC • 242 PTS (5º)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 15.9
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s15a_duelo_2025",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s15b_ham_lec_curve",
+      "chunk_index": 20,
+      "chapter": "growth_curve",
+      "target_start_sec": 285.5,
+      "target_end_sec": 304.0,
+      "duration_sec": 18.5,
+      "engine": "remotion",
+      "template_id": "growth_curve",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s15b_ham_lec_curve",
+      "narration_text": "EP12 s15b_ham_lec_curve (285.50s-304.00s)",
+      "visual_summary": "VIRADA DE 107 PONTOS",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "ghost_word": "+107",
+        "eyebrow": "FORMULA1.COM • VIRADA 2025 → 2026",
+        "title": "VIRADA DE 107 PONTOS",
+        "odometer": {
+          "from": 156,
+          "value": 283,
+          "suffix": " PTS",
+          "start_sec": 4.7,
+          "dur_sec": 1.6
+        },
+        "metric_label": "Hamilton 2026 (Barcelona + Pole México)",
+        "curve_points": [
+          {
+            "year": "HAM 25",
+            "value": 156,
+            "label": "156 pts",
+            "at_sec": 0.4
+          },
+          {
+            "year": "LEC 25",
+            "value": 242,
+            "label": "242 pts",
+            "at_sec": 2.2
+          },
+          {
+            "year": "LEC 26",
+            "value": 262,
+            "label": "262 pts",
+            "at_sec": 13.1
+          },
+          {
+            "year": "HAM 26",
+            "value": 283,
+            "label": "283 pts",
+            "at_sec": 4.9
+          }
+        ],
+        "insights": [
+          {
+            "label": "DÉFICIT 2025",
+            "value": "-86 PTS",
+            "sublabel": "0 pódios GP",
+            "color": "#64748B",
+            "at_sec": 1.0
+          },
+          {
+            "label": "VIRADA 2026",
+            "value": "+107 PTS",
+            "sublabel": "1ª vitória verm.",
+            "color": "#E5B84B",
+            "highlight": true,
+            "at_sec": 3.5
+          },
+          {
+            "label": "VANTAGEM",
+            "value": "+21 PTS",
+            "sublabel": "7 pódios × 6",
+            "color": "#E10600",
+            "at_sec": 13.5
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_right"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s15b_ham_lec_curve",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s16_head_to_head_bars",
+      "chunk_index": 21,
+      "chapter": "bar_compare",
+      "target_start_sec": 304.0,
+      "target_end_sec": 328.5,
+      "duration_sec": 24.5,
+      "engine": "remotion",
+      "template_id": "bar_compare",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s16_head_to_head_bars",
+      "narration_text": "EP12 cena 17 sincronizada ao Whisper (304.00s-328.50s)",
+      "visual_summary": "DUELO MICROSCÓPICO",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "ghost_word": "4,5 ms",
+        "eyebrow": "CONFRONTO INTERNO & CONSTRUTORES • F1 2026",
+        "title": "DUELO MICROSCÓPICO",
+        "subtitle": "Qualificação: Leclerc 13×10 • Corridas: Hamilton 13×10",
+        "top_badge": "51,9% DOS PONTOS",
+        "top_badge_at_sec": 14.8,
+        "bar_max": 760,
+        "bars": [
+          {
+            "label": "Mercedes",
+            "sublabel": "Campeã 2026",
+            "value": 736,
+            "display_suffix": " pts",
+            "color": "#00D2BE",
+            "at_sec": 21.5
+          },
+          {
+            "label": "Ferrari",
+            "sublabel": "Vice 2026",
+            "value": 545,
+            "display_suffix": " pts",
+            "color": "#E10600",
+            "highlight": true,
+            "avatar_src": "vox_ep12/ferrari_car.jpg",
+            "at_sec": 17.5
+          },
+          {
+            "label": "Hamilton",
+            "sublabel": "13×10 em corrida",
+            "value": 283,
+            "display_suffix": " pts",
+            "color": "#E5B84B",
+            "avatar_src": "vox_ep12/hamilton.jpg",
+            "at_sec": 11.8
+          },
+          {
+            "label": "Leclerc",
+            "sublabel": "13×10 em qualy",
+            "value": 262,
+            "display_suffix": " pts",
+            "color": "#94A3B8",
+            "avatar_src": "vox_ep12/leclerc.jpg",
+            "at_sec": 2.9
+          }
+        ],
+        "transition_in": "whip_right",
+        "transition_out": "shutter_wipe",
+        "bg_video": "vox_ep12/vid_f1_turkey_1.mp4",
+        "bg_video_start_sec": 0.5,
+        "bg_video_scrim": 0.76,
+        "bg_video_credit": "Vídeo: Wikimedia CC"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s16_head_to_head_bars",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s17_bosses_vote_top",
+      "chunk_index": 22,
+      "chapter": "topimages",
+      "target_start_sec": 328.5,
+      "target_end_sec": 338.5,
+      "duration_sec": 10.0,
+      "engine": "remotion",
+      "template_id": "topimages",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s17_bosses_vote_top",
+      "narration_text": "EP12 cena 18 sincronizada ao Whisper (328.50s-338.50s)",
+      "visual_summary": "RANKING DOS CHEFES 2026",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E5B84B",
+        "title": "RANKING DOS CHEFES 2026",
+        "subtitle": "Votação divulgada em 29/12 (sem votos de Ferrari e Cadillac)",
+        "beat_times_sec": [
+          0.4,
+          6.8
+        ],
+        "images": [
+          {
+            "src": "vox_ep12/hamilton_red.jpg",
+            "label": "HAMILTON • 4º LUGAR",
+            "credit": "Wikimedia CC",
+            "focusY": 0.04,
+            "at_sec": 6.8
+          },
+          {
+            "src": "vox_ep12/leclerc.jpg",
+            "label": "LECLERC • 8º LUGAR",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 8.0
+          }
+        ],
+        "transition_in": "shutter_wipe",
+        "transition_out": "whip_up"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s17_bosses_vote_top",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s18_qatar_abudhabi_seq",
+      "chunk_index": 23,
+      "chapter": "photo_sequence",
+      "target_start_sec": 338.5,
+      "target_end_sec": 357.0,
+      "duration_sec": 18.5,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s18_qatar_abudhabi_seq",
+      "narration_text": "EP12 cena 19 sincronizada ao Whisper (338.50s-357.00s)",
+      "visual_summary": "CRITÉRIO INDEFINIDO EM 2026",
+      "template_props": {
+        "accent_color": "#E10600",
+        "title": "CRITÉRIO INDEFINIDO EM 2026",
+        "images": [
+          {
+            "src": "vox_ep12/ferrari_track_2.jpg",
+            "label": "Monza, México e Las Vegas • Atritos",
+            "credit": "Wikimedia CC",
+            "focusY": 0.4,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep12/qatar_gp.jpg",
+            "label": "Catar • Ordem de manter (6º / 7º)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45,
+            "at_sec": 6.8
+          },
+          {
+            "src": "vox_ep12/abu_dhabi_gp.jpg",
+            "label": "Abu Dhabi • Briga liberada (6º / 7º)",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45,
+            "at_sec": 13.0
+          }
+        ],
+        "transition_in": "whip_up",
+        "transition_out": "iris_circle"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s18_qatar_abudhabi_seq",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s19_horner_risk_seq",
+      "chunk_index": 24,
+      "chapter": "photo_sequence",
+      "target_start_sec": 357.0,
+      "target_end_sec": 376.4,
+      "duration_sec": 19.4,
+      "engine": "remotion",
+      "template_id": "photo_sequence",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s19_horner_risk_seq",
+      "narration_text": "EP12 cena 20 sincronizada ao Whisper (357.00s-376.40s)",
+      "visual_summary": "REGRAS CLARAS — E CICATRIZES",
+      "template_props": {
+        "accent_color": "#E5B84B",
+        "title": "REGRAS CLARAS — E CICATRIZES",
+        "images": [
+          {
+            "src": "vox_ep12/hamilton.jpg",
+            "label": "Estafe de Hamilton vê com bons olhos",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 0.0
+          },
+          {
+            "src": "vox_ep12/sepang_gp.jpg",
+            "label": "Malásia 2013 • Multi 21",
+            "credit": "Wikimedia CC",
+            "focusY": 0.45,
+            "at_sec": 12.6
+          },
+          {
+            "src": "vox_ep12/vettel.jpg",
+            "label": "Sebastian Vettel",
+            "credit": "Wikimedia CC",
+            "focusY": 0.06,
+            "at_sec": 13.8
+          },
+          {
+            "src": "vox_ep12/webber.jpg",
+            "label": "Mark Webber",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 14.9
+          },
+          {
+            "src": "vox_ep12/baku_track.jpg",
+            "label": "Baku 2018 • Ricciardo vs Verstappen",
+            "credit": "SkySat / CC",
+            "focusY": 0.45,
+            "at_sec": 16.0
+          },
+          {
+            "src": "vox_ep12/ricciardo.jpg",
+            "label": "Daniel Ricciardo",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 17.0
+          },
+          {
+            "src": "vox_ep12/verstappen.jpg",
+            "label": "Max Verstappen",
+            "credit": "Wikimedia CC",
+            "focusY": 0.14,
+            "at_sec": 18.0
+          }
+        ],
+        "transition_in": "iris_circle",
+        "transition_out": "whip_left"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s19_horner_risk_seq",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s20_2027_timeline",
+      "chunk_index": 25,
+      "chapter": "timeline",
+      "target_start_sec": 376.4,
+      "target_end_sec": 394.2,
+      "duration_sec": 17.8,
+      "engine": "remotion",
+      "template_id": "timeline",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s20_2027_timeline",
+      "narration_text": "EP12 cena 21 sincronizada ao Whisper (376.40s-394.20s)",
+      "visual_summary": "O RELÓGIO DE 2027",
+      "template_props": {
+        "bg_mode": "paper",
+        "accent_color": "#E10600",
+        "title": "O RELÓGIO DE 2027",
+        "beat_times_sec": [
+          2.2,
+          5.4,
+          8.6,
+          14.2
+        ],
+        "timeline": [
+          {
+            "year": "06 JAN",
+            "title": "MARANELLO",
+            "detail": "Reabertura da gestão esportiva.",
+            "at_sec": 2.2
+          },
+          {
+            "year": "07 JAN",
+            "title": "HAMILTON 42A",
+            "detail": "Aniversário do heptacampeão.",
+            "at_sec": 5.4
+          },
+          {
+            "year": "17 FEV",
+            "title": "NOVO CARRO",
+            "detail": "Véspera do evento F1 em Milão.",
+            "highlight": true,
+            "at_sec": 8.6
+          },
+          {
+            "year": "14 MAR",
+            "title": "BAHREIN",
+            "detail": "Abertura oficial da temporada.",
+            "highlight": true,
+            "at_sec": 14.2
+          }
+        ],
+        "transition_in": "whip_left",
+        "transition_out": "zoom_punch"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s20_2027_timeline",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    },
+    {
+      "scene_id": "s21_cta_duel",
+      "chunk_index": 26,
+      "chapter": "bigwords",
+      "target_start_sec": 394.2,
+      "target_end_sec": 413.23,
+      "duration_sec": 19.03,
+      "engine": "remotion",
+      "template_id": "bigwords",
+      "a_b_roll": "Hybrid",
+      "cut_keyword": "s21_cta_duel",
+      "narration_text": "EP12 cena 22 sincronizada ao Whisper (394.20s-413.23s)",
+      "visual_summary": "HORNER + ELKANN",
+      "template_props": {
+        "bg_mode": "dark",
+        "accent_color": "#E10600",
+        "ghost_word": "2027",
+        "cta_duel": true,
+        "words": [
+          "HORNER",
+          "OU",
+          "D'AMBROSIO"
+        ],
+        "cta_left_sub": "ELKANN • PODER TOTAL",
+        "cta_right_sub": "VIGNA • CONTINUIDADE",
+        "cta_prompt": "QUEM RECEBE A CHAVE DE MARANELLO?",
+        "cta_at_sec": 9.4,
+        "beat_times_sec": [
+          0.4,
+          4.6,
+          9.4
+        ],
+        "transition_in": "zoom_punch",
+        "transition_out": "whip_right"
+      },
+      "lower_third": {
+        "enabled": false,
+        "title": "",
+        "subtitle": "",
+        "start_offset_sec": 0,
+        "duration_sec": 0
+      },
+      "sfx_cues": [],
+      "bgm_track": "ep12_bgm_bed",
+      "asset_refs": [
+        {
+          "asset_id": "s21_cta_duel",
+          "license": "CC BY-SA / Editorial / Original",
+          "fom_free": true
+        }
+      ]
+    }
+  ]
+}

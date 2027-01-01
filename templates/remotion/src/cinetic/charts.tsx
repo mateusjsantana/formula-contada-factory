@@ -319,7 +319,10 @@ export const DonutSplit: React.FC<{
             decimals={centerDecimals}
             style={{
               fontFamily: displayFont,
-              fontSize: 108,
+              fontSize: (() => {
+                const sample = `${centerPrefix}${fmtPtBr(centerValue, centerDecimals)}${centerSuffix}`;
+                return sample.length >= 6 ? 70 : sample.length >= 5 ? 84 : 108;
+              })(),
               fontWeight: 900,
               color: accentColor,
               lineHeight: 0.96,

@@ -1,0 +1,251 @@
+{
+  "episode_dir": "videos/V015_EP12_Horner_Ferrari_Ultimato_2027",
+  "bgm_bed": "02_roteiro_e_audio/ep12_bgm_bed.wav",
+  "shorts": [
+    {
+      "id": "ep12_short01_vigna_ultimato_v4",
+      "output": "05_shorts_9x16/EP12_Short01_V4_Ultimato_Vigna_Loop_9x16.mp4",
+      "voice_wav": "05_shorts_9x16/v4_audio/s01_vigna_ultimato_voice.wav",
+      "whisper_words": "05_shorts_9x16/v4_audio/s01_vigna_ultimato_words.json",
+      "bgm_offset_sec": 22.0,
+      "loop_mode": true,
+      "hook_banner": "CEO AMEAÇOU SAIR?",
+      "hook_banner_sec": 2.6,
+      "cta_prompt": "HORNER OU D'AMBROSIO?",
+      "cta_tail_sec": 3.6,
+      "caption_size": 56,
+      "max_caption_chars": 18,
+      "media": [
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/broll_cc/vid_f1_sochi_start.mp4",
+          "start_sec": 0.4,
+          "dur_sec": 2.8,
+          "crop": "cover",
+          "focus_x": 0.42
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/vigna_16x9.jpg",
+          "dur_sec": 3.2,
+          "crop": "card",
+          "focus_y": 0.42
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s01c_vigna.mp4",
+          "start_sec": 1.4,
+          "dur_sec": 3.6,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/elkann.jpg",
+          "dur_sec": 3.0,
+          "crop": "card",
+          "focus_y": 0.25
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s10_donut.mp4",
+          "start_sec": 6.0,
+          "dur_sec": 3.8,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/horner_16x9.jpg",
+          "dur_sec": 3.0,
+          "crop": "card",
+          "focus_y": 0.4
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s12_ultimatum.mp4",
+          "start_sec": 1.2,
+          "dur_sec": 3.8,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/dambrosio.jpg",
+          "dur_sec": 2.8,
+          "crop": "card",
+          "focus_y": 0.25
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/sf25_thursday.jpg",
+          "dur_sec": 3.2,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/broll_cc/vid_ferrari_f430_fpv.mp4",
+          "start_sec": 26.5,
+          "dur_sec": 6.62,
+          "crop": "cover",
+          "focus_x": 0.5
+        }
+      ]
+    },
+    {
+      "id": "ep12_short02_corte_37pct_v4",
+      "output": "05_shorts_9x16/EP12_Short02_V4_Corte_37pct_Loop_9x16.mp4",
+      "voice_wav": "05_shorts_9x16/v4_audio/s02_corte_37pct_voice.wav",
+      "whisper_words": "05_shorts_9x16/v4_audio/s02_corte_37pct_words.json",
+      "bgm_offset_sec": 86.0,
+      "loop_mode": true,
+      "hook_banner": "-37,5% NO SALÁRIO",
+      "hook_banner_sec": 2.6,
+      "cta_prompt": "ACEITARIA ESSE CORTE?",
+      "cta_tail_sec": 3.6,
+      "caption_size": 56,
+      "max_caption_chars": 18,
+      "media": [
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/broll_cc/vid_rb_pitstop.mp4",
+          "start_sec": 12.5,
+          "dur_sec": 2.8,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s01b_horner.mp4",
+          "start_sec": 0.9,
+          "dur_sec": 3.6,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/horner_16x9.jpg",
+          "dur_sec": 2.8,
+          "crop": "card",
+          "focus_y": 0.4
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s06a_bars.mp4",
+          "start_sec": 4.5,
+          "dur_sec": 4.2,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/broll_cc/vid_rb_pitstop.mp4",
+          "start_sec": 20.0,
+          "dur_sec": 3.0,
+          "crop": "cover",
+          "focus_x": 0.5
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s06a_bars.mp4",
+          "start_sec": 13.0,
+          "dur_sec": 4.0,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s06b_paycut.mp4",
+          "start_sec": 3.0,
+          "dur_sec": 3.8,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/edgcote_house.jpg",
+          "dur_sec": 3.0,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/broll_cc/vid_f1_turkey_1.mp4",
+          "start_sec": 22.0,
+          "dur_sec": 5.46,
+          "crop": "cover",
+          "focus_x": 0.5
+        }
+      ]
+    },
+    {
+      "id": "ep12_short03_hamilton_107pts_v4",
+      "output": "05_shorts_9x16/EP12_Short03_V4_Hamilton_107pts_Loop_9x16.mp4",
+      "voice_wav": "05_shorts_9x16/v4_audio/s03_hamilton_107pts_voice.wav",
+      "whisper_words": "05_shorts_9x16/v4_audio/s03_hamilton_107pts_words.json",
+      "bgm_offset_sec": 148.0,
+      "loop_mode": true,
+      "hook_banner": "+107 PTS DE VIRADA",
+      "hook_banner_sec": 2.6,
+      "cta_prompt": "HAMILTON OU LECLERC?",
+      "cta_tail_sec": 3.6,
+      "caption_size": 56,
+      "max_caption_chars": 18,
+      "media": [
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/sf25_ham_japan.jpg",
+          "dur_sec": 2.6,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/hamilton_red.jpg",
+          "dur_sec": 2.8,
+          "crop": "card",
+          "focus_y": 0.25
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/leclerc.jpg",
+          "dur_sec": 2.8,
+          "crop": "card",
+          "focus_y": 0.25
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s15b_curve.mp4",
+          "start_sec": 4.0,
+          "dur_sec": 4.2,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/sf25_lec_monza.jpg",
+          "dur_sec": 2.8,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s15b_curve.mp4",
+          "start_sec": 11.5,
+          "dur_sec": 4.0,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/shorts_anim/anim_s16_bars.mp4",
+          "start_sec": 8.0,
+          "dur_sec": 4.0,
+          "crop": "fit"
+        },
+        {
+          "type": "image",
+          "path": "03_assets_e_qa/real_photos/sf25_lec_japan.jpg",
+          "dur_sec": 2.8,
+          "crop": "fit"
+        },
+        {
+          "type": "video",
+          "path": "03_assets_e_qa/broll_cc/vid_f1_sochi_start.mp4",
+          "start_sec": 9.5,
+          "dur_sec": 4.62,
+          "crop": "cover",
+          "focus_x": 0.5
+        }
+      ]
+    }
+  ]
+}

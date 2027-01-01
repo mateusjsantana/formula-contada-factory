@@ -2,6 +2,7 @@ import React from 'react';
 import {
   AbsoluteFill,
   Img,
+  OffthreadVideo,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
@@ -10,7 +11,7 @@ import { FONTS } from '../theme';
 import { at, clamp, ease, follow, logScale, mix, settle } from '../cinetic/motion';
 import { Camera, drift } from '../cinetic/camera';
 import { BarReveal, Marker, Odometer, RiseWords, Scramble } from '../cinetic/type';
-import { CuttingMat, GhostWord, PaperGrid, ProgressRail, TelemetryGrid } from '../cinetic/grounds';
+import { CuttingMat, GhostWord, PaperGrid, TelemetryGrid } from '../cinetic/grounds';
 import {
   LightSweep,
   PenMarks,
@@ -40,7 +41,8 @@ export type VoxTemplateId =
   | 'timeline'
   | 'bar_compare'
   | 'donut_split'
-  | 'growth_curve';
+  | 'growth_curve'
+  | 'hero_plate';
 
 export interface VoxImageItem {
   src: string;
@@ -110,6 +112,10 @@ export interface VoxSceneProps {
   timeline?: VoxTimelineItem[];
   bg_mode?: 'paper' | 'dark' | 'grid';
   bg_image?: string;
+  bg_video?: string;
+  bg_video_start_sec?: number;
+  bg_video_scrim?: number;
+  bg_video_credit?: string;
   ghost_word?: string;
   beat_times_sec?: number[];
   odometer?: VoxOdometerSpec;
@@ -140,6 +146,14 @@ export interface VoxSceneProps {
   cta_at_sec?: number;
   cta_left_sub?: string;
   cta_right_sub?: string;
+  hero_layout?: 'headline_bottom' | 'paper_stat_right' | 'portrait_badge_bottom';
+  hero_stat?: string;
+  hero_stat_value?: number;
+  hero_stat_prefix?: string;
+  hero_stat_suffix?: string;
+  hero_box_text?: string;
+  hero_badge?: string;
+  hero_badge_at_sec?: number;
   lower_third?: {
     enabled: boolean;
     title: string;
@@ -153,6 +167,62 @@ const resolveAssetSrc = (src: string): string => {
   if (!src) return '';
   if (/^(https?:|data:|file:)/i.test(src)) return src;
   return staticFile(src.replace(/^\/+/, ''));
+};
+
+/** Fullscreen muted real B-roll video backdrop with dark editorial scrim + subtle CC credit tag. */
+const VideoBackdrop: React.FC<{
+  src: string;
+  startSec?: number;
+  scrim?: number;
+  credit?: string;
+  children?: React.ReactNode;
+}> = ({ src, startSec = 0, scrim = 0.56, credit, children }) => {
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ backgroundColor: '#0A0B0E', overflow: 'hidden' }}>
+      <OffthreadVideo
+        src={resolveAssetSrc(src)}
+        startFrom={Math.max(0, Math.round(startSec * fps))}
+        muted
+        style={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background: `radial-gradient(ellipse 90% 85% at 50% 50%, rgba(10,11,14,${Math.max(0.12, scrim - 0.14).toFixed(2)}) 0%, rgba(10,11,14,${Math.min(0.88, scrim + 0.18).toFixed(2)}) 100%)`,
+          pointerEvents: 'none',
+        }}
+      />
+      {credit ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 22,
+            right: 28,
+            fontFamily: FONTS.mono,
+            fontSize: 16,
+            letterSpacing: '0.04em',
+            color: 'rgba(255,255,255,0.72)',
+            backgroundColor: 'rgba(0,0,0,0.45)',
+            padding: '5px 12px',
+            borderRadius: 4,
+            zIndex: 40,
+            pointerEvents: 'none',
+          }}
+        >
+          {credit}
+        </div>
+      ) : null}
+      {children}
+    </AbsoluteFill>
+  );
 };
 
 /** 1. TitleStack — Opening/hook with bg parallax, Scramble eyebrow, BarReveal/Odometer hero, PenMarks. */
@@ -325,6 +395,10 @@ const BigWordsScene: React.FC<VoxSceneProps> = ({
   words = ['ZERO', 'RETORNO', 'FINANCEIRO'],
   accent_color = '#E10600',
   bg_mode = 'paper',
+  bg_video,
+  bg_video_start_sec,
+  bg_video_scrim,
+  bg_video_credit,
   ghost_word,
   beat_times_sec = [],
   pen_marks = [],
@@ -336,7 +410,7 @@ const BigWordsScene: React.FC<VoxSceneProps> = ({
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
-  const isDark = bg_mode === 'dark';
+  const isDark = bg_mode === 'dark' || Boolean(bg_video);
   const ink = isDark ? '#F7F5F0' : '#141413';
 
   if (cta_duel) {
@@ -480,6 +554,14 @@ const BigWordsScene: React.FC<VoxSceneProps> = ({
       <PenMarks marks={pen_marks} defaultColor={accent_color} defaultWidth={7} />
     </Camera>
   );
+
+  if (bg_video) {
+    return (
+      <VideoBackdrop src={bg_video} startSec={bg_video_start_sec} scrim={bg_video_scrim ?? 0.48} credit={bg_video_credit}>
+        {body}
+      </VideoBackdrop>
+    );
+  }
 
   return isDark ? (
     <TelemetryGrid accentColor={accent_color} ghostWord={ghost_word ?? shown[0]} fontFamily={FONTS.display}>
@@ -1007,8 +1089,6 @@ const PhotoSequenceScene: React.FC<VoxSceneProps> = ({
           />
         </div>
       ) : null}
-
-      <ProgressRail accentColor={accent_color} dark />
     </AbsoluteFill>
   );
 };
@@ -1026,14 +1106,17 @@ const CardFinanceiroScene: React.FC<VoxSceneProps> = ({
   sub_metrics = [],
   pen_marks = [],
   ghost_word,
+  bg_video,
+  bg_video_start_sec,
+  bg_video_scrim,
+  bg_video_credit,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const enter = settle(frame, 2, 8);
   const d = drift(frame, durationInFrames, 0.032, 0.65);
 
-  return (
-    <TelemetryGrid accentColor={accent_color} ghostWord={ghost_word ?? 'BALANÇO'} fontFamily={FONTS.display}>
+  const inner = (
       <Camera
         cam={{
           zoom: d.zoom,
@@ -1049,8 +1132,8 @@ const CardFinanceiroScene: React.FC<VoxSceneProps> = ({
               maxWidth: 1560,
               borderRadius: 20,
               padding: '58px 74px',
-              backgroundColor: 'rgba(21,22,27,0.92)',
-              border: '1px solid rgba(255,255,255,0.16)',
+              backgroundColor: bg_video ? 'rgba(13,14,20,0.72)' : 'rgba(21,22,27,0.92)',
+              border: '1px solid rgba(255,255,255,0.20)',
               boxShadow: '0 32px 80px rgba(0,0,0,0.55)',
               overflow: 'hidden',
               opacity: enter,
@@ -1144,6 +1227,19 @@ const CardFinanceiroScene: React.FC<VoxSceneProps> = ({
         </AbsoluteFill>
         <PenMarks marks={pen_marks} defaultColor={accent_color} defaultWidth={6} />
       </Camera>
+  );
+
+  if (bg_video) {
+    return (
+      <VideoBackdrop src={bg_video} startSec={bg_video_start_sec} scrim={bg_video_scrim ?? 0.44} credit={bg_video_credit}>
+        {inner}
+      </VideoBackdrop>
+    );
+  }
+
+  return (
+    <TelemetryGrid accentColor={accent_color} ghostWord={ghost_word ?? 'BALANÇO'} fontFamily={FONTS.display}>
+      {inner}
     </TelemetryGrid>
   );
 };
@@ -1303,6 +1399,10 @@ const BarCompareScene: React.FC<VoxSceneProps> = ({
   top_badge_at_sec = 0.6,
   accent_color = '#E5B84B',
   bg_mode = 'dark',
+  bg_video,
+  bg_video_start_sec,
+  bg_video_scrim,
+  bg_video_credit,
   ghost_word,
   pen_marks = [],
 }) => {
@@ -1382,6 +1482,14 @@ const BarCompareScene: React.FC<VoxSceneProps> = ({
       <PenMarks marks={pen_marks} defaultColor={accent_color} defaultWidth={6} />
     </Camera>
   );
+
+  if (bg_video) {
+    return (
+      <VideoBackdrop src={bg_video} startSec={bg_video_start_sec} scrim={bg_video_scrim ?? 0.66} credit={bg_video_credit}>
+        {body}
+      </VideoBackdrop>
+    );
+  }
 
   return isDark ? (
     <TelemetryGrid accentColor={accent_color} ghostWord={ghost_word} fontFamily={FONTS.display}>
@@ -1585,6 +1693,403 @@ const GrowthCurveScene: React.FC<VoxSceneProps> = ({
   );
 };
 
+/** 11. HeroPlate — Full-bleed editorial montage plate (prototype-exact Option A hook & chapter cards). */
+const HeroPlateScene: React.FC<VoxSceneProps> = ({
+  hero_layout = 'headline_bottom',
+  bg_image = '',
+  title = '',
+  subtitle = '',
+  hero_stat = '',
+  hero_stat_value,
+  hero_stat_prefix = '',
+  hero_stat_suffix = '',
+  hero_box_text = '',
+  hero_badge = '',
+  hero_badge_at_sec = 1.1,
+  accent_color = '#E10600',
+  source_note = '',
+}) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const t = clamp(frame / Math.max(1, durationInFrames - 1), 0, 1);
+
+  const isPaper = hero_layout === 'paper_stat_right';
+  const zoom = isPaper ? mix(t, 1.0, 1.03) : mix(t, 1.0, 1.065);
+  const panX = hero_layout === 'headline_bottom' ? mix(t, -10, 10) : 0;
+  const panY = hero_layout === 'portrait_badge_bottom' ? mix(t, 0, -8) : 0;
+
+  const headlineIn = settle(frame, 4, 8);
+  const ruleIn = at(frame, 6, 18, ease.expoOut);
+  const statIn = settle(frame, 4, 8);
+  const boxIn = settle(frame, 14, 8);
+  const arrowDraw = at(frame, 8, 18, ease.expoOut);
+  const badgeF = Math.round(hero_badge_at_sec * fps);
+  const badgeIn = settle(frame, badgeF, 7);
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: isPaper ? '#F5F2EA' : '#0B0B0D', overflow: 'hidden' }}>
+      {bg_image ? (
+        <Img
+          src={resolveAssetSrc(bg_image)}
+          style={{
+            position: 'absolute',
+            inset: 0,
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            objectPosition: hero_layout === 'portrait_badge_bottom' ? '50% 24%' : '50% 50%',
+            transform: `scale(${zoom.toFixed(4)}) translate3d(${panX.toFixed(1)}px, ${panY.toFixed(1)}px, 0)`,
+            transformOrigin: isPaper ? '30% 50%' : hero_layout === 'portrait_badge_bottom' ? '50% 34%' : '50% 50%',
+          }}
+        />
+      ) : null}
+
+      {hero_layout === 'headline_bottom' ? (
+        <>
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background:
+                'linear-gradient(180deg, rgba(10,12,16,0.08) 0%, rgba(10,12,16,0) 38%, rgba(10,12,16,0.46) 72%, rgba(10,12,16,0.78) 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+          <div
+            style={{
+              position: 'absolute',
+              left: 80,
+              right: 80,
+              bottom: 34,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              opacity: headlineIn,
+              transform: `translateY(${((1 - headlineIn) * 34).toFixed(1)}px)`,
+            }}
+          >
+            <div
+              style={{
+                width: Math.round(400 * ruleIn),
+                height: 5,
+                backgroundColor: 'rgba(255,255,255,0.92)',
+                borderRadius: 2,
+                marginBottom: 14,
+                boxShadow: '0 2px 10px rgba(0,0,0,0.45)',
+              }}
+            />
+            <div
+              style={{
+                fontFamily: FONTS.display,
+                fontSize: 150,
+                fontWeight: 900,
+                lineHeight: 0.94,
+                letterSpacing: '-0.025em',
+                color: '#FFFFFF',
+                textTransform: 'uppercase',
+                textAlign: 'center',
+                whiteSpace: 'nowrap',
+                textShadow: `0 7px 0 ${accent_color}, 0 18px 42px rgba(0,0,0,0.72)`,
+              }}
+            >
+              {title}
+              {subtitle ? ` ${subtitle}` : ''}
+            </div>
+            <div
+              style={{
+                width: Math.round(250 * ruleIn),
+                height: 5,
+                backgroundColor: accent_color,
+                borderRadius: 2,
+                marginTop: 16,
+                boxShadow: '0 2px 12px rgba(0,0,0,0.45)',
+              }}
+            />
+          </div>
+          {source_note ? (
+            <div
+              style={{
+                position: 'absolute',
+                top: 22,
+                right: 28,
+                fontFamily: FONTS.mono,
+                fontSize: 16,
+                letterSpacing: '0.04em',
+                color: 'rgba(255,255,255,0.78)',
+                backgroundColor: 'rgba(0,0,0,0.48)',
+                padding: '5px 12px',
+                borderRadius: 4,
+              }}
+            >
+              {source_note}
+            </div>
+          ) : null}
+        </>
+      ) : null}
+
+      {hero_layout === 'paper_stat_right' ? (
+        <>
+          <div
+            style={{
+              position: 'absolute',
+              left: '51%',
+              right: '6%',
+              top: 0,
+              bottom: 0,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            {/* Hand-styled editorial diagonal drop arrow */}
+            <svg
+              width="126"
+              height="126"
+              viewBox="0 0 126 126"
+              style={{
+                alignSelf: 'flex-end',
+                marginRight: 92,
+                marginBottom: -8,
+                overflow: 'visible',
+              }}
+            >
+              <path
+                d="M104 20 L34 90"
+                fill="none"
+                stroke="#B91C1C"
+                strokeWidth="12"
+                strokeLinecap="round"
+                strokeDasharray="100"
+                strokeDashoffset={((1 - arrowDraw) * 100).toFixed(1)}
+              />
+              <path
+                d="M32 50 L30 94 L74 92"
+                fill="none"
+                stroke="#B91C1C"
+                strokeWidth="12"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                opacity={arrowDraw > 0.45 ? 1 : 0}
+              />
+            </svg>
+
+            <div
+              style={{
+                fontFamily: FONTS.display,
+                fontSize: 232,
+                fontWeight: 900,
+                lineHeight: 0.92,
+                letterSpacing: '-0.035em',
+                color: '#B41F24',
+                opacity: statIn,
+                transform: `scale(${mix(statIn, 0.86, 1).toFixed(3)})`,
+                textAlign: 'center',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {typeof hero_stat_value === 'number' ? (
+                <Odometer
+                  value={hero_stat_value}
+                  from={0}
+                  prefix={hero_stat_prefix}
+                  suffix={hero_stat_suffix}
+                  start={4}
+                  dur={16}
+                  style={{ fontFamily: FONTS.display, color: '#B41F24', fontWeight: 900 }}
+                />
+              ) : (
+                hero_stat || title
+              )}
+            </div>
+
+            {hero_box_text ? (
+              <div
+                style={{
+                  marginTop: 26,
+                  padding: '20px 44px',
+                  backgroundColor: '#FFFFFF',
+                  border: '5px solid #27272A',
+                  borderRadius: 14,
+                  fontFamily: FONTS.display,
+                  fontSize: 66,
+                  fontWeight: 800,
+                  letterSpacing: '-0.01em',
+                  color: '#18181B',
+                  boxShadow: '0 14px 28px rgba(20,20,19,0.10)',
+                  opacity: boxIn,
+                  transform: `translateY(${((1 - boxIn) * 24).toFixed(1)}px)`,
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                {hero_box_text}
+              </div>
+            ) : null}
+
+            <div
+              style={{
+                width: Math.round(280 * ruleIn),
+                height: 5,
+                backgroundColor: 'rgba(20,20,19,0.20)',
+                borderRadius: 3,
+                marginTop: 34,
+              }}
+            />
+
+            {source_note ? (
+              <div
+                style={{
+                  marginTop: 18,
+                  fontFamily: FONTS.mono,
+                  fontSize: 22,
+                  fontWeight: 600,
+                  color: 'rgba(20,20,19,0.48)',
+                  letterSpacing: '0.04em',
+                  textTransform: 'uppercase',
+                  opacity: boxIn,
+                }}
+              >
+                {source_note}
+              </div>
+            ) : null}
+          </div>
+        </>
+      ) : null}
+
+      {hero_layout === 'portrait_badge_bottom' ? (
+        <>
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background:
+                'linear-gradient(180deg, rgba(8,8,10,0.05) 0%, rgba(8,8,10,0) 42%, rgba(8,8,10,0.58) 74%, rgba(8,8,10,0.92) 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+
+          {/* Subtle editorial crosshair frame lockup */}
+          <div
+            style={{
+              position: 'absolute',
+              left: '50%',
+              bottom: 24,
+              transform: `translateX(-50%) translateY(${((1 - headlineIn) * 26).toFixed(1)}px)`,
+              padding: '18px 56px 22px 56px',
+              border: '1.5px solid rgba(255,255,255,0.20)',
+              opacity: headlineIn,
+              minWidth: 920,
+            }}
+          >
+            {[
+              { top: -18, left: -11 },
+              { top: -18, right: -11 },
+              { bottom: -18, left: -11 },
+              { bottom: -18, right: -11 },
+            ].map((pos, i) => (
+              <div
+                key={i}
+                style={{
+                  position: 'absolute',
+                  ...pos,
+                  fontFamily: 'monospace',
+                  fontSize: 32,
+                  lineHeight: 1,
+                  color: 'rgba(255,255,255,0.62)',
+                  pointerEvents: 'none',
+                }}
+              >
+                +
+              </div>
+            ))}
+
+            <div
+              style={{
+                fontFamily: FONTS.display,
+                fontSize: 122,
+                fontWeight: 900,
+                lineHeight: 0.92,
+                letterSpacing: '-0.025em',
+                color: '#FFFFFF',
+                textTransform: 'uppercase',
+                textAlign: 'center',
+                textShadow: '0 10px 34px rgba(0,0,0,0.75)',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {title}
+            </div>
+
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 32,
+                marginTop: 6,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: FONTS.display,
+                  fontSize: 122,
+                  fontWeight: 900,
+                  lineHeight: 0.92,
+                  letterSpacing: '-0.025em',
+                  color: '#FFFFFF',
+                  textTransform: 'uppercase',
+                  textShadow: '0 10px 34px rgba(0,0,0,0.75)',
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                {subtitle}
+              </div>
+
+              {hero_badge ? (
+                <div
+                  style={{
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    opacity: frame >= badgeF - 1 ? badgeIn : 0,
+                    transform: `scale(${mix(badgeIn, 0.72, 1).toFixed(3)})`,
+                  }}
+                >
+                  <div
+                    style={{
+                      backgroundColor: '#FACC15',
+                      color: '#111111',
+                      fontFamily: FONTS.display,
+                      fontSize: 48,
+                      fontWeight: 900,
+                      letterSpacing: '0.01em',
+                      padding: '12px 28px',
+                      borderRadius: 6,
+                      textTransform: 'uppercase',
+                      boxShadow: '0 10px 28px rgba(0,0,0,0.55)',
+                      whiteSpace: 'nowrap',
+                    }}
+                  >
+                    {hero_badge}
+                  </div>
+                  <div
+                    style={{
+                      width: '86%',
+                      height: 4,
+                      backgroundColor: 'rgba(255,255,255,0.45)',
+                      marginTop: 10,
+                    }}
+                  />
+                </div>
+              ) : null}
+            </div>
+          </div>
+        </>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
 export const VoxEpisodeEngine: React.FC<VoxSceneProps> = (props) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -1611,6 +2116,8 @@ export const VoxEpisodeEngine: React.FC<VoxSceneProps> = (props) => {
         return <DonutSplitScene {...props} />;
       case 'growth_curve':
         return <GrowthCurveScene {...props} />;
+      case 'hero_plate':
+        return <HeroPlateScene {...props} />;
       default:
         return <TitleStackScene {...props} />;
     }
